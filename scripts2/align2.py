@@ -64,3 +64,19 @@ matched = sum(1 for i in range(len(D)) if i in known)
 res = [{"text": R[i], "dev": D[i], "para": P[i], "startMs": int(starts[i]), "endMs": int(ends[i])} for i in range(len(D))]
 json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"{len(D)} words, {matched} matched directly/fuzzy, {len(D)-matched} interpolated -> {out}")
+
+# ---- post-fix: spread words that Whisper squashed onto (almost) the same start time ----
+words = json.load(open(out, encoding="utf-8"))
+i = 0
+while i < len(words):
+    j = i
+    while j + 1 < len(words) and abs(words[j + 1]["startMs"] - words[i]["startMs"]) <= 30: j += 1
+    if j > i:
+        lo = words[i - 1]["endMs"] + 60 if i > 0 else words[i]["startMs"]
+        hi = max(words[j]["endMs"], (words[j + 1]["startMs"] - 40) if j + 1 < len(words) else words[j]["endMs"])
+        lens = [len(x["text"]) for x in words[i:j + 1]]; t = lo
+        for k, x in enumerate(words[i:j + 1]):
+            d = (hi - lo) * lens[k] / sum(lens); x["startMs"] = int(t); x["endMs"] = int(t + d); t += d
+    i = j + 1
+json.dump(words, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("post-fix: spread squashed word runs")

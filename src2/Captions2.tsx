@@ -49,14 +49,14 @@ export const Captions2: React.FC<{ words: Word2[]; palette: Palette2; keywords?:
           transform: `scale(${appear})`,
           background: "rgba(255,253,246,0.94)",
           borderRadius: 34,
-          padding: "14px 34px 10px",
+          padding: "10px 26px 6px",
           boxShadow: "0 8px 24px rgba(60,40,30,0.18)",
-          border: `4px solid ${palette.text}`,
-          maxWidth: 940,
+          border: `3px solid ${palette.text}`,
+          maxWidth: 860,
           textAlign: "center",
           fontFamily: "'Baloo 2', sans-serif",
           fontWeight: 800,
-          fontSize: 74,
+          fontSize: 56,
           lineHeight: 1.12,
           color: palette.text,
         }}
@@ -69,7 +69,7 @@ export const Captions2: React.FC<{ words: Word2[]; palette: Palette2; keywords?:
               key={i}
               style={{
                 display: "inline-block",
-                margin: "0 14px",
+                margin: "0 10px",
                 padding: isKw ? "0 10px" : 0,
                 borderRadius: 14,
                 background: isKw ? palette.highlight : "transparent",

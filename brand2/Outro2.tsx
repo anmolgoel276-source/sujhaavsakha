@@ -38,9 +38,9 @@ export const Outro2: React.FC = () => {
 };
 
 /** Small corner watermark shown during the reel (top-left, below Instagram's top bar). */
-export const Watermark2: React.FC<{ opacity?: number }> = ({ opacity = 0.92 }) => {
+export const Watermark2: React.FC<{ opacity?: number; top?: number }> = ({ opacity = 0.92, top = 230 }) => {
   return (
-    <div style={{ position: "absolute", left: 40, top: 230, opacity, background: "rgba(255,253,246,0.85)", borderRadius: 999, padding: "8px 22px 8px 10px", border: `3px solid ${B.ink}`, display: "flex", alignItems: "center", gap: 10, fontFamily: "'Baloo 2', sans-serif" }}>
+    <div style={{ position: "absolute", left: 40, top, opacity, background: "rgba(255,253,246,0.85)", borderRadius: 999, padding: "8px 22px 8px 10px", border: `3px solid ${B.ink}`, display: "flex", alignItems: "center", gap: 10, fontFamily: "'Baloo 2', sans-serif" }}>
       <IconB size={64} />
       <span style={{ fontSize: 38, fontWeight: 800, letterSpacing: -0.5, paddingTop: 4 }}><span style={{ color: B.ink }}>sujhaav</span><span style={{ color: B.coral }}>sakha</span></span>
     </div>

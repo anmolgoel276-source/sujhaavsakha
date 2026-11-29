@@ -11,6 +11,7 @@ import { pop, fade, ease, bob, blinkAt, countUp, msToF, FPS } from "../../src2/a
 import { Person2, Mood2 } from "../../characters2/Person2";
 import { castLook2 } from "../../characters2/cast2";
 import { OLD_SIGN, NEW_SIGN } from "./backgrounds";
+import { Watermark2 } from "../../brand2/Outro2";
 import { Kulhad2, Glass2, Clock2, WineGlass2, Card2, Stamp2, Bubble2, Pill2, FONT2, INK } from "../../src2/props2";
 
 const P = paletteFor2("food"); // Mango Lassi
@@ -101,11 +102,11 @@ const S1Hook: React.FC = () => {
         </div>
       </Stall>
       <AbsoluteFill style={{ background: "rgba(40,30,50,0.25)", opacity: fade(f, tTeen - 4, 6) }} />
-      <Title at={tSaal} y={170} size={92}>12 saal se chai…</Title>
-      <Center y={300} scale={pop(f, tTeen, 9) * 1.0} opacity={pop(f, tTeen, 9)}>
+      <Title at={tSaal} y={280} size={92}>12 saal se chai…</Title>
+      <Center y={410} scale={pop(f, tTeen, 9) * 1.0} opacity={pop(f, tTeen, 9)}>
         <div style={{ fontFamily: FONT2, fontWeight: 800, color: "#D7263D", fontSize: 210, lineHeight: 1, textShadow: "0 6px 0 #FFFDF6" }}>₹300<span style={{ fontSize: 120 }}> ↓</span></div>
       </Center>
-      <Center y={530} opacity={fade(f, tTeen + 6, 6)}><Pill2 bg="#FFFDF6" color={P.text}>munafa / din 😟</Pill2></Center>
+      <Center y={650} opacity={fade(f, tTeen + 6, 6)}><Pill2 bg="#FFFDF6" color={P.text}>munafa / din 😟</Pill2></Center>
       <Sfx at={tTeen} name="drum2" vol={0.8} />
     </Scene>
   );
@@ -121,8 +122,8 @@ const S2Day: React.FC<{ from: number }> = ({ from }) => {
     <Scene>
       <Stall sign="old"><Who id="chaiwala" x={320} owner mood="neutral" seed={1} h={740} /></Stall>
       <AbsoluteFill style={{ background: "#1F2A55", opacity: night * (1 - fade(f, dur - 12, 10)) }} />
-      <At x={60} y={200}><Clock2 hours={hours} palette={P} size={240} /></At>
-      <At x={330} y={260}><Pill2 bg="#FFFDF6" color={P.text} size={56}>Subah 5 → Raat 10</Pill2></At>
+      <At x={60} y={310}><Clock2 hours={hours} palette={P} size={240} /></At>
+      <At x={330} y={370}><Pill2 bg="#FFFDF6" color={P.text} size={56}>Subah 5 → Raat 10</Pill2></At>
     </Scene>
   );
 };
@@ -159,7 +160,7 @@ const S4Maths: React.FC<{ from: number }> = ({ from }) => {
     <Scene>
       <Stall sign="old"><Who id="chaiwala" x={660} owner mood="sad" seed={1} h={740} /></Stall>
       <AbsoluteFill style={{ background: "rgba(255,248,230,0.45)" }} />
-      <At x={50} y={170} style={{ width: 620 }}>
+      <At x={50} y={280} style={{ width: 620 }}>
         <Card2 palette={P} style={{ transform: `translateY(${(1 - pop(f, 0)) * 80}px)` }}>
           <div style={{ fontSize: 42, fontWeight: 800, opacity: 0.7 }}>Ramesh ka hisaab · 1 din</div>
           <div style={{ fontSize: 62, fontWeight: 800, opacity: fade(f, tSau, 6) }}>100 cup × ₹10<br />= <span style={{ color: P.primary }}>₹{countUp(f, tSau, tHaz + 10, 0, 1000)}</span></div>
@@ -193,7 +194,7 @@ const S5Cafe: React.FC<{ from: number }> = ({ from }) => {
           {["college-girl", "office-man", "dadi", "smart-woman"].map((id, i) => (
             <Who key={id} id={id} x={60 + i * 210} feet={1590} h={660} flip seed={i + 2} enter={tLine - 10 + i * 4} dir={-1} />
           ))}
-          <At x={600} y={230} style={{ transform: `scale(${pop(f, tSaath)})` }}><Stamp2 text="Chai ₹60!" color={P.accent} size={84} rotate={6} /></At>
+          <At x={600} y={340} style={{ transform: `scale(${pop(f, tSaath)})` }}><Stamp2 text="Chai ₹60!" color={P.accent} size={84} rotate={6} /></At>
           <Sfx at={tSaath} name="pop2" vol={0.5} />
           <Sfx at={tLine} name="whoosh2" vol={0.4} />
         </AbsoluteFill>
@@ -201,7 +202,7 @@ const S5Cafe: React.FC<{ from: number }> = ({ from }) => {
       {showRamesh && (
         <AbsoluteFill style={{ opacity: fade(f, tRamesh - 4, 8) }}>
           <Stall sign="old"><Who id="chaiwala" x={320} owner mood="worried" seed={1} h={740} /></Stall>
-          <At x={150} y={230} style={{ transform: `scale(${pop(f, tRamesh)})`, transformOrigin: "50% 100%" }}>
+          <At x={150} y={340} style={{ transform: `scale(${pop(f, tRamesh)})`, transformOrigin: "50% 100%" }}>
             <Bubble2 palette={P} thought tail="right" style={{ maxWidth: 780 }}>
               Meri chai sasti bhi, swaad bhi…<br /><span style={{ color: P.accent, opacity: fade(f, tPhir, 6) }}>phir log wahan kyun? 🤔</span>
             </Bubble2>
@@ -229,7 +230,7 @@ const S6Priya: React.FC<{ from: number }> = ({ from }) => {
       <Stall sign="old"><Who id="chaiwala" x={170} owner mood={f >= tYahi ? "surprised" : "neutral"} seed={1} h={860} /></Stall>
       <Who id="smart-woman" x={590} flip seed={4} enter={tPriya - 6} dir={1} h={800} />
       {f >= tBhaiya && f < tYahi + 4 && (
-        <At x={250} y={240} style={{ width: 760, transform: `scale(${0.85 + 0.15 * pop(f, [tBhaiya, tPar, tLog][line])})`, transformOrigin: "80% 100%" }}>
+        <At x={250} y={350} style={{ width: 760, transform: `scale(${0.85 + 0.15 * pop(f, [tBhaiya, tPar, tLog][line])})`, transformOrigin: "80% 100%" }}>
           <Bubble2 palette={P} tail="right">{lines[line]}</Bubble2>
         </At>
       )}
@@ -244,7 +245,7 @@ const S6Priya: React.FC<{ from: number }> = ({ from }) => {
 const S7Change: React.FC<{ from: number }> = ({ from }) => {
   const f = useCurrentFrame();
   const L = (t: number) => t - from;
-  const tNahi = L(find(4, "nahi")), t1 = L(find(4, "pehli")), t2 = L(find(4, "doosri")), t3 = L(find(4, "teesri")), tBees = L(find(4, "bees"));
+  const tNahi = L(find(4, "nahi")), t1 = L(find(4, "pehli")), t2 = L(find(4, "doosri")), t3 = L(find(4, "teesri")), tDaam = L(find(4, "daam")), tBees = L(find(4, "bees"));
   const signNew = f >= t1 + 6;
   const flip = interpolate(f, [t1, t1 + 6, t1 + 12], [1, 0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const morph = ease(f, t2, t2 + 12);
@@ -264,15 +265,21 @@ const S7Change: React.FC<{ from: number }> = ({ from }) => {
       <At x={680} y={800} style={{ opacity: morph, transform: `scale(${0.5 + morph * 0.5})` }}><Kulhad2 size={230} /></At>
       {f >= t2 + 8 && <At x={860} y={790} style={{ transform: `scale(${pop(f, t2 + 8)})` }}><Pill2 bg="#FFFDF6" color={P.text} size={40}>₹3</Pill2></At>}
       {/* spice story board */}
-      <At x={470} y={200} style={{ transform: `translateX(${(1 - ease(f, t3, t3 + 12)) * 700}px) rotate(-2deg)`, opacity: f >= t3 ? 1 : 0 }}>
+      <At x={470} y={310} style={{ transform: `translateX(${(1 - ease(f, t3, t3 + 12)) * 700}px) rotate(-2deg)`, opacity: f >= t3 ? 1 : 0 }}>
         <div style={{ background: "#3E4A44", border: `6px solid #B07A4F`, borderRadius: 20, padding: "18px 26px", fontFamily: FONT2, color: "#FFF6DA", width: 560, boxShadow: "0 10px 24px rgba(0,0,0,0.2)" }}>
           <div style={{ fontSize: 46, fontWeight: 800, color: P.highlight }}>Ghar ka khaas masala</div>
           <div style={{ fontSize: 40, fontWeight: 600, lineHeight: 1.35 }}>🫚 Adrak · 🌿 Elaichi<br />🪵 Dalchini · ⚫ Kali mirch</div>
         </div>
       </At>
-      {/* price tag */}
-      <At x={300} y={720} style={{ transform: `scale(${f >= tBees ? pop(f, tBees) : 1}) rotate(-6deg)`, opacity: fade(f, tBees - 30, 6) }}>
-        <Stamp2 text={f >= tBees ? "₹20" : "₹10"} color={f >= tBees ? P.primary : "#7A6E64"} size={90} rotate={-6} />
+      {/* price tag: ₹10 appears, gets crossed out on "daam", then ₹20 pops on "bees" */}
+      <At x={330} y={1180} style={{ opacity: fade(f, tDaam - 20, 6), transform: "rotate(-6deg)" }}>
+        <div style={{ position: "relative", display: "inline-block" }}>
+          <Stamp2 text="₹10" color="#7A6E64" size={84} rotate={0} />
+          <div style={{ position: "absolute", left: -10, top: "48%", height: 12, borderRadius: 6, background: "#D7263D", width: `${ease(f, tDaam, tDaam + 8) * 115}%`, transform: "rotate(-12deg)" }} />
+        </div>
+      </At>
+      <At x={590} y={1160} style={{ transform: `scale(${pop(f, tBees - 4, 8)}) rotate(5deg)`, opacity: f >= tBees - 4 ? 1 : 0 }}>
+        <Stamp2 text="₹20 ✨" color={P.primary} size={96} rotate={0} />
       </At>
       {badge("1", "Naam", t1, 1235)}
       {badge("2", "Kulhad", t2, 1150)}
@@ -281,7 +288,7 @@ const S7Change: React.FC<{ from: number }> = ({ from }) => {
       <Sfx at={t1} name="whoosh2" vol={0.6} />
       <Sfx at={t2} name="whoosh2" vol={0.6} />
       <Sfx at={t3} name="whoosh2" vol={0.6} />
-      <Sfx at={tBees} name="ching2" vol={0.5} />
+      <Sfx at={tBees - 4} name="ching2" vol={0.5} />
     </Scene>
   );
 };
@@ -297,7 +304,7 @@ const S8Result: React.FC<{ from: number }> = ({ from }) => {
       {["dadaji", "smart-woman", "college-girl", "kid-girl"].map((id, i) => (
         <Who key={id} id={id} x={330 + i * 160} feet={1590} h={i === 3 ? 600 : 700} flip seed={i + 5} enter={2 + i * 5} dir={1} mood="happy" />
       ))}
-      <At x={60} y={190} style={{ width: 960 }}>
+      <At x={60} y={300} style={{ width: 960 }}>
         <Card2 palette={P} style={{ textAlign: "center", padding: "18px 26px", transform: `scale(${pop(f, tDedh - 3)})` }}>
           <div style={{ fontSize: 58, fontWeight: 800, opacity: fade(f, tDedh, 6) }}>☕ {countUp(f, tDedh, tDedh + 20, 100, 150)} cup / din</div>
           <div style={{ fontSize: 80, fontWeight: 800, opacity: fade(f, tTeen, 6) }}>
@@ -306,10 +313,10 @@ const S8Result: React.FC<{ from: number }> = ({ from }) => {
           </div>
         </Card2>
       </At>
-      <Center y={560} scale={pop(f, tPaanch, 8) * 1.15} opacity={pop(f, tPaanch, 8)}><Stamp2 text="5× 🎉" color={P.primary} size={150} rotate={-6} /></Center>
+      <Center y={560} scale={pop(f, tPaanch - 3, 8) * 1.15} opacity={pop(f, tPaanch - 3, 8)}><Stamp2 text="5× 🎉" color={P.primary} size={150} rotate={-6} /></Center>
       <Sfx at={4} name="click2" vol={0.5} />
       {Array.from({ length: 8 }).map((_, i) => <Sfx key={i} at={tPan + i * 3} name="tick2" vol={0.3} />)}
-      <Sfx at={tPaanch} name="ching2" vol={0.7} />
+      <Sfx at={tPaanch - 3} name="ching2" vol={0.7} />
     </Scene>
   );
 };
@@ -356,7 +363,7 @@ const S10Mind: React.FC<{ from: number }> = ({ from }) => {
     <Scene>
       <BG id="ep001-concept" />
       <Who id="office-man" x={60} feet={1560} h={800} mood={f >= tKhaas ? "excited" : "neutral"} seed={3} />
-      <At x={60} y={190} style={{ width: 960 }}>
+      <At x={60} y={300} style={{ width: 960 }}>
         <Bubble2 palette={P} thought tail="left" style={{ width: 960 }}>
           <div style={{ fontSize: 46, opacity: 0.75 }}>Peene se pehle hi…</div>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 14, marginTop: 10 }}>
@@ -384,17 +391,17 @@ const S11Research: React.FC<{ from: number }> = ({ from }) => {
   return (
     <Scene>
       <BG id="ep001-concept" />
-      <Title at={0} y={200} size={70}>🔬 Research</Title>
-      <Title at={tWine} y={300} size={62}>Ek hi wine, do label</Title>
+      <Title at={0} y={310} size={70}>🔬 Research</Title>
+      <Title at={tWine} y={410} size={62}>Ek hi wine, do label</Title>
       {[["Sasti", "#7A6E64", 120], ["Mehengi", P.primary, 600]].map(([label, c, x], i) => (
-        <At key={label as string} x={x as number} y={480} style={{ transform: `scale(${pop(f, tWine + i * 6)})`, textAlign: "center" }}>
+        <At key={label as string} x={x as number} y={540} style={{ transform: `scale(${pop(f, tWine + i * 6)})`, textAlign: "center" }}>
           <WineGlass2 size={300} />
           <div style={{ marginTop: 10 }}><Pill2 bg="#FFFDF6" color={c as string} size={58}>{label as string}</Pill2></div>
           {i === 1 && <div style={{ fontSize: 110, position: "absolute", top: -60, right: -20, transform: `scale(${pop(f, tSwad)})` }}>⭐</div>}
           {i === 1 && <div style={{ fontSize: 90, position: "absolute", top: -40, left: -40, transform: `scale(${pop(f, tSwad + 4)})` }}>😋</div>}
         </At>
       ))}
-      <Center y={1180} opacity={fade(f, tMeh, 6)}><Pill2 bg={P.highlight} color={P.text} size={56}>Mehengi = zyada swaadisht!</Pill2></Center>
+      <Center y={1230} opacity={fade(f, tMeh, 6)}><Pill2 bg={P.highlight} color={P.text} size={56}>Mehengi = zyada swaadisht!</Pill2></Center>
       <Sfx at={tWine} name="pop2" vol={0.4} />
       <Sfx at={tSwad} name="ding2" vol={0.5} />
     </Scene>
@@ -413,9 +420,9 @@ const S12Steps: React.FC<{ from: number }> = ({ from }) => {
   return (
     <Scene>
       <BG id="ep001-concept" />
-      <Title at={0} y={170} size={72}>Aap bhi kijiye 👇</Title>
+      <Title at={0} y={280} size={72}>Aap bhi kijiye 👇</Title>
       {steps.map(([n, icon, text, at], i) => (
-        <At key={n} x={70} y={320 + i * 330} style={{ width: 940, opacity: f >= at ? 1 : 0, transform: `translateX(${(1 - pop(f, at)) * 900}px)` }}>
+        <At key={n} x={70} y={410 + i * 310} style={{ width: 940, opacity: f >= at ? 1 : 0, transform: `translateX(${(1 - pop(f, at)) * 900}px)` }}>
           <Card2 palette={P} style={{ display: "flex", alignItems: "center", gap: 26, padding: "22px 30px" }}>
             <div style={{ width: 120, height: 120, borderRadius: 60, background: [P.highlight, P.accent, P.primary][i], border: `5px solid ${INK}`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 70, fontWeight: 800, color: P.text, flexShrink: 0 }}>{n}</div>
             <div style={{ fontSize: 80, flexShrink: 0 }}>{icon}</div>
@@ -436,7 +443,7 @@ const S13Honest: React.FC<{ from: number }> = ({ from }) => {
   return (
     <Scene>
       <BG id="ep001-concept" />
-      <Center y={240} scale={pop(f, 0)}><Stamp2 text="✔ Jo batao, sach ho" color={P.primary} size={84} rotate={-3} /></Center>
+      <Center y={350} scale={pop(f, 0)}><Stamp2 text="✔ Jo batao, sach ho" color={P.primary} size={84} rotate={-3} /></Center>
       <At x={80} y={560} style={{ width: 420, opacity: fade(f, tJhooth, 6) }}>
         <Card2 palette={P} style={{ textAlign: "center", background: "#FCE3DC" }}>
           <div style={{ fontSize: 60, fontWeight: 800, color: "#B33A3A" }}>Jhooth ❌</div>
@@ -465,7 +472,7 @@ const S14CTA: React.FC<{ from: number }> = ({ from }) => {
   return (
     <Scene>
       <Stall sign="new"><Who id="chaiwala" x={320} owner mood="excited" seed={1} h={740} /></Stall>
-      <At x={120} y={250} style={{ transform: `scale(${pop(f, 0)})` }}>
+      <At x={120} y={360} style={{ transform: `scale(${pop(f, 0)})` }}>
         <Bubble2 palette={P} tail="left" style={{ maxWidth: 840 }}>Aapki dukaan ki kaun si cheez ko <span style={{ color: P.accent }}>nayi pehchaan</span> chahiye?</Bubble2>
       </At>
       <At x={60} y={1135} style={{ transform: `scale(${pop(f, tComment)}) translateY(${bob(f, 8, 0.25)}px)` }}><Pill2 bg={P.highlight} color={P.text} size={56}>💬 Comment karo</Pill2></At>
@@ -486,7 +493,7 @@ export const Ep001_2: React.FC = () => {
     paraStart(2),
     paraStart(3),
     paraStart(4),
-    paraStart(5),
+    paraStart(5) + 26, // hold the price scene so "₹20" is seen before the result scene
     paraStart(6) + 16,
     find(6, "grahak", 1),
     find(6, "research"),
@@ -505,6 +512,7 @@ export const Ep001_2: React.FC = () => {
           <S from={cuts[i]} />
         </Sequence>
       ))}
+      <Watermark2 top={140} />
       <Audio src={staticFile("audio2/ep001_2.mp3")} />
       <Captions2
         words={words}

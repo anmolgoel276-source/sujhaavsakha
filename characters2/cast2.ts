@@ -22,7 +22,7 @@ export const CAST2: CastEntry2[] = [
     shirt: "#8EC5F0", fullSleeves: true, tie: "#C2185B", pants: "#2F4A7A", watch: true, prop: "bag" }) },
   { id: "smart-woman", name: "Priya", role: "Smart working woman · kurti", look: () => ({
     gender: "female", skin: SKIN2.fair, hair: HAIR2.brown, hairStyle: "bob", jhumka: true, watch: true,
-    shirt: "#14A79D", fullSleeves: true, longTop: true, print: "buti", printColor: "#F7D774", pants: "#FFF6E8", prop: "phone" }) },
+    shirt: "#14A79D", fullSleeves: true, longTop: true, print: "buti", printColor: "#F7D774", pants: "#FFF6E8", prop: "none" }) },
   { id: "college-girl", name: "Ananya", role: "Student · kurti, dupatta", look: () => ({
     gender: "female", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "ponytail", jhumka: true, bangles: "#E64A7B",
     shirt: "#FFC93C", longTop: true, print: "dots", printColor: "#FFFFFF", dupatta: "#FF6F61", pants: "#3D6FB6", prop: "book" }) },

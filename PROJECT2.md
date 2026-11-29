@@ -63,7 +63,7 @@
   | 3 · Nimbu Pani | retail | cycle shop, book store, kirana, stationery |
   | 4 · Aasmaan | services | car wash, furniture showroom, mobile repair, gym |
 - Brand stays consistent across palettes: same character style, caption style, font and layout in every episode. **Background style (chosen): Illustrated + Storybook depth** — detailed shop drawings, far layer softly blurred, warm light wash, paper grain, soft vignette; no big blurry foreground blobs. Shop signs/text always on the sharp (near) layer. Code: `backgrounds2/scenes2.tsx` (chai stall, salon, car wash, furniture, restaurant, cycle shop, book store); preview: `storyboards2/options2/background-set2.png`. Fonts, music/SFX mood: _TBD_.
-- Captions: word-by-word, timed with Whisper, big and readable on a phone.
+- Captions: word-by-word, timed with Whisper, Baloo 2 ExtraBold 56 px in a cream rounded box (not bigger).
 - Safe zones: keep text out of the top ~220 px and bottom ~380 px (Instagram UI covers them).
 
 ## Script rules (every episode)

@@ -311,28 +311,28 @@
   "text": "das",
   "dev": "दस",
   "para": 1,
-  "startMs": 15665,
-  "endMs": 16785
+  "startMs": 15725,
+  "endMs": 16014
  },
  {
   "text": "rupaye\".",
   "dev": "रुपये\"।",
   "para": 1,
-  "startMs": 15665,
+  "startMs": 16014,
   "endMs": 16785
  },
  {
   "text": "Kaanch",
   "dev": "काँच",
   "para": 1,
-  "startMs": 16785,
-  "endMs": 17035
+  "startMs": 16845,
+  "endMs": 17092
  },
  {
   "text": "ka",
   "dev": "का",
   "para": 1,
-  "startMs": 16785,
+  "startMs": 17092,
   "endMs": 17175
  },
  {
@@ -402,15 +402,15 @@
   "text": "Din",
   "dev": "दिन",
   "para": 1,
-  "startMs": 20710,
-  "endMs": 21180
+  "startMs": 20715,
+  "endMs": 21061
  },
  {
   "text": "ke",
   "dev": "के",
   "para": 1,
-  "startMs": 20710,
-  "endMs": 21180
+  "startMs": 21061,
+  "endMs": 21293
  },
  {
   "text": "sau",
@@ -605,1932 +605,1932 @@
   "text": "phir",
   "dev": "फिर",
   "para": 2,
-  "startMs": 31860,
-  "endMs": 32090
+  "startMs": 31880,
+  "endMs": 32186
  },
  {
   "text": "bhi",
   "dev": "भी",
   "para": 2,
-  "startMs": 32090,
-  "endMs": 32280
+  "startMs": 32186,
+  "endMs": 32440
  },
  {
   "text": "lambi",
   "dev": "लंबी",
   "para": 2,
-  "startMs": 32280,
-  "endMs": 32660
+  "startMs": 32440,
+  "endMs": 32946
  },
  {
   "text": "line.",
   "dev": "लाइन।",
   "para": 2,
-  "startMs": 32660,
-  "endMs": 33120
+  "startMs": 32946,
+  "endMs": 33560
  },
  {
   "text": "Ramesh",
   "dev": "रमेश",
   "para": 2,
-  "startMs": 33120,
-  "endMs": 33720
+  "startMs": 33560,
+  "endMs": 34436
  },
  {
   "text": "pareshaan",
   "dev": "परेशान",
   "para": 2,
-  "startMs": 33720,
-  "endMs": 34640
+  "startMs": 34436,
+  "endMs": 35356
  },
  {
   "text": "\"Meri",
   "dev": "\"मेरी",
   "para": 2,
-  "startMs": 34800,
-  "endMs": 35070
+  "startMs": 35516,
+  "endMs": 35786
  },
  {
   "text": "chai",
   "dev": "चाय",
   "para": 2,
-  "startMs": 35070,
-  "endMs": 35340
+  "startMs": 35786,
+  "endMs": 36056
  },
  {
   "text": "sasti",
   "dev": "सस्ती",
   "para": 2,
-  "startMs": 35340,
-  "endMs": 35790
+  "startMs": 36056,
+  "endMs": 36506
  },
  {
   "text": "bhi",
   "dev": "भी",
   "para": 2,
-  "startMs": 35790,
-  "endMs": 35970
+  "startMs": 36506,
+  "endMs": 36686
  },
  {
   "text": "hai,",
   "dev": "है,",
   "para": 2,
-  "startMs": 35970,
-  "endMs": 36290
+  "startMs": 36686,
+  "endMs": 37006
  },
  {
   "text": "swaad",
   "dev": "स्वाद",
   "para": 2,
-  "startMs": 36290,
-  "endMs": 36570
+  "startMs": 37006,
+  "endMs": 37286
  },
  {
   "text": "mein",
   "dev": "में",
   "para": 2,
-  "startMs": 36570,
-  "endMs": 36780
+  "startMs": 37286,
+  "endMs": 37496
  },
  {
   "text": "bhi",
   "dev": "भी",
   "para": 2,
-  "startMs": 36780,
-  "endMs": 36920
+  "startMs": 37496,
+  "endMs": 37636
  },
  {
   "text": "kam",
   "dev": "कम",
   "para": 2,
-  "startMs": 36920,
-  "endMs": 37060
+  "startMs": 37636,
+  "endMs": 37776
  },
  {
   "text": "nahi.",
   "dev": "नहीं।",
   "para": 2,
-  "startMs": 37060,
-  "endMs": 37430
+  "startMs": 37776,
+  "endMs": 38146
  },
  {
   "text": "Phir",
   "dev": "फिर",
   "para": 2,
-  "startMs": 37500,
-  "endMs": 37640
+  "startMs": 38216,
+  "endMs": 38356
  },
  {
   "text": "log",
   "dev": "लोग",
   "para": 2,
-  "startMs": 37640,
-  "endMs": 37820
+  "startMs": 38356,
+  "endMs": 38536
  },
  {
   "text": "wahan",
   "dev": "वहाँ",
   "para": 2,
-  "startMs": 37820,
-  "endMs": 38060
+  "startMs": 38536,
+  "endMs": 38776
  },
  {
   "text": "kyun",
   "dev": "क्यों",
   "para": 2,
-  "startMs": 38060,
-  "endMs": 38360
+  "startMs": 38776,
+  "endMs": 39076
  },
  {
   "text": "ja",
   "dev": "जा",
   "para": 2,
-  "startMs": 38360,
-  "endMs": 38480
+  "startMs": 39076,
+  "endMs": 39196
  },
  {
   "text": "rahe",
   "dev": "रहे",
   "para": 2,
-  "startMs": 38480,
-  "endMs": 38660
+  "startMs": 39196,
+  "endMs": 39376
  },
  {
   "text": "hain?\"",
   "dev": "हैं?\"",
   "para": 2,
-  "startMs": 38660,
-  "endMs": 39460
+  "startMs": 39376,
+  "endMs": 40176
  },
  {
   "text": "Ek",
   "dev": "एक",
   "para": 3,
-  "startMs": 39460,
-  "endMs": 39590
+  "startMs": 40176,
+  "endMs": 40306
  },
  {
   "text": "din",
   "dev": "दिन",
   "para": 3,
-  "startMs": 39590,
-  "endMs": 39790
+  "startMs": 40306,
+  "endMs": 40506
  },
  {
   "text": "uski",
   "dev": "उसकी",
   "para": 3,
-  "startMs": 39790,
-  "endMs": 40060
+  "startMs": 40506,
+  "endMs": 40776
  },
  {
   "text": "purani",
   "dev": "पुरानी",
   "para": 3,
-  "startMs": 40060,
-  "endMs": 40460
+  "startMs": 40776,
+  "endMs": 41176
  },
  {
   "text": "grahak",
   "dev": "ग्राहक",
   "para": 3,
-  "startMs": 40460,
-  "endMs": 40900
+  "startMs": 41176,
+  "endMs": 41616
  },
  {
   "text": "Priya,",
   "dev": "प्रिया,",
   "para": 3,
-  "startMs": 40900,
-  "endMs": 41460
+  "startMs": 41616,
+  "endMs": 42176
  },
  {
   "text": "jo",
   "dev": "जो",
   "para": 3,
-  "startMs": 41460,
-  "endMs": 41540
+  "startMs": 42176,
+  "endMs": 42256
  },
  {
   "text": "marketing",
   "dev": "मार्केटिंग",
   "para": 3,
-  "startMs": 41725,
-  "endMs": 41975
+  "startMs": 42441,
+  "endMs": 42691
  },
  {
   "text": "ka",
   "dev": "का",
   "para": 3,
-  "startMs": 41910,
-  "endMs": 42040
+  "startMs": 42751,
+  "endMs": 42752
  },
  {
   "text": "kaam",
   "dev": "काम",
   "para": 3,
-  "startMs": 41910,
-  "endMs": 42040
+  "startMs": 42752,
+  "endMs": 42756
  },
  {
   "text": "karti",
   "dev": "करती",
   "para": 3,
-  "startMs": 42040,
-  "endMs": 42210
+  "startMs": 42756,
+  "endMs": 42926
  },
  {
   "text": "hai,",
   "dev": "है,",
   "para": 3,
-  "startMs": 42210,
-  "endMs": 42600
+  "startMs": 42926,
+  "endMs": 43316
  },
  {
   "text": "boli",
   "dev": "बोली",
   "para": 3,
-  "startMs": 42600,
-  "endMs": 43460
+  "startMs": 43376,
+  "endMs": 43742
  },
  {
   "text": "\"Bhaiya,",
   "dev": "\"भैया,",
   "para": 3,
-  "startMs": 42600,
-  "endMs": 43460
+  "startMs": 43742,
+  "endMs": 44476
  },
  {
   "text": "aapki",
   "dev": "आपकी",
   "para": 3,
-  "startMs": 43820,
-  "endMs": 44260
+  "startMs": 44536,
+  "endMs": 44976
  },
  {
   "text": "chai",
   "dev": "चाय",
   "para": 3,
-  "startMs": 44260,
-  "endMs": 44550
+  "startMs": 44976,
+  "endMs": 45266
  },
  {
   "text": "us",
   "dev": "उस",
   "para": 3,
-  "startMs": 44550,
-  "endMs": 44680
+  "startMs": 45266,
+  "endMs": 45396
  },
  {
   "text": "cafe",
   "dev": "कैफ़े",
   "para": 3,
-  "startMs": 44680,
-  "endMs": 45070
+  "startMs": 45396,
+  "endMs": 45786
  },
  {
   "text": "se",
   "dev": "से",
   "para": 3,
-  "startMs": 45070,
-  "endMs": 45290
+  "startMs": 45786,
+  "endMs": 46006
  },
  {
   "text": "achhi",
   "dev": "अच्छी",
   "para": 3,
-  "startMs": 45290,
-  "endMs": 45740
+  "startMs": 46006,
+  "endMs": 46456
  },
  {
   "text": "hai.",
   "dev": "है।",
   "para": 3,
-  "startMs": 45740,
-  "endMs": 46070
+  "startMs": 46456,
+  "endMs": 46786
  },
  {
   "text": "Par",
   "dev": "पर",
   "para": 3,
-  "startMs": 46105,
-  "endMs": 46215
+  "startMs": 46821,
+  "endMs": 46931
  },
  {
   "text": "aap",
   "dev": "आप",
   "para": 3,
-  "startMs": 46215,
-  "endMs": 46425
+  "startMs": 46931,
+  "endMs": 47141
  },
  {
   "text": "ise",
   "dev": "इसे",
   "para": 3,
-  "startMs": 46425,
-  "endMs": 46585
+  "startMs": 47141,
+  "endMs": 47301
  },
  {
   "text": "aam",
   "dev": "आम",
   "para": 3,
-  "startMs": 46585,
-  "endMs": 46785
+  "startMs": 47301,
+  "endMs": 47501
  },
  {
   "text": "chai",
   "dev": "चाय",
   "para": 3,
-  "startMs": 46785,
-  "endMs": 46955
+  "startMs": 47501,
+  "endMs": 47671
  },
  {
   "text": "ki",
   "dev": "की",
   "para": 3,
-  "startMs": 46955,
-  "endMs": 47355
+  "startMs": 47731,
+  "endMs": 47828
  },
  {
   "text": "tarah",
   "dev": "तरह",
   "para": 3,
-  "startMs": 46955,
-  "endMs": 47355
+  "startMs": 47828,
+  "endMs": 48071
  },
  {
   "text": "bechte",
   "dev": "बेचते",
   "para": 3,
-  "startMs": 47355,
-  "endMs": 47735
+  "startMs": 48071,
+  "endMs": 48451
  },
  {
   "text": "ho.",
   "dev": "हो।",
   "para": 3,
-  "startMs": 47735,
-  "endMs": 48055
+  "startMs": 48451,
+  "endMs": 48771
  },
  {
   "text": "Log",
   "dev": "लोग",
   "para": 3,
-  "startMs": 48245,
-  "endMs": 48455
+  "startMs": 48961,
+  "endMs": 49171
  },
  {
   "text": "sirf",
   "dev": "सिर्फ़",
   "para": 3,
-  "startMs": 48455,
-  "endMs": 48865
+  "startMs": 49171,
+  "endMs": 49581
  },
  {
   "text": "chai",
   "dev": "चाय",
   "para": 3,
-  "startMs": 48865,
-  "endMs": 49095
+  "startMs": 49581,
+  "endMs": 49811
  },
  {
   "text": "ke",
   "dev": "के",
   "para": 3,
-  "startMs": 49095,
-  "endMs": 49265
+  "startMs": 49811,
+  "endMs": 49981
  },
  {
   "text": "nahi,",
   "dev": "नहीं,",
   "para": 3,
-  "startMs": 49265,
-  "endMs": 49805
+  "startMs": 49981,
+  "endMs": 50521
  },
  {
   "text": "khaas",
   "dev": "ख़ास",
   "para": 3,
-  "startMs": 49805,
-  "endMs": 49965
+  "startMs": 50521,
+  "endMs": 50681
  },
  {
   "text": "anubhav",
   "dev": "अनुभव",
   "para": 3,
-  "startMs": 49965,
-  "endMs": 50385
+  "startMs": 50681,
+  "endMs": 51101
  },
  {
   "text": "ke",
   "dev": "के",
   "para": 3,
-  "startMs": 50385,
-  "endMs": 50525
+  "startMs": 51101,
+  "endMs": 51241
  },
  {
   "text": "paise",
   "dev": "पैसे",
   "para": 3,
-  "startMs": 50525,
-  "endMs": 50805
+  "startMs": 51241,
+  "endMs": 51521
  },
  {
   "text": "dete",
   "dev": "देते",
   "para": 3,
-  "startMs": 50805,
-  "endMs": 51085
+  "startMs": 51521,
+  "endMs": 51801
  },
  {
   "text": "hain.\"",
   "dev": "हैं।\"",
   "para": 3,
-  "startMs": 51085,
-  "endMs": 51505
+  "startMs": 51801,
+  "endMs": 52221
  },
  {
   "text": "Yahi",
   "dev": "यही",
   "para": 3,
-  "startMs": 51695,
-  "endMs": 52025
+  "startMs": 52411,
+  "endMs": 52741
  },
  {
   "text": "thi",
   "dev": "थी",
   "para": 3,
-  "startMs": 52160,
-  "endMs": 52410
+  "startMs": 52876,
+  "endMs": 53126
  },
  {
   "text": "Ramesh",
   "dev": "रमेश",
   "para": 3,
-  "startMs": 52295,
-  "endMs": 52695
+  "startMs": 53011,
+  "endMs": 53411
  },
  {
   "text": "ki",
   "dev": "की",
   "para": 3,
-  "startMs": 52695,
-  "endMs": 52895
+  "startMs": 53411,
+  "endMs": 53611
  },
  {
   "text": "galti.",
   "dev": "ग़लती।",
   "para": 3,
-  "startMs": 52895,
-  "endMs": 53415
+  "startMs": 53611,
+  "endMs": 54131
  },
  {
   "text": "Ramesh",
   "dev": "रमेश",
   "para": 4,
-  "startMs": 53415,
-  "endMs": 53715
+  "startMs": 54131,
+  "endMs": 54431
  },
  {
   "text": "ne",
   "dev": "ने",
   "para": 4,
-  "startMs": 53715,
-  "endMs": 53865
+  "startMs": 54431,
+  "endMs": 54581
  },
  {
   "text": "chai",
   "dev": "चाय",
   "para": 4,
-  "startMs": 53865,
-  "endMs": 54085
+  "startMs": 54581,
+  "endMs": 54801
  },
  {
   "text": "banane",
   "dev": "बनाने",
   "para": 4,
-  "startMs": 54085,
-  "endMs": 54475
+  "startMs": 54801,
+  "endMs": 55191
  },
  {
   "text": "ka",
   "dev": "का",
   "para": 4,
-  "startMs": 54475,
-  "endMs": 54635
+  "startMs": 55191,
+  "endMs": 55351
  },
  {
   "text": "tareeka",
   "dev": "तरीक़ा",
   "para": 4,
-  "startMs": 54635,
-  "endMs": 55025
+  "startMs": 55351,
+  "endMs": 55741
  },
  {
   "text": "nahi",
   "dev": "नहीं",
   "para": 4,
-  "startMs": 55025,
-  "endMs": 55335
+  "startMs": 55741,
+  "endMs": 56051
  },
  {
   "text": "badla.",
   "dev": "बदला।",
   "para": 4,
-  "startMs": 55625,
-  "endMs": 55875
+  "startMs": 56341,
+  "endMs": 56591
  },
  {
   "text": "Sirf",
   "dev": "सिर्फ़",
   "para": 4,
-  "startMs": 55915,
-  "endMs": 56215
+  "startMs": 56631,
+  "endMs": 56931
  },
  {
   "text": "teen",
   "dev": "तीन",
   "para": 4,
-  "startMs": 56215,
-  "endMs": 56485
+  "startMs": 56931,
+  "endMs": 57201
  },
  {
   "text": "cheezein",
   "dev": "चीज़ें",
   "para": 4,
-  "startMs": 56485,
-  "endMs": 56935
+  "startMs": 57201,
+  "endMs": 57651
  },
  {
   "text": "badli.",
   "dev": "बदलीं।",
   "para": 4,
-  "startMs": 56785,
-  "endMs": 57035
+  "startMs": 57501,
+  "endMs": 57751
  },
  {
   "text": "Pehli",
   "dev": "पहली",
   "para": 4,
-  "startMs": 56786,
-  "endMs": 56885
+  "startMs": 57502,
+  "endMs": 57601
  },
  {
   "text": "chai",
   "dev": "चाय",
   "para": 4,
-  "startMs": 56787,
-  "endMs": 56935
+  "startMs": 57503,
+  "endMs": 57651
  },
  {
   "text": "ko",
   "dev": "को",
   "para": 4,
-  "startMs": 58415,
-  "endMs": 58595
+  "startMs": 59131,
+  "endMs": 59311
  },
  {
   "text": "naam",
   "dev": "नाम",
   "para": 4,
-  "startMs": 58595,
-  "endMs": 58865
+  "startMs": 59311,
+  "endMs": 59581
  },
  {
   "text": "diya:",
   "dev": "दिया:",
   "para": 4,
-  "startMs": 58865,
-  "endMs": 59425
+  "startMs": 59581,
+  "endMs": 60141
  },
  {
   "text": "\"Ramesh",
   "dev": "\"रमेश",
   "para": 4,
-  "startMs": 59425,
-  "endMs": 59725
+  "startMs": 60141,
+  "endMs": 60441
  },
  {
   "text": "Special",
   "dev": "स्पेशल",
   "para": 4,
-  "startMs": 59725,
-  "endMs": 60265
+  "startMs": 60441,
+  "endMs": 60981
  },
  {
   "text": "Masala",
   "dev": "मसाला",
   "para": 4,
-  "startMs": 60265,
-  "endMs": 60715
+  "startMs": 60981,
+  "endMs": 61431
  },
  {
   "text": "Kulhad",
   "dev": "कुल्हड़",
   "para": 4,
-  "startMs": 60715,
-  "endMs": 61165
+  "startMs": 61431,
+  "endMs": 61881
  },
  {
   "text": "Chai\".",
   "dev": "चाय\"।",
   "para": 4,
-  "startMs": 61165,
-  "endMs": 61465
+  "startMs": 61881,
+  "endMs": 62181
  },
  {
   "text": "Doosri",
   "dev": "दूसरी",
   "para": 4,
-  "startMs": 61640,
-  "endMs": 63560
+  "startMs": 62356,
+  "endMs": 64276
  },
  {
   "text": "gilaas",
   "dev": "गिलास",
   "para": 4,
-  "startMs": 63560,
-  "endMs": 63640
+  "startMs": 64276,
+  "endMs": 64356
  },
  {
   "text": "ki",
   "dev": "की",
   "para": 4,
-  "startMs": 63640,
-  "endMs": 63720
+  "startMs": 64356,
+  "endMs": 64436
  },
  {
   "text": "jagah",
   "dev": "जगह",
   "para": 4,
-  "startMs": 63680,
-  "endMs": 63760
+  "startMs": 64396,
+  "endMs": 64476
  },
  {
   "text": "mitti",
   "dev": "मिट्टी",
   "para": 4,
-  "startMs": 63720,
-  "endMs": 63840
+  "startMs": 64436,
+  "endMs": 64556
  },
  {
   "text": "ka",
   "dev": "का",
   "para": 4,
-  "startMs": 63840,
-  "endMs": 63920
+  "startMs": 64556,
+  "endMs": 64636
  },
  {
   "text": "kulhad,",
   "dev": "कुल्हड़,",
   "para": 4,
-  "startMs": 63860,
-  "endMs": 64350
+  "startMs": 64576,
+  "endMs": 65066
  },
  {
   "text": "sirf",
   "dev": "सिर्फ़",
   "para": 4,
-  "startMs": 64350,
-  "endMs": 64650
+  "startMs": 65066,
+  "endMs": 65366
  },
  {
   "text": "teen",
   "dev": "तीन",
   "para": 4,
-  "startMs": 64650,
-  "endMs": 64900
+  "startMs": 65366,
+  "endMs": 65616
  },
  {
   "text": "rupaye",
   "dev": "रुपये",
   "para": 4,
-  "startMs": 64900,
-  "endMs": 65260
+  "startMs": 65616,
+  "endMs": 65976
  },
  {
   "text": "ka.",
   "dev": "का।",
   "para": 4,
-  "startMs": 65260,
-  "endMs": 65510
+  "startMs": 65976,
+  "endMs": 66226
  },
  {
   "text": "Teesri",
   "dev": "तीसरी",
   "para": 4,
-  "startMs": 66125,
-  "endMs": 66375
+  "startMs": 66841,
+  "endMs": 67091
  },
  {
   "text": "naya",
   "dev": "नया",
   "para": 4,
-  "startMs": 66740,
-  "endMs": 67180
+  "startMs": 67456,
+  "endMs": 67896
  },
  {
   "text": "board:",
   "dev": "बोर्ड:",
   "para": 4,
-  "startMs": 67180,
-  "endMs": 67710
+  "startMs": 67896,
+  "endMs": 68426
  },
  {
   "text": "\"Adrak,",
   "dev": "\"अदरक,",
   "para": 4,
-  "startMs": 67710,
-  "endMs": 68090
+  "startMs": 68426,
+  "endMs": 68806
  },
  {
   "text": "elaichi,",
   "dev": "इलायची,",
   "para": 4,
-  "startMs": 68090,
-  "endMs": 68480
+  "startMs": 68806,
+  "endMs": 69196
  },
  {
   "text": "dalchini,",
   "dev": "दालचीनी,",
   "para": 4,
-  "startMs": 68480,
-  "endMs": 68970
+  "startMs": 69196,
+  "endMs": 69686
  },
  {
   "text": "kali",
   "dev": "काली",
   "para": 4,
-  "startMs": 68970,
-  "endMs": 69260
+  "startMs": 69686,
+  "endMs": 69976
  },
  {
   "text": "mirch",
   "dev": "मिर्च",
   "para": 4,
-  "startMs": 69260,
-  "endMs": 69930
+  "startMs": 69976,
+  "endMs": 70646
  },
  {
   "text": "ghar",
   "dev": "घर",
   "para": 4,
-  "startMs": 69930,
-  "endMs": 70050
+  "startMs": 70646,
+  "endMs": 70766
  },
  {
   "text": "ka",
   "dev": "का",
   "para": 4,
-  "startMs": 70050,
-  "endMs": 70230
+  "startMs": 70766,
+  "endMs": 70946
  },
  {
   "text": "khaas",
   "dev": "ख़ास",
   "para": 4,
-  "startMs": 70230,
-  "endMs": 70500
+  "startMs": 70946,
+  "endMs": 71216
  },
  {
   "text": "masala\".",
   "dev": "मसाला\"।",
   "para": 4,
-  "startMs": 70500,
-  "endMs": 71030
+  "startMs": 71216,
+  "endMs": 71746
  },
  {
   "text": "Aur",
   "dev": "और",
   "para": 4,
-  "startMs": 71380,
-  "endMs": 71640
+  "startMs": 72096,
+  "endMs": 72356
  },
  {
   "text": "daam",
   "dev": "दाम",
   "para": 4,
-  "startMs": 71640,
-  "endMs": 72350
+  "startMs": 72356,
+  "endMs": 73066
  },
  {
   "text": "kiya",
   "dev": "किया",
   "para": 4,
-  "startMs": 72350,
-  "endMs": 73280
+  "startMs": 73066,
+  "endMs": 73996
  },
  {
   "text": "bees",
   "dev": "बीस",
   "para": 4,
-  "startMs": 73280,
-  "endMs": 73390
+  "startMs": 73996,
+  "endMs": 74106
  },
  {
   "text": "rupaye.",
   "dev": "रुपये।",
   "para": 4,
-  "startMs": 73390,
-  "endMs": 73590
+  "startMs": 74106,
+  "endMs": 74306
  },
  {
   "text": "Ek",
   "dev": "एक",
   "para": 5,
-  "startMs": 73590,
-  "endMs": 73680
+  "startMs": 74306,
+  "endMs": 74396
  },
  {
   "text": "mahine",
   "dev": "महीने",
   "para": 5,
-  "startMs": 73680,
-  "endMs": 73930
+  "startMs": 74396,
+  "endMs": 74646
  },
  {
   "text": "baad",
   "dev": "बाद",
   "para": 5,
-  "startMs": 73930,
-  "endMs": 74330
+  "startMs": 74646,
+  "endMs": 75046
  },
  {
   "text": "roz",
   "dev": "रोज़",
   "para": 5,
-  "startMs": 74330,
-  "endMs": 74620
+  "startMs": 75046,
+  "endMs": 75336
  },
  {
   "text": "dedh",
   "dev": "डेढ़",
   "para": 5,
-  "startMs": 74870,
-  "endMs": 75120
+  "startMs": 75586,
+  "endMs": 75836
  },
  {
   "text": "sau",
   "dev": "सौ",
   "para": 5,
-  "startMs": 75120,
-  "endMs": 75420
+  "startMs": 75896,
+  "endMs": 76157
  },
  {
   "text": "cup.",
   "dev": "कप।",
   "para": 5,
-  "startMs": 75120,
-  "endMs": 75420
+  "startMs": 76157,
+  "endMs": 76506
  },
  {
   "text": "Aur",
   "dev": "और",
   "para": 5,
-  "startMs": 75850,
-  "endMs": 76010
+  "startMs": 76566,
+  "endMs": 76726
  },
  {
   "text": "munafa?",
   "dev": "मुनाफ़ा?",
   "para": 5,
-  "startMs": 76010,
-  "endMs": 76830
+  "startMs": 76726,
+  "endMs": 77546
  },
  {
   "text": "Teen",
   "dev": "तीन",
   "para": 5,
-  "startMs": 76830,
-  "endMs": 77040
+  "startMs": 77546,
+  "endMs": 77756
  },
  {
   "text": "sau",
   "dev": "सौ",
   "para": 5,
-  "startMs": 77040,
-  "endMs": 77220
+  "startMs": 77756,
+  "endMs": 77936
  },
  {
   "text": "se",
   "dev": "से",
   "para": 5,
-  "startMs": 77220,
-  "endMs": 77400
+  "startMs": 77936,
+  "endMs": 78116
  },
  {
   "text": "pandrah",
   "dev": "पंद्रह",
   "para": 5,
-  "startMs": 77400,
-  "endMs": 77940
+  "startMs": 78116,
+  "endMs": 78656
  },
  {
   "text": "sau",
   "dev": "सौ",
   "para": 5,
-  "startMs": 77940,
-  "endMs": 78120
+  "startMs": 78656,
+  "endMs": 78836
  },
  {
   "text": "rupaye",
   "dev": "रुपये",
   "para": 5,
-  "startMs": 78120,
-  "endMs": 78480
+  "startMs": 78836,
+  "endMs": 79196
  },
  {
   "text": "roz.",
   "dev": "रोज़।",
   "para": 5,
-  "startMs": 78480,
-  "endMs": 78770
+  "startMs": 79196,
+  "endMs": 79486
  },
  {
   "text": "Paanch",
   "dev": "पाँच",
   "para": 5,
-  "startMs": 79960,
-  "endMs": 80240
+  "startMs": 79666,
+  "endMs": 80066
  },
  {
   "text": "guna!",
   "dev": "गुना!",
   "para": 5,
-  "startMs": 80100,
-  "endMs": 80350
+  "startMs": 80066,
+  "endMs": 80516
  },
  {
   "text": "Chai",
   "dev": "चाय",
   "para": 6,
-  "startMs": 80101,
-  "endMs": 80240
+  "startMs": 80817,
+  "endMs": 80956
  },
  {
   "text": "wahi",
   "dev": "वही",
   "para": 6,
-  "startMs": 80240,
-  "endMs": 80590
+  "startMs": 80956,
+  "endMs": 81306
  },
  {
   "text": "thi.",
   "dev": "थी।",
   "para": 6,
-  "startMs": 80775,
-  "endMs": 81025
+  "startMs": 81491,
+  "endMs": 81741
  },
  {
   "text": "Badli",
   "dev": "बदली",
   "para": 6,
-  "startMs": 80960,
-  "endMs": 81230
+  "startMs": 81676,
+  "endMs": 81946
  },
  {
   "text": "sirf",
   "dev": "सिर्फ़",
   "para": 6,
-  "startMs": 81230,
-  "endMs": 81540
+  "startMs": 81946,
+  "endMs": 82256
  },
  {
   "text": "grahak",
   "dev": "ग्राहक",
   "para": 6,
-  "startMs": 81540,
-  "endMs": 82010
+  "startMs": 82256,
+  "endMs": 82726
  },
  {
   "text": "ki",
   "dev": "की",
   "para": 6,
-  "startMs": 82010,
-  "endMs": 82170
+  "startMs": 82726,
+  "endMs": 82886
  },
  {
   "text": "soch.",
   "dev": "सोच।",
   "para": 6,
-  "startMs": 82170,
-  "endMs": 82540
+  "startMs": 82886,
+  "endMs": 83256
  },
  {
   "text": "Ise",
   "dev": "इसे",
   "para": 6,
-  "startMs": 82745,
-  "endMs": 82925
+  "startMs": 83461,
+  "endMs": 83641
  },
  {
   "text": "kehte",
   "dev": "कहते",
   "para": 6,
-  "startMs": 82925,
-  "endMs": 83285
+  "startMs": 83641,
+  "endMs": 84001
  },
  {
   "text": "hain",
   "dev": "हैं",
   "para": 6,
-  "startMs": 83285,
-  "endMs": 83405
+  "startMs": 84001,
+  "endMs": 84121
  },
  {
   "text": "Expectation",
   "dev": "एक्सपेक्टेशन",
   "para": 6,
-  "startMs": 83635,
-  "endMs": 84255
+  "startMs": 84351,
+  "endMs": 84971
  },
  {
   "text": "Effect",
   "dev": "इफ़ेक्ट",
   "para": 6,
-  "startMs": 84255,
-  "endMs": 84985
+  "startMs": 84971,
+  "endMs": 85701
  },
  {
   "text": "yaani",
   "dev": "यानी",
   "para": 6,
-  "startMs": 84985,
-  "endMs": 85355
+  "startMs": 85701,
+  "endMs": 86071
  },
  {
   "text": "\"ummeed",
   "dev": "\"उम्मीद",
   "para": 6,
-  "startMs": 85355,
-  "endMs": 85775
+  "startMs": 86071,
+  "endMs": 86491
  },
  {
   "text": "ka",
   "dev": "का",
   "para": 6,
-  "startMs": 85775,
-  "endMs": 86415
+  "startMs": 86551,
+  "endMs": 86731
  },
  {
   "text": "asar\".",
   "dev": "असर\"।",
   "para": 6,
-  "startMs": 85775,
-  "endMs": 86415
+  "startMs": 86731,
+  "endMs": 87271
  },
  {
   "text": "Grahak",
   "dev": "ग्राहक",
   "para": 6,
-  "startMs": 86615,
-  "endMs": 87035
+  "startMs": 87331,
+  "endMs": 87751
  },
  {
   "text": "jaisa",
   "dev": "जैसा",
   "para": 6,
-  "startMs": 87035,
-  "endMs": 87345
+  "startMs": 87751,
+  "endMs": 88061
  },
  {
   "text": "maan",
   "dev": "मान",
   "para": 6,
-  "startMs": 87345,
-  "endMs": 87585
+  "startMs": 88061,
+  "endMs": 88301
  },
  {
   "text": "leta",
   "dev": "लेता",
   "para": 6,
-  "startMs": 87585,
-  "endMs": 87895
+  "startMs": 88301,
+  "endMs": 88611
  },
  {
   "text": "hai,",
   "dev": "है,",
   "para": 6,
-  "startMs": 87895,
-  "endMs": 88265
+  "startMs": 88611,
+  "endMs": 88981
  },
  {
   "text": "use",
   "dev": "उसे",
   "para": 6,
-  "startMs": 88265,
-  "endMs": 88425
+  "startMs": 88981,
+  "endMs": 89141
  },
  {
   "text": "waisa",
   "dev": "वैसा",
   "para": 6,
-  "startMs": 88425,
-  "endMs": 88705
+  "startMs": 89141,
+  "endMs": 89421
  },
  {
   "text": "hi",
   "dev": "ही",
   "para": 6,
-  "startMs": 88705,
-  "endMs": 88845
+  "startMs": 89421,
+  "endMs": 89561
  },
  {
   "text": "swaad",
   "dev": "स्वाद",
   "para": 6,
-  "startMs": 88845,
-  "endMs": 89185
+  "startMs": 89561,
+  "endMs": 89901
  },
  {
   "text": "aata",
   "dev": "आता",
   "para": 6,
-  "startMs": 89185,
-  "endMs": 89405
+  "startMs": 89901,
+  "endMs": 90121
  },
  {
   "text": "hai.",
   "dev": "है।",
   "para": 6,
-  "startMs": 89405,
-  "endMs": 89765
+  "startMs": 90121,
+  "endMs": 90481
  },
  {
   "text": "Khaas",
   "dev": "ख़ास",
   "para": 6,
-  "startMs": 89860,
-  "endMs": 90160
+  "startMs": 90576,
+  "endMs": 90876
  },
  {
   "text": "naam,",
   "dev": "नाम,",
   "para": 6,
-  "startMs": 90160,
-  "endMs": 90550
+  "startMs": 90876,
+  "endMs": 91266
  },
  {
   "text": "kulhad,",
   "dev": "कुल्हड़,",
   "para": 6,
-  "startMs": 90550,
-  "endMs": 91340
+  "startMs": 91266,
+  "endMs": 92056
  },
  {
   "text": "masale",
   "dev": "मसाले",
   "para": 6,
-  "startMs": 91340,
-  "endMs": 91680
+  "startMs": 92056,
+  "endMs": 92396
  },
  {
   "text": "ki",
   "dev": "की",
   "para": 6,
-  "startMs": 91680,
-  "endMs": 91820
+  "startMs": 92396,
+  "endMs": 92536
  },
  {
   "text": "kahaani",
   "dev": "कहानी",
   "para": 6,
-  "startMs": 91820,
-  "endMs": 92330
+  "startMs": 92536,
+  "endMs": 93046
  },
  {
   "text": "aur",
   "dev": "और",
   "para": 6,
-  "startMs": 92330,
-  "endMs": 92430
+  "startMs": 93046,
+  "endMs": 93146
  },
  {
   "text": "thoda",
   "dev": "थोड़ा",
   "para": 6,
-  "startMs": 92430,
-  "endMs": 92730
+  "startMs": 93146,
+  "endMs": 93446
  },
  {
   "text": "zyada",
   "dev": "ज़्यादा",
   "para": 6,
-  "startMs": 92730,
-  "endMs": 93190
+  "startMs": 93446,
+  "endMs": 93906
  },
  {
   "text": "daam",
   "dev": "दाम",
   "para": 6,
-  "startMs": 93190,
-  "endMs": 93490
+  "startMs": 93906,
+  "endMs": 94206
  },
  {
   "text": "ye",
   "dev": "ये",
   "para": 6,
-  "startMs": 93650,
-  "endMs": 93780
+  "startMs": 94366,
+  "endMs": 94496
  },
  {
   "text": "sab",
   "dev": "सब",
   "para": 6,
-  "startMs": 93780,
-  "endMs": 93870
+  "startMs": 94496,
+  "endMs": 94586
  },
  {
   "text": "dekh",
   "dev": "देख",
   "para": 6,
-  "startMs": 93870,
-  "endMs": 94200
+  "startMs": 94646,
+  "endMs": 94800
  },
  {
   "text": "kar",
   "dev": "कर",
   "para": 6,
-  "startMs": 93870,
-  "endMs": 94200
+  "startMs": 94800,
+  "endMs": 94916
  },
  {
   "text": "grahak",
   "dev": "ग्राहक",
   "para": 6,
-  "startMs": 94200,
-  "endMs": 94610
+  "startMs": 94916,
+  "endMs": 95326
  },
  {
   "text": "peene",
   "dev": "पीने",
   "para": 6,
-  "startMs": 94610,
-  "endMs": 94950
+  "startMs": 95326,
+  "endMs": 95666
  },
  {
   "text": "se",
   "dev": "से",
   "para": 6,
-  "startMs": 94950,
-  "endMs": 95030
+  "startMs": 95666,
+  "endMs": 95746
  },
  {
   "text": "pehle",
   "dev": "पहले",
   "para": 6,
-  "startMs": 95020,
-  "endMs": 95290
+  "startMs": 95736,
+  "endMs": 96006
  },
  {
   "text": "hi",
   "dev": "ही",
   "para": 6,
-  "startMs": 95290,
-  "endMs": 95430
+  "startMs": 96006,
+  "endMs": 96146
  },
  {
   "text": "maan",
   "dev": "मान",
   "para": 6,
-  "startMs": 95430,
-  "endMs": 95640
+  "startMs": 96146,
+  "endMs": 96356
  },
  {
   "text": "leta",
   "dev": "लेता",
   "para": 6,
-  "startMs": 95640,
-  "endMs": 95910
+  "startMs": 96356,
+  "endMs": 96626
  },
  {
   "text": "hai",
   "dev": "है",
   "para": 6,
-  "startMs": 95910,
-  "endMs": 96270
+  "startMs": 96626,
+  "endMs": 96986
  },
  {
   "text": "ki",
   "dev": "कि",
   "para": 6,
-  "startMs": 96270,
-  "endMs": 96770
+  "startMs": 96986,
+  "endMs": 97486
  },
  {
   "text": "chai",
   "dev": "चाय",
   "para": 6,
-  "startMs": 96770,
-  "endMs": 97610
+  "startMs": 97486,
+  "endMs": 98326
  },
  {
   "text": "khaas",
   "dev": "ख़ास",
   "para": 6,
-  "startMs": 97610,
-  "endMs": 97690
+  "startMs": 98386,
+  "endMs": 98497
  },
  {
   "text": "hai.",
   "dev": "है।",
   "para": 6,
-  "startMs": 97610,
-  "endMs": 97690
+  "startMs": 98497,
+  "endMs": 98586
  },
  {
   "text": "Research",
   "dev": "रिसर्च",
   "para": 6,
-  "startMs": 97930,
-  "endMs": 98240
+  "startMs": 98646,
+  "endMs": 98956
  },
  {
   "text": "mein",
   "dev": "में",
   "para": 6,
-  "startMs": 98240,
-  "endMs": 98440
+  "startMs": 98956,
+  "endMs": 99156
  },
  {
   "text": "bhi",
   "dev": "भी",
   "para": 6,
-  "startMs": 98440,
-  "endMs": 98630
+  "startMs": 99156,
+  "endMs": 99346
  },
  {
   "text": "yahi",
   "dev": "यही",
   "para": 6,
-  "startMs": 98630,
-  "endMs": 98920
+  "startMs": 99346,
+  "endMs": 99636
  },
  {
   "text": "mila",
   "dev": "मिला",
   "para": 6,
-  "startMs": 98920,
-  "endMs": 99390
+  "startMs": 99636,
+  "endMs": 100106
  },
  {
   "text": "ek",
   "dev": "एक",
   "para": 6,
-  "startMs": 99390,
-  "endMs": 99550
+  "startMs": 100106,
+  "endMs": 100266
  },
  {
   "text": "hi",
   "dev": "ही",
   "para": 6,
-  "startMs": 99550,
-  "endMs": 99670
+  "startMs": 100266,
+  "endMs": 100386
  },
  {
   "text": "wine",
   "dev": "वाइन",
   "para": 6,
-  "startMs": 99670,
-  "endMs": 99950
+  "startMs": 100386,
+  "endMs": 100666
  },
  {
   "text": "ko",
   "dev": "को",
   "para": 6,
-  "startMs": 99950,
-  "endMs": 100090
+  "startMs": 100666,
+  "endMs": 100806
  },
  {
   "text": "mehengi",
   "dev": "महंगी",
   "para": 6,
-  "startMs": 100090,
-  "endMs": 100500
+  "startMs": 100806,
+  "endMs": 101216
  },
  {
   "text": "bataya,",
   "dev": "बताया,",
   "para": 6,
-  "startMs": 100500,
-  "endMs": 101030
+  "startMs": 101216,
+  "endMs": 101746
  },
  {
   "text": "toh",
   "dev": "तो",
   "para": 6,
-  "startMs": 101030,
-  "endMs": 101150
+  "startMs": 101746,
+  "endMs": 101866
  },
  {
   "text": "logon",
   "dev": "लोगों",
   "para": 6,
-  "startMs": 101150,
-  "endMs": 101450
+  "startMs": 101866,
+  "endMs": 102166
  },
  {
   "text": "ko",
   "dev": "को",
   "para": 6,
-  "startMs": 101450,
-  "endMs": 101570
+  "startMs": 102166,
+  "endMs": 102286
  },
  {
   "text": "zyada",
   "dev": "ज़्यादा",
   "para": 6,
-  "startMs": 101570,
-  "endMs": 101930
+  "startMs": 102286,
+  "endMs": 102646
  },
  {
   "text": "swaadisht",
   "dev": "स्वादिष्ट",
   "para": 6,
-  "startMs": 101930,
-  "endMs": 102470
+  "startMs": 102646,
+  "endMs": 103186
  },
  {
   "text": "lagi.",
   "dev": "लगी।",
   "para": 6,
-  "startMs": 102470,
-  "endMs": 102910
+  "startMs": 103186,
+  "endMs": 103626
  },
  {
   "text": "Aap",
   "dev": "आप",
   "para": 7,
-  "startMs": 103085,
-  "endMs": 103225
+  "startMs": 103801,
+  "endMs": 103941
  },
  {
   "text": "apni",
   "dev": "अपनी",
   "para": 7,
-  "startMs": 103225,
-  "endMs": 103475
+  "startMs": 103941,
+  "endMs": 104191
  },
  {
   "text": "dukaan",
   "dev": "दुकान",
   "para": 7,
-  "startMs": 103475,
-  "endMs": 103875
+  "startMs": 104191,
+  "endMs": 104591
  },
  {
   "text": "mein",
   "dev": "में",
   "para": 7,
-  "startMs": 103875,
-  "endMs": 104095
+  "startMs": 104591,
+  "endMs": 104811
  },
  {
   "text": "ye",
   "dev": "ये",
   "para": 7,
-  "startMs": 104095,
-  "endMs": 104245
+  "startMs": 104811,
+  "endMs": 104961
  },
  {
   "text": "teen",
   "dev": "तीन",
   "para": 7,
-  "startMs": 104245,
-  "endMs": 104475
+  "startMs": 104961,
+  "endMs": 105191
  },
  {
   "text": "kaam",
   "dev": "काम",
   "para": 7,
-  "startMs": 104475,
-  "endMs": 104715
+  "startMs": 105191,
+  "endMs": 105431
  },
  {
   "text": "kijiye.",
   "dev": "कीजिए।",
   "para": 7,
-  "startMs": 104715,
-  "endMs": 105355
+  "startMs": 105431,
+  "endMs": 106071
  },
  {
   "text": "Ek",
   "dev": "एक",
   "para": 7,
-  "startMs": 106915,
-  "endMs": 107095
+  "startMs": 106151,
+  "endMs": 106321
  },
  {
   "text": "sabse",
   "dev": "सबसे",
   "para": 7,
-  "startMs": 106916,
-  "endMs": 106996
+  "startMs": 106321,
+  "endMs": 106747
  },
  {
   "text": "achhi",
   "dev": "अच्छी",
   "para": 7,
-  "startMs": 106917,
-  "endMs": 106997
+  "startMs": 106747,
+  "endMs": 107174
  },
  {
   "text": "cheez",
   "dev": "चीज़",
   "para": 7,
-  "startMs": 106918,
-  "endMs": 106998
+  "startMs": 107174,
+  "endMs": 107600
  },
  {
   "text": "ko",
   "dev": "को",
   "para": 7,
-  "startMs": 106919,
-  "endMs": 107095
+  "startMs": 107600,
+  "endMs": 107771
  },
  {
   "text": "khaas",
   "dev": "ख़ास",
   "para": 7,
-  "startMs": 107095,
-  "endMs": 107415
+  "startMs": 107811,
+  "endMs": 108131
  },
  {
   "text": "naam",
   "dev": "नाम",
   "para": 7,
-  "startMs": 107415,
-  "endMs": 107725
+  "startMs": 108131,
+  "endMs": 108441
  },
  {
   "text": "dijiye.",
   "dev": "दीजिए।",
   "para": 7,
-  "startMs": 107725,
-  "endMs": 108375
+  "startMs": 108501,
+  "endMs": 109076
  },
  {
   "text": "Do",
   "dev": "दो",
   "para": 7,
-  "startMs": 107725,
-  "endMs": 108375
+  "startMs": 109076,
+  "endMs": 109241
  },
  {
   "text": "pesh",
   "dev": "पेश",
   "para": 7,
-  "startMs": 108585,
-  "endMs": 108845
+  "startMs": 109301,
+  "endMs": 109561
  },
  {
   "text": "karne",
   "dev": "करने",
   "para": 7,
-  "startMs": 108845,
-  "endMs": 109305
+  "startMs": 109561,
+  "endMs": 110021
  },
  {
   "text": "ka",
   "dev": "का",
   "para": 7,
-  "startMs": 109305,
-  "endMs": 109395
+  "startMs": 110021,
+  "endMs": 110111
  },
  {
   "text": "tareeka",
   "dev": "तरीक़ा",
   "para": 7,
-  "startMs": 109395,
-  "endMs": 109845
+  "startMs": 110111,
+  "endMs": 110561
  },
  {
   "text": "badliye:",
   "dev": "बदलिए:",
   "para": 7,
-  "startMs": 109845,
-  "endMs": 110405
+  "startMs": 110561,
+  "endMs": 111121
  },
  {
   "text": "bartan,",
   "dev": "बर्तन,",
   "para": 7,
-  "startMs": 110905,
-  "endMs": 111585
+  "startMs": 111621,
+  "endMs": 112301
  },
  {
   "text": "packing,",
   "dev": "पैकिंग,",
   "para": 7,
-  "startMs": 111585,
-  "endMs": 112185
+  "startMs": 112301,
+  "endMs": 112901
  },
  {
   "text": "sajavat.",
   "dev": "सजावट।",
   "para": 7,
-  "startMs": 112185,
-  "endMs": 112825
+  "startMs": 112901,
+  "endMs": 113541
  },
  {
   "text": "Teen",
   "dev": "तीन",
   "para": 7,
-  "startMs": 112952,
-  "endMs": 113202
+  "startMs": 113668,
+  "endMs": 113918
  },
  {
   "text": "uski",
   "dev": "उसकी",
   "para": 7,
-  "startMs": 113080,
-  "endMs": 113600
+  "startMs": 113796,
+  "endMs": 114316
  },
  {
   "text": "kahaani",
   "dev": "कहानी",
   "para": 7,
-  "startMs": 113600,
-  "endMs": 114160
+  "startMs": 114316,
+  "endMs": 114876
  },
  {
   "text": "bataiye:",
   "dev": "बताइए:",
   "para": 7,
-  "startMs": 114160,
-  "endMs": 114920
+  "startMs": 114876,
+  "endMs": 115636
  },
  {
   "text": "kya",
   "dev": "क्या",
   "para": 7,
-  "startMs": 114920,
-  "endMs": 115160
+  "startMs": 115636,
+  "endMs": 115876
  },
  {
   "text": "daala",
   "dev": "डाला",
   "para": 7,
-  "startMs": 115160,
-  "endMs": 115470
+  "startMs": 115876,
+  "endMs": 116186
  },
  {
   "text": "hai,",
   "dev": "है,",
   "para": 7,
-  "startMs": 115470,
-  "endMs": 115710
+  "startMs": 116186,
+  "endMs": 116426
  },
  {
   "text": "kyun",
   "dev": "क्यों",
   "para": 7,
-  "startMs": 115710,
-  "endMs": 115980
+  "startMs": 116426,
+  "endMs": 116696
  },
  {
   "text": "khaas",
   "dev": "ख़ास",
   "para": 7,
-  "startMs": 115980,
-  "endMs": 116200
+  "startMs": 116696,
+  "endMs": 116916
  },
  {
   "text": "hai.",
   "dev": "है।",
   "para": 7,
-  "startMs": 116200,
-  "endMs": 116560
+  "startMs": 116916,
+  "endMs": 117276
  },
  {
   "text": "Bas",
   "dev": "बस",
   "para": 7,
-  "startMs": 116725,
-  "endMs": 117015
+  "startMs": 117441,
+  "endMs": 117731
  },
  {
   "text": "jo",
   "dev": "जो",
   "para": 7,
-  "startMs": 117015,
-  "endMs": 117295
+  "startMs": 117731,
+  "endMs": 118011
  },
  {
   "text": "batao,",
   "dev": "बताओ,",
   "para": 7,
-  "startMs": 117295,
-  "endMs": 117995
+  "startMs": 118011,
+  "endMs": 118711
  },
  {
   "text": "woh",
   "dev": "वो",
   "para": 7,
-  "startMs": 117995,
-  "endMs": 118295
+  "startMs": 118711,
+  "endMs": 119011
  },
  {
   "text": "sach",
   "dev": "सच",
   "para": 7,
-  "startMs": 118295,
-  "endMs": 118595
+  "startMs": 119011,
+  "endMs": 119311
  },
  {
   "text": "ho.",
   "dev": "हो।",
   "para": 7,
-  "startMs": 118595,
-  "endMs": 119055
+  "startMs": 119311,
+  "endMs": 119771
  },
  {
   "text": "Jhooth",
   "dev": "झूठ",
   "para": 7,
-  "startMs": 119195,
-  "endMs": 119445
+  "startMs": 119911,
+  "endMs": 120161
  },
  {
   "text": "se",
   "dev": "से",
   "para": 7,
-  "startMs": 119335,
-  "endMs": 119505
+  "startMs": 120051,
+  "endMs": 120221
  },
  {
   "text": "grahak",
   "dev": "ग्राहक",
   "para": 7,
-  "startMs": 119505,
-  "endMs": 120095
+  "startMs": 120221,
+  "endMs": 120811
  },
  {
   "text": "ek",
   "dev": "एक",
   "para": 7,
-  "startMs": 120095,
-  "endMs": 120225
+  "startMs": 120811,
+  "endMs": 120941
  },
  {
   "text": "baar",
   "dev": "बार",
   "para": 7,
-  "startMs": 120225,
-  "endMs": 120495
+  "startMs": 120941,
+  "endMs": 121211
  },
  {
   "text": "aata",
   "dev": "आता",
   "para": 7,
-  "startMs": 120495,
-  "endMs": 120765
+  "startMs": 121211,
+  "endMs": 121481
  },
  {
   "text": "hai,",
   "dev": "है,",
   "para": 7,
-  "startMs": 120765,
-  "endMs": 121115
+  "startMs": 121481,
+  "endMs": 121831
  },
  {
   "text": "sach",
   "dev": "सच",
   "para": 7,
-  "startMs": 121265,
-  "endMs": 121575
+  "startMs": 121981,
+  "endMs": 122291
  },
  {
   "text": "se",
   "dev": "से",
   "para": 7,
-  "startMs": 121575,
-  "endMs": 121795
+  "startMs": 122291,
+  "endMs": 122511
  },
  {
   "text": "baar-baar.",
   "dev": "बार-बार।",
   "para": 7,
-  "startMs": 121795,
-  "endMs": 122105
+  "startMs": 122511,
+  "endMs": 122821
  },
  {
   "text": "Aapki",
   "dev": "आपकी",
   "para": 8,
-  "startMs": 122555,
-  "endMs": 122985
+  "startMs": 123271,
+  "endMs": 123701
  },
  {
   "text": "dukaan",
   "dev": "दुकान",
   "para": 8,
-  "startMs": 122985,
-  "endMs": 123505
+  "startMs": 123701,
+  "endMs": 124221
  },
  {
   "text": "ki",
   "dev": "की",
   "para": 8,
-  "startMs": 123505,
-  "endMs": 123815
+  "startMs": 124281,
+  "endMs": 124364
  },
  {
   "text": "kaun",
   "dev": "कौन",
   "para": 8,
-  "startMs": 123505,
-  "endMs": 123815
+  "startMs": 124364,
+  "endMs": 124531
  },
  {
   "text": "si",
   "dev": "सी",
   "para": 8,
-  "startMs": 123815,
-  "endMs": 124145
+  "startMs": 124531,
+  "endMs": 124861
  },
  {
   "text": "cheez",
   "dev": "चीज़",
   "para": 8,
-  "startMs": 124145,
-  "endMs": 124295
+  "startMs": 124861,
+  "endMs": 125011
  },
  {
   "text": "ko",
   "dev": "को",
   "para": 8,
-  "startMs": 124295,
-  "endMs": 124415
+  "startMs": 125011,
+  "endMs": 125131
  },
  {
   "text": "nayi",
   "dev": "नई",
   "para": 8,
-  "startMs": 124415,
-  "endMs": 124655
+  "startMs": 125131,
+  "endMs": 125371
  },
  {
   "text": "pehchaan",
   "dev": "पहचान",
   "para": 8,
-  "startMs": 124655,
-  "endMs": 124955
+  "startMs": 125371,
+  "endMs": 125671
  },
  {
   "text": "chahiye?",
   "dev": "चाहिए?",
   "para": 8,
-  "startMs": 124955,
-  "endMs": 125475
+  "startMs": 125671,
+  "endMs": 126191
  },
  {
   "text": "Comment",
   "dev": "कमेंट",
   "para": 8,
-  "startMs": 125840,
-  "endMs": 126050
+  "startMs": 126251,
+  "endMs": 126578
  },
  {
   "text": "mein",
   "dev": "में",
   "para": 8,
-  "startMs": 125840,
-  "endMs": 126050
+  "startMs": 126578,
+  "endMs": 126766
  },
  {
   "text": "bataiye.",
   "dev": "बताइए।",
   "para": 8,
-  "startMs": 126050,
-  "endMs": 126600
+  "startMs": 126766,
+  "endMs": 127316
  },
  {
   "text": "Follow",
   "dev": "फ़ॉलो",
   "para": 8,
-  "startMs": 126600,
-  "endMs": 126930
+  "startMs": 127316,
+  "endMs": 127646
  },
  {
   "text": "kijiye",
   "dev": "कीजिए",
   "para": 8,
-  "startMs": 126930,
-  "endMs": 127380
+  "startMs": 127646,
+  "endMs": 128096
  },
  {
   "text": "Sujhaav",
   "dev": "सुझाव",
   "para": 8,
-  "startMs": 127380,
-  "endMs": 128040
+  "startMs": 128096,
+  "endMs": 128756
  },
  {
   "text": "Sakha.",
   "dev": "सखा।",
   "para": 8,
-  "startMs": 128040,
-  "endMs": 128490
+  "startMs": 128756,
+  "endMs": 129206
  }
 ]
