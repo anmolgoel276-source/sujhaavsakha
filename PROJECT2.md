@@ -36,6 +36,8 @@
   - Everyday people: Dadaji (old man), Dadi (old lady), Rohan (office-going man), Priya (smart working woman), Ananya (student), Chintu (kid boy), Pinky (kid girl).
   - Business owners: Ramesh (chai stall), Sunita (salon), Bunty (car wash), Gupta ji (furniture showroom), Imran (restaurant/chef), Harpal (cycle shop), Meera (book store).
   - Use as many characters as a reel needs. New owners/customers are added to cast2.ts per reel (mix hair, clothes, props, age: kid/adult/old).
+- **Character colour rules:** bright, vibrant clothes; every person has their own skin tone (fair / wheatish / medium / dusky / deep) and own colours — clothes are NOT tied to the episode palette.
+- **Indian look:** dress and props match Indian life — kurta, kurti, salwar-kameez with dupatta, saree with border, dhoti, Nehru jacket, gamcha, turban, frock; bangles, jhumkas, bindi, tilak, jhola, newspaper, walking stick.
 - All on-screen characters share one simple cartoon style. Code: `characters2/Person2.tsx`. Style: C (`style="vintage"`).
 
 ## Style rules
@@ -49,7 +51,7 @@
   | 2 · Holi Pastel | lifestyle | salon, boutique, gift shop, tailor |
   | 3 · Nimbu Pani | retail | cycle shop, book store, kirana, stationery |
   | 4 · Aasmaan | services | car wash, furniture showroom, mobile repair, gym |
-- Brand stays consistent across palettes: same character style, caption style, font and layout in every episode. Background style: _pending choice — A Minimal / B Illustrated / C Storybook Depth (see storyboards2/options2/background-options2.png; code: backgrounds2/scenes2.tsx)_. Fonts, music/SFX mood: _TBD_.
+- Brand stays consistent across palettes: same character style, caption style, font and layout in every episode. **Background style (chosen): Illustrated + Storybook depth** — detailed shop drawings, far layer softly blurred, warm light wash, paper grain, soft vignette; no big blurry foreground blobs. Shop signs/text always on the sharp (near) layer. Code: `backgrounds2/scenes2.tsx` (chai stall, salon, car wash, furniture, restaurant, cycle shop, book store); preview: `storyboards2/options2/background-set2.png`. Fonts, music/SFX mood: _TBD_.
 - Captions: word-by-word, timed with Whisper, big and readable on a phone.
 - Safe zones: keep text out of the top ~220 px and bottom ~380 px (Instagram UI covers them).
 

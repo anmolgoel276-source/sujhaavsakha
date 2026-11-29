@@ -3,7 +3,7 @@ import { WIDTH2, HEIGHT2, FPS2 } from "./config2";
 import { StyleOptions2 } from "./options2/StyleOptions2";
 import { PaletteOptions2 } from "./options2/PaletteOptions2";
 import { CastSheet2 } from "./options2/CastSheet2";
-import { BackgroundOptions2 } from "./options2/BackgroundOptions2";
+import { BackgroundSet2 } from "./options2/BackgroundSet2";
 
 // Placeholder test reel. Real episodes from /episodes2 get registered here.
 const Test2: React.FC = () => (
@@ -16,7 +16,7 @@ export const Root2: React.FC = () => (
   <>
     <Composition id="Test2" component={Test2} durationInFrames={FPS2 * 2} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
     <Still id="StyleOptions2" component={StyleOptions2} width={1800} height={1110} />
-    <Still id="BackgroundOptions2" component={BackgroundOptions2} width={2780} height={1080} />
+    <Still id="BackgroundSet2" component={BackgroundSet2} width={1600} height={1500} />
     <Still id="CastSheet2" component={CastSheet2} width={2400} height={1520} />
     <Still id="PaletteOptions2" component={PaletteOptions2} width={2400} height={1300} />
   </>
