@@ -29,9 +29,15 @@
 ## Owner / business details
 - _TBD (owner's name, contact for collaborations, product ideas)._
 
-## Brand logo (files in /brand2)
-- Options A · Kulhad Bulb, B · Advice Bubble, C · Vintage Stamp (`brand2/Logo2.tsx`, sheet `brand2/logo-options2.png`, profile pictures `brand2/logo-dp-*.png`). Chosen: _pending_.
-- Wordmark: "sujhaav" (plum) + "sakha" (coral) in Baloo 2, Hindi "सुझाव सखा" + tagline "BUSINESS KA DOST" (`brand2/logo-wordmark2.png`).
+## Brand logo (files in /brand2) — CHOSEN: Option B · Advice Bubble
+- Icon: teal circle + cream speech bubble + yellow bulb with a coral growth-arrow filament (`IconB` in `brand2/Logo2.tsx`). Profile picture: `brand2/logo-dp-b2.png`.
+- Lockup (icon + name): `Lockup2` → "sujhaav" (plum #3D3355) + "sakha" (coral #FF8A5C), Baloo 2 ExtraBold; optional tagline "BUSINESS KA DOST" (teal). Files: `brand2/logo-lockup2.png`, `brand2/logo-lockup-tagline2.png`.
+- Hindi wordmark: "सुझाव सखा" (`brand2/logo-wordmark2.png`).
+- **Use in every reel:**
+  1. Watermark: small pill (icon + name) top-left at y≈230, whole reel (`Watermark2` in `brand2/Outro2.tsx`). Keep scene titles clear of it.
+  2. End card: 3-second animated outro (`Outro2`, 96 frames) after the CTA — icon pops, name slides in, tagline, "Follow karo".
+  3. Reel cover: lockup at top + 1-line hook + "Ep N · title" pill over the episode's scene (`Cover2` in `brand2/BrandUsage2.tsx`), keep text inside the middle 1080×1440 so the profile grid crop shows it.
+- Rejected options (kept for reference): A · Kulhad Bulb, C · Vintage Stamp.
 
 ## Characters (files live in /characters2)
 - **Sakha (main guide, male) — VOICE ONLY, never shown on screen.** Explains every episode from start to finish. Voice: warm, natural, human-sounding male Hindi/Hinglish voice, like a friendly elder brother / business dost. Voice is generated with **ElevenLabs** (AI). On screen he appears only through captions — **no "Sakha" label or icon**.

@@ -89,3 +89,15 @@ export const Wordmark2: React.FC<{ width?: number; hindi?: boolean; tagline?: bo
     {tagline && <text x={560} y={420} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={54} fill={B.clayDeep} letterSpacing={8}>BUSINESS KA DOST</text>}
   </svg>
 );
+
+// ================= CHOSEN: Option B =================
+/** Horizontal lockup: Advice-Bubble icon + "sujhaavsakha" name (+ optional tagline). */
+export const Lockup2: React.FC<{ width?: number; tagline?: boolean; dark?: boolean }> = ({ width = 800, tagline = false, dark = false }) => (
+  <svg width={width} height={width * ((tagline ? 480 : 400) / 1760)} viewBox={`0 0 1760 ${tagline ? 480 : 400}`}>
+    <g transform="translate(0 0) scale(0.4)"><IconB size={1000} /></g>
+    <text x={440} y={268} fontFamily={FONT} fontWeight={800} fontSize={200} letterSpacing={-2}>
+      <tspan fill={dark ? "#FFF4DC" : B.ink}>sujhaav</tspan><tspan fill={B.coral}>sakha</tspan>
+    </text>
+    {tagline && <text x={448} y={420} fontFamily={FONT} fontWeight={800} fontSize={72} fill={dark ? B.yellow : B.tealDeep} letterSpacing={10}>BUSINESS KA DOST</text>}
+  </svg>
+);

@@ -7,7 +7,9 @@ import { BackgroundSet2 } from "./options2/BackgroundSet2";
 import { Ep001_2, EP001_DURATION } from "../episodes2/ep001_2/Ep001_2";
 import { EP001_BGS } from "../episodes2/ep001_2/backgrounds";
 import { LogoSheet2 } from "../brand2/LogoSheet2";
-import { IconA, IconB, IconC, Wordmark2 } from "../brand2/Logo2";
+import { IconA, IconB, IconC, Wordmark2, Lockup2 } from "../brand2/Logo2";
+import { Outro2, OUTRO2_FRAMES } from "../brand2/Outro2";
+import { BrandUsage2, Cover2 } from "../brand2/BrandUsage2";
 
 // Placeholder test reel. Real episodes from /episodes2 get registered here.
 const Test2: React.FC = () => (
@@ -26,6 +28,11 @@ export const Root2: React.FC = () => (
     <Still id="Logo-dp-B" component={() => <IconB size={1080} />} width={1080} height={1080} />
     <Still id="Logo-dp-C" component={() => <IconC size={1080} />} width={1080} height={1080} />
     <Still id="Logo-wordmark" component={() => <Wordmark2 width={2400} />} width={2400} height={960} />
+    <Still id="Logo-lockup" component={() => <Lockup2 width={1760} />} width={1760} height={400} />
+    <Still id="Logo-lockup-tagline" component={() => <Lockup2 width={1760} tagline />} width={1760} height={480} />
+    <Composition id="Outro2" component={Outro2} durationInFrames={OUTRO2_FRAMES} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
+    <Still id="Cover-ep001" component={Cover2} width={WIDTH2} height={HEIGHT2} />
+    <Still id="BrandUsage2" component={BrandUsage2} width={1620} height={1220} />
     <Still id="LogoSheet2" component={LogoSheet2} width={2400} height={1500} />
     <Still id="BackgroundSet2" component={BackgroundSet2} width={1600} height={1500} />
     <Still id="CastSheet2" component={CastSheet2} width={2400} height={1520} />
