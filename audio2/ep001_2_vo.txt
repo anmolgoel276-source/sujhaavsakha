@@ -1,11 +1,11 @@
-EPISODE 1 — VOICEOVER FOR ELEVENLABS (Sakha) — v5
+EPISODE 1 — VOICEOVER FOR ELEVENLABS (Sakha) — v6
 Paste the DEVANAGARI version into ElevenLabs (Hindi pronunciation is more natural).
 The ROMAN version is what the on-screen captions will show.
 Blank lines = natural pause between parts.
 
 ========== DEVANAGARI (paste this) ==========
 
-बारह साल से चाय बेच रहा है रमेश... और मुनाफ़ा? सिर्फ़ तीन सौ रुपये रोज़! वजह — एक छोटी सी ग़लती... जो शायद आप भी कर रहे हो।
+रमेश बारह साल से चाय बेच रहा है... और मुनाफ़ा? सिर्फ़ तीन सौ रुपये रोज़!
 
 सुबह पाँच से रात दस बजे तक, रमेश भट्टी के सामने खड़ा रहता है। उसकी अदरक-इलायची वाली चाय एकदम बढ़िया है। पर दुकान पे बस एक पुराना बोर्ड — "चाय, दस रुपये"। काँच का गिलास। लोग आते, जल्दी से पीते, और चले जाते। दिन के सौ कप — हज़ार रुपये। दूध, पत्ती, चीनी, गैस का ख़र्चा निकालो, तो बचते सिर्फ़ तीन सौ।
 
@@ -25,7 +25,7 @@ Blank lines = natural pause between parts.
 
 ========== ROMAN (captions) ==========
 
-Baarah saal se chai bech raha hai Ramesh... aur munafa? Sirf teen sau rupaye roz! Wajah — ek chhoti si galti... jo shayad aap bhi kar rahe ho.
+Ramesh baarah saal se chai bech raha hai... aur munafa? Sirf teen sau rupaye roz!
 
 Subah paanch se raat das baje tak, Ramesh bhatti ke saamne khada rehta hai. Uski adrak-elaichi wali chai ekdum badhiya hai. Par dukaan pe bas ek purana board — "Chai, das rupaye". Kaanch ka gilaas. Log aate, jaldi se peete, aur chale jaate. Din ke sau cup — hazaar rupaye. Doodh, patti, cheeni, gas ka kharcha nikaalo, toh bachte sirf teen sau.
 
