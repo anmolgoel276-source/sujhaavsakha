@@ -51,8 +51,14 @@ const INK: Record<Style2, { color: string; w: number }> = {
   vintage: { color: "#5B4A5E", w: 3 },
 };
 
-export const Person2: React.FC<{ look: Look2; palette: Palette2; style?: Style2; height?: number; flip?: boolean }> = ({
-  look, palette, style = "vintage", height = 800, flip = false,
+export type Mood2 = "happy" | "neutral" | "sad" | "worried" | "surprised" | "excited";
+
+export const Person2: React.FC<{
+  look: Look2; palette: Palette2; style?: Style2; height?: number; flip?: boolean;
+  mood?: Mood2;   // facial expression
+  blink?: number; // 0 = eyes open, 1 = eyes closed
+}> = ({
+  look, palette, style = "vintage", height = 800, flip = false, mood = "happy", blink = 0,
 }) => {
   const R = 92;
   const cx = 200, cy = 190;
@@ -330,7 +336,19 @@ export const Person2: React.FC<{ look: Look2; palette: Palette2; style?: Style2;
       )}
 
       {look.beard && <Shape d={`M ${cx - R * 0.9} ${cy + R * 0.15} Q ${cx - R * 0.85} ${cy + R * 1.05} ${cx} ${cy + R * 1.05} Q ${cx + R * 0.85} ${cy + R * 1.05} ${cx + R * 0.9} ${cy + R * 0.15} Q ${cx + R * 0.55} ${cy + R * 0.5} ${cx} ${cy + R * 0.5} Q ${cx - R * 0.55} ${cy + R * 0.5} ${cx - R * 0.9} ${cy + R * 0.15} Z`} fill={look.hair} />}
-      <path d={`M ${cx - R * 0.2} ${cy + R * 0.5} Q ${cx} ${cy + R * 0.66} ${cx + R * 0.2} ${cy + R * 0.5}`} stroke={ink} strokeWidth={sw + 0.5} fill="none" strokeLinecap="round" />
+      {mood === "surprised" ? (
+        <ellipse cx={cx} cy={cy + R * 0.58} rx={R * 0.1} ry={R * 0.13} fill="#7A3B3B" stroke={ink} strokeWidth={sw} />
+      ) : mood === "excited" ? (
+        <path d={`M ${cx - R * 0.26} ${cy + R * 0.48} Q ${cx} ${cy + R * 0.86} ${cx + R * 0.26} ${cy + R * 0.48} Z`} fill="#FFFFFF" stroke={ink} strokeWidth={sw} strokeLinejoin="round" />
+      ) : mood === "sad" ? (
+        <path d={`M ${cx - R * 0.18} ${cy + R * 0.64} Q ${cx} ${cy + R * 0.5} ${cx + R * 0.18} ${cy + R * 0.64}`} stroke={ink} strokeWidth={sw + 0.5} fill="none" strokeLinecap="round" />
+      ) : mood === "worried" ? (
+        <path d={`M ${cx - R * 0.18} ${cy + R * 0.6} q ${R * 0.09} ${-R * 0.06} ${R * 0.18} 0 q ${R * 0.09} ${R * 0.06} ${R * 0.18} 0`} stroke={ink} strokeWidth={sw + 0.5} fill="none" strokeLinecap="round" />
+      ) : mood === "neutral" ? (
+        <path d={`M ${cx - R * 0.16} ${cy + R * 0.58} L ${cx + R * 0.16} ${cy + R * 0.58}`} stroke={ink} strokeWidth={sw + 0.5} strokeLinecap="round" />
+      ) : (
+        <path d={`M ${cx - R * 0.2} ${cy + R * 0.5} Q ${cx} ${cy + R * 0.66} ${cx + R * 0.2} ${cy + R * 0.5}`} stroke={ink} strokeWidth={sw + 0.5} fill="none" strokeLinecap="round" />
+      )}
       {look.mustache && <Shape d={`M ${cx - R * 0.36} ${cy + R * 0.46} Q ${cx - R * 0.18} ${cy + R * 0.26} ${cx} ${cy + R * 0.37} Q ${cx + R * 0.18} ${cy + R * 0.26} ${cx + R * 0.36} ${cy + R * 0.46} Q ${cx} ${cy + R * 0.42} ${cx - R * 0.36} ${cy + R * 0.46} Z`} fill={look.hair} />}
       <path d={`M ${cx - 3} ${cy + R * 0.2} q 5 6 9 0`} stroke={ink} strokeWidth={2.2} fill="none" strokeLinecap="round" opacity={0.7} />
 
@@ -361,13 +379,23 @@ export const Person2: React.FC<{ look: Look2; palette: Palette2; style?: Style2;
         </>
       )}
 
-      <path d={`M ${cx - eyeDX - R * 0.14} ${eyeY - R * 0.25} q ${R * 0.14} ${-R * 0.08} ${R * 0.28} 0 M ${cx + eyeDX - R * 0.14} ${eyeY - R * 0.25} q ${R * 0.14} ${-R * 0.08} ${R * 0.28} 0`} stroke={look.hair} strokeWidth={female ? 3 : 4.5} strokeLinecap="round" fill="none" />
+      {(() => {
+        // inner-end lift: sad/worried raise inner ends; surprised raises both
+        const lift = mood === "sad" || mood === "worried" ? R * 0.1 : 0;
+        const up = mood === "surprised" || mood === "excited" ? R * 0.08 : 0;
+        const y = eyeY - R * 0.25 - up;
+        const L = `M ${cx - eyeDX - R * 0.14} ${y} q ${R * 0.14} ${-R * 0.08} ${R * 0.28} ${-lift}`;
+        const Rr = `M ${cx + eyeDX + R * 0.14} ${y} q ${-R * 0.14} ${-R * 0.08} ${-R * 0.28} ${-lift}`;
+        return <path d={`${L} ${Rr}`} stroke={look.hair} strokeWidth={female ? 3 : 4.5} strokeLinecap="round" fill="none" />;
+      })()}
       {[-1, 1].map((s) => {
         const ex = cx + s * eyeDX;
         if (style === "storybook") return <circle key={s} cx={ex} cy={eyeY} r={R * 0.065} fill={ink} />;
         if (style === "retro") return <g key={s}><circle cx={ex} cy={eyeY} r={R * 0.08} fill={ink} /><circle cx={ex + 2.5} cy={eyeY - 2.5} r={R * 0.025} fill="#FFF" /></g>;
         const k = kid ? 1.2 : 1;
-        return <g key={s}><ellipse cx={ex} cy={eyeY} rx={R * 0.075 * k} ry={R * 0.11 * k} fill={ink} /><circle cx={ex + 2.5} cy={eyeY - 4} r={R * 0.028 * k} fill="#FFF" /></g>;
+        if (blink > 0.6) return <path key={s} d={`M ${ex - R * 0.09} ${eyeY} q ${R * 0.09} ${R * 0.06} ${R * 0.18} 0`} stroke={ink} strokeWidth={sw + 0.5} fill="none" strokeLinecap="round" />;
+        const sq = mood === "sad" ? 0.8 : 1;
+        return <g key={s}><ellipse cx={ex} cy={eyeY} rx={R * 0.075 * k} ry={R * 0.11 * k * sq * (1 - blink)} fill={ink} />{blink < 0.3 && <circle cx={ex + 2.5} cy={eyeY - 4} r={R * 0.028 * k} fill="#FFF" />}</g>;
       })}
       {female && [-1, 1].map((s) => <path key={s} d={`M ${cx + s * (eyeDX + R * 0.07)} ${eyeY - R * 0.04} l ${s * R * 0.07} ${-R * 0.05}`} stroke={ink} strokeWidth={2.2} strokeLinecap="round" />)}
       {look.glasses && (

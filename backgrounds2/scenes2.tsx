@@ -7,7 +7,7 @@ import type { Palette2 } from "../src2/palettes2";
 
 export const INK2 = "#5B4A5E";
 const W = 1080, H = 1920;
-const FONT = "DejaVu Sans, sans-serif";
+const FONT = "'Baloo 2', DejaVu Sans, sans-serif";
 
 type SceneProps = { p: Palette2; sign?: string };
 
@@ -100,6 +100,32 @@ const Bubbles: React.FC<{ x: number; y: number }> = ({ x, y }) => (
   </>
 );
 
+
+/** Shop signboard that splits long names onto two lines. */
+export const SignBoard2: React.FC<{ text: string; fill: string; x?: number; y?: number; w?: number }> = ({ text, fill, x = 540, y = 590, w = 560 }) => {
+  const words = text.split(" ");
+  let lines = [text];
+  if (text.length > 16 && words.length > 1) {
+    let best = 1, diff = 1e9;
+    for (let k = 1; k < words.length; k++) {
+      const d = Math.abs(words.slice(0, k).join(" ").length - words.slice(k).join(" ").length);
+      if (d < diff) { diff = d; best = k; }
+    }
+    lines = [words.slice(0, best).join(" "), words.slice(best).join(" ")];
+  }
+  const maxLen = Math.max(...lines.map((l) => l.length));
+  const size = Math.min(60, (w - 60) / (0.52 * maxLen));
+  const h = lines.length === 1 ? 140 : 70 + size * 2.1;
+  return (
+    <g>
+      <Box x={x - w / 2} y={y - h / 2} w={w} h={h} rx={20} fill={fill} />
+      {lines.map((l, i) => (
+        <Txt key={i} x={x} y={y + (i - (lines.length - 1) / 2) * size * 1.12 + size * 0.36} size={size} fill="#FFFDF6">{l}</Txt>
+      ))}
+    </g>
+  );
+};
+
 // ---------- 1. CHAI STALL (food) ----------
 export const ChaiStall2: React.FC<SceneProps> = ({ p, sign = "Ramesh Chai" }) => (
   <Storybook2 id="chai" bg={p.bg} light={p.highlight}
@@ -110,8 +136,7 @@ export const ChaiStall2: React.FC<SceneProps> = ({ p, sign = "Ramesh Chai" }) =>
       <Box x={150} y={720} w={26} h={700} fill="#9C6B45" /><Box x={904} y={720} w={26} h={700} fill="#9C6B45" />
       {Array.from({ length: 9 }).map((_, i) => <path key={i} d={`M ${100 + i * 98} 700 h 98 v 70 q -49 56 -98 0 Z`} fill={i % 2 ? "#FFFDF6" : p.accent} stroke={INK2} strokeWidth={3} />)}
       <Box x={96} y={680} w={888} h={30} rx={8} fill={p.accent} />
-      <Box x={290} y={520} w={500} h={140} rx={20} fill={p.primary} />
-      <Txt x={540} y={605} size={56} fill="#FFFDF6">{sign}</Txt>
+      <SignBoard2 text={sign} fill={p.primary} />
       <Box x={170} y={1080} w={740} h={40} rx={10} fill="#B07A4F" /><Box x={190} y={1120} w={700} h={290} fill="#C98F5E" />
       {[1, 2, 3, 4].map((i) => <path key={i} d={`M ${190 + i * 140} 1120 v 290`} stroke={INK2} strokeWidth={2} opacity={0.35} />)}
       {[0, 1, 2].map((i) => (

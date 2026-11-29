@@ -5,7 +5,7 @@
 ## Channel
 - **Name:** sujhaavsakha (Instagram)
 - **Topic:** Short animated reels about what businesses get wrong, and what they can change to get more revenue, more customers walking in, and lower costs.
-- **Format:** Vertical reel, 1080 × 1920, 30 fps. Composition IDs end in `2` (e.g. `Ep001_2`).
+- **Format:** Vertical reel, 1080 × 1920, 30 fps. Composition IDs end in `-2` (e.g. `Ep001-2`; Remotion forbids underscores).
 - **Language:** Mostly Hindi / Hinglish. On-screen text in simple Hinglish (Roman script) so it reads fast; key numbers in digits (₹, %).
 - **Target viewer:** Small business owners in India and people planning to start one. Age 20–45 (core 25–40).
 - **Typical length:** 60–120 s. Aim for ~75–90 s unless the story needs more.
@@ -70,10 +70,12 @@
 
 ## Episode workflow
 1. Read LESSONS2.md.
-2. Script + storyboard → /storyboards2/epNNN2.md
-3. Voiceover: script saved as /audio2/epNNN_2_vo.txt (Devanagari for ElevenLabs + Roman Hinglish for captions). User generates it in ElevenLabs → /audio2/epNNN2.mp3, then `npm run transcribe -- audio2/epNNN2.mp3` → word timings (`.words2.json`)
-4. Build scene code → /episodes2/epNNN2/
-5. Render → /renders2/epNNN2.mp4
+2. Script + storyboard → `storyboards2/epNNN_2.md`; voiceover text → `audio2/epNNN_2_vo.txt` (Devanagari + Roman, same word count per paragraph) and `audio2/epNNN_2_elevenlabs.txt` (Devanagari + emotion tags, no pause tags).
+3. User generates the voice in ElevenLabs (Eleven v3) → save as `audio2/epNNN_2_raw.mp3`.
+4. Fit to length: `python3 scripts2/tighten-pauses2.py audio2/epNNN_2_raw.mp3 /tmp/x.wav 0.40 0.75 -48` (keeps sighs) → `ffmpeg -i /tmp/x.wav -af atempo=1.2 audio2/epNNN_2.mp3` (pick the factor that lands ≈ 2:00).
+5. Word timings: `python3 scripts2/chunk-transcribe2.py audio2/epNNN_2.mp3 whisper2/epNNN_chunks.json small hi` → `python3 scripts2/align2.py whisper2/epNNN_chunks.json audio2/epNNN_2_vo.txt episodes2/epNNN_2/words2.json`.
+6. Build scenes → `episodes2/epNNN_2/EpNNN_2.tsx` (animations triggered by spoken words), register in `src2/Root2.tsx` as `EpNNN-2`.
+7. Check stills, then render → `renders2/epNNN_2.mp4`.
 
 ## Folders
 | Folder | What goes in it |

@@ -1,9 +1,11 @@
 # Shorten long pauses in a voiceover (keeps the voice untouched, only cuts silence).
-# Usage: python3 scripts2/tighten-pauses2.py in.mp3 out.wav [max_pause_s] [long_pause_s]
+# Usage: python3 scripts2/tighten-pauses2.py in.mp3 out.wav [max_pause_s] [long_pause_s] [silence_db]
+# silence_db: quieter than this counts as silence. -48 keeps breaths/sighs; -38 is more aggressive.
 import subprocess, sys, wave, numpy as np
 src, dst = sys.argv[1], sys.argv[2]
-MAXP = float(sys.argv[3]) if len(sys.argv) > 3 else 0.30   # normal pause kept
-LONGP = float(sys.argv[4]) if len(sys.argv) > 4 else 0.55  # paragraph pause kept
+MAXP = float(sys.argv[3]) if len(sys.argv) > 3 else 0.40   # normal pause kept
+LONGP = float(sys.argv[4]) if len(sys.argv) > 4 else 0.75  # paragraph pause kept
+THR = float(sys.argv[5]) if len(sys.argv) > 5 else -48.0   # silence threshold (dB)
 SR = 44100
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
 x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
@@ -11,7 +13,7 @@ win = int(0.02 * SR)
 n = len(x) // win
 rms = np.sqrt((x[: n * win].reshape(n, win) ** 2).mean(axis=1) + 1e-12)
 db = 20 * np.log10(rms)
-silent = db < -38
+silent = db < THR
 keep = np.ones(len(x), dtype=bool)
 i = 0; cut = 0.0; gaps = 0
 while i < n:

@@ -1,0 +1,9116 @@
+[
+  {
+    "text": "�",
+    "startMs": 60,
+    "endMs": 90,
+    "timestampMs": 240,
+    "confidence": 0.824459
+  },
+  {
+    "text": "�",
+    "startMs": 90,
+    "endMs": 90,
+    "timestampMs": 240,
+    "confidence": 0.848555
+  },
+  {
+    "text": "म",
+    "startMs": 90,
+    "endMs": 180,
+    "timestampMs": 300,
+    "confidence": 0.672391
+  },
+  {
+    "text": "े",
+    "startMs": 180,
+    "endMs": 270,
+    "timestampMs": 420,
+    "confidence": 0.772437
+  },
+  {
+    "text": "�",
+    "startMs": 270,
+    "endMs": 330,
+    "timestampMs": 500,
+    "confidence": 0.888455
+  },
+  {
+    "text": "�",
+    "startMs": 330,
+    "endMs": 360,
+    "timestampMs": 500,
+    "confidence": 0.889517
+  },
+  {
+    "text": " �",
+    "startMs": 360,
+    "endMs": 420,
+    "timestampMs": 700,
+    "confidence": 0.768693
+  },
+  {
+    "text": "�",
+    "startMs": 420,
+    "endMs": 450,
+    "timestampMs": 700,
+    "confidence": 0.592444
+  },
+  {
+    "text": "ा",
+    "startMs": 450,
+    "endMs": 540,
+    "timestampMs": 800,
+    "confidence": 0.957614
+  },
+  {
+    "text": "र",
+    "startMs": 540,
+    "endMs": 630,
+    "timestampMs": 860,
+    "confidence": 0.877159
+  },
+  {
+    "text": "ा",
+    "startMs": 630,
+    "endMs": 720,
+    "timestampMs": 920,
+    "confidence": 0.954112
+  },
+  {
+    "text": " स",
+    "startMs": 720,
+    "endMs": 810,
+    "timestampMs": 1100,
+    "confidence": 0.792136
+  },
+  {
+    "text": "ा",
+    "startMs": 810,
+    "endMs": 900,
+    "timestampMs": 1180,
+    "confidence": 0.943792
+  },
+  {
+    "text": "ल",
+    "startMs": 900,
+    "endMs": 990,
+    "timestampMs": 1220,
+    "confidence": 0.823862
+  },
+  {
+    "text": " स",
+    "startMs": 990,
+    "endMs": 1080,
+    "timestampMs": 1320,
+    "confidence": 0.868745
+  },
+  {
+    "text": "े",
+    "startMs": 1080,
+    "endMs": 1170,
+    "timestampMs": 1380,
+    "confidence": 0.835818
+  },
+  {
+    "text": " �",
+    "startMs": 1170,
+    "endMs": 1240,
+    "timestampMs": 1440,
+    "confidence": 0.875759
+  },
+  {
+    "text": "�",
+    "startMs": 1240,
+    "endMs": 1260,
+    "timestampMs": 1440,
+    "confidence": 0.924787
+  },
+  {
+    "text": "ा",
+    "startMs": 1260,
+    "endMs": 1380,
+    "timestampMs": 1520,
+    "confidence": 0.860419
+  },
+  {
+    "text": "�",
+    "startMs": 1380,
+    "endMs": 1410,
+    "timestampMs": 1540,
+    "confidence": 0.557038
+  },
+  {
+    "text": "�",
+    "startMs": 1410,
+    "endMs": 1440,
+    "timestampMs": 1540,
+    "confidence": 0.551691
+  },
+  {
+    "text": " �",
+    "startMs": 1440,
+    "endMs": 1500,
+    "timestampMs": 1660,
+    "confidence": 0.909019
+  },
+  {
+    "text": "�",
+    "startMs": 1500,
+    "endMs": 1530,
+    "timestampMs": 1660,
+    "confidence": 0.76713
+  },
+  {
+    "text": "े",
+    "startMs": 1530,
+    "endMs": 1620,
+    "timestampMs": 1680,
+    "confidence": 0.918483
+  },
+  {
+    "text": "�",
+    "startMs": 1620,
+    "endMs": 1680,
+    "timestampMs": 1740,
+    "confidence": 0.960495
+  },
+  {
+    "text": "�",
+    "startMs": 1680,
+    "endMs": 1710,
+    "timestampMs": 1740,
+    "confidence": 0.860721
+  },
+  {
+    "text": " �",
+    "startMs": 1710,
+    "endMs": 1770,
+    "timestampMs": 1840,
+    "confidence": 0.637157
+  },
+  {
+    "text": "�",
+    "startMs": 1770,
+    "endMs": 1800,
+    "timestampMs": 1840,
+    "confidence": 0.956009
+  },
+  {
+    "text": "ह",
+    "startMs": 1800,
+    "endMs": 1890,
+    "timestampMs": 1900,
+    "confidence": 0.92697
+  },
+  {
+    "text": "ा",
+    "startMs": 1890,
+    "endMs": 1980,
+    "timestampMs": 1960,
+    "confidence": 0.994285
+  },
+  {
+    "text": " ह",
+    "startMs": 1980,
+    "endMs": 2070,
+    "timestampMs": 2100,
+    "confidence": 0.907984
+  },
+  {
+    "text": "ै",
+    "startMs": 2070,
+    "endMs": 2300,
+    "timestampMs": 2140,
+    "confidence": 0.972975
+  },
+  {
+    "text": " �",
+    "startMs": 2300,
+    "endMs": 2400,
+    "timestampMs": 2560,
+    "confidence": 0.878473
+  },
+  {
+    "text": "�",
+    "startMs": 2400,
+    "endMs": 2490,
+    "timestampMs": 2560,
+    "confidence": 0.88109
+  },
+  {
+    "text": "र",
+    "startMs": 2490,
+    "endMs": 2510,
+    "timestampMs": 2620,
+    "confidence": 0.996618
+  },
+  {
+    "text": " म",
+    "startMs": 2510,
+    "endMs": 2620,
+    "timestampMs": 2760,
+    "confidence": 0.79453
+  },
+  {
+    "text": "�",
+    "startMs": 2620,
+    "endMs": 2690,
+    "timestampMs": 2760,
+    "confidence": 0.829595
+  },
+  {
+    "text": "�",
+    "startMs": 2690,
+    "endMs": 2720,
+    "timestampMs": 2760,
+    "confidence": 0.675258
+  },
+  {
+    "text": "न",
+    "startMs": 2720,
+    "endMs": 2830,
+    "timestampMs": 2800,
+    "confidence": 0.936826
+  },
+  {
+    "text": "ा",
+    "startMs": 2830,
+    "endMs": 2940,
+    "timestampMs": 2840,
+    "confidence": 0.95743
+  },
+  {
+    "text": "�",
+    "startMs": 2940,
+    "endMs": 3040,
+    "timestampMs": 2900,
+    "confidence": 0.859275
+  },
+  {
+    "text": "�",
+    "startMs": 3040,
+    "endMs": 3220,
+    "timestampMs": 2900,
+    "confidence": 0.404969
+  },
+  {
+    "text": "ा",
+    "startMs": 3220,
+    "endMs": 3340,
+    "timestampMs": 3000,
+    "confidence": 0.899865
+  },
+  {
+    "text": " स",
+    "startMs": 3340,
+    "endMs": 3380,
+    "timestampMs": 3480,
+    "confidence": 0.139282
+  },
+  {
+    "text": "र",
+    "startMs": 3380,
+    "endMs": 3460,
+    "timestampMs": 3580,
+    "confidence": 0.342769
+  },
+  {
+    "text": "्",
+    "startMs": 3460,
+    "endMs": 3580,
+    "timestampMs": 3600,
+    "confidence": 0.379632
+  },
+  {
+    "text": "�",
+    "startMs": 3580,
+    "endMs": 3650,
+    "timestampMs": 3660,
+    "confidence": 0.899486
+  },
+  {
+    "text": "�",
+    "startMs": 3650,
+    "endMs": 3780,
+    "timestampMs": 3660,
+    "confidence": 0.53921
+  },
+  {
+    "text": " �",
+    "startMs": 3780,
+    "endMs": 3790,
+    "timestampMs": 3880,
+    "confidence": 0.705432
+  },
+  {
+    "text": "�",
+    "startMs": 3790,
+    "endMs": 3820,
+    "timestampMs": 3880,
+    "confidence": 0.447558
+  },
+  {
+    "text": "ी",
+    "startMs": 3820,
+    "endMs": 3940,
+    "timestampMs": 3920,
+    "confidence": 0.906938
+  },
+  {
+    "text": "न",
+    "startMs": 3940,
+    "endMs": 4080,
+    "timestampMs": 4020,
+    "confidence": 0.598771
+  },
+  {
+    "text": " स",
+    "startMs": 4080,
+    "endMs": 4180,
+    "timestampMs": 4160,
+    "confidence": 0.508988
+  },
+  {
+    "text": "ो",
+    "startMs": 4180,
+    "endMs": 4330,
+    "timestampMs": 4200,
+    "confidence": 0.845316
+  },
+  {
+    "text": " �",
+    "startMs": 4330,
+    "endMs": 4380,
+    "timestampMs": 4320,
+    "confidence": 0.794015
+  },
+  {
+    "text": "�",
+    "startMs": 4380,
+    "endMs": 4420,
+    "timestampMs": 4320,
+    "confidence": 0.900149
+  },
+  {
+    "text": "�",
+    "startMs": 4420,
+    "endMs": 4500,
+    "timestampMs": 4340,
+    "confidence": 0.458383
+  },
+  {
+    "text": "�",
+    "startMs": 4500,
+    "endMs": 4540,
+    "timestampMs": 4340,
+    "confidence": 0.566492
+  },
+  {
+    "text": "�",
+    "startMs": 4540,
+    "endMs": 4620,
+    "timestampMs": 4340,
+    "confidence": 0.897084
+  },
+  {
+    "text": "�",
+    "startMs": 4620,
+    "endMs": 4660,
+    "timestampMs": 4340,
+    "confidence": 0.634755
+  },
+  {
+    "text": "े",
+    "startMs": 4660,
+    "endMs": 4780,
+    "timestampMs": 4420,
+    "confidence": 0.558152
+  },
+  {
+    "text": " �",
+    "startMs": 4780,
+    "endMs": 4900,
+    "timestampMs": 4600,
+    "confidence": 0.624294
+  },
+  {
+    "text": "�",
+    "startMs": 4900,
+    "endMs": 5020,
+    "timestampMs": 4600,
+    "confidence": 0.990352
+  },
+  {
+    "text": "ो",
+    "startMs": 5020,
+    "endMs": 5100,
+    "timestampMs": 4680,
+    "confidence": 0.953106
+  },
+  {
+    "text": "�",
+    "startMs": 5100,
+    "endMs": 5240,
+    "timestampMs": 4820,
+    "confidence": 0.69132
+  },
+  {
+    "text": "�",
+    "startMs": 5240,
+    "endMs": 5240,
+    "timestampMs": 4820,
+    "confidence": 0.953221
+  },
+  {
+    "text": " स",
+    "startMs": 5240,
+    "endMs": 5420,
+    "timestampMs": 5620,
+    "confidence": 0.930464
+  },
+  {
+    "text": "�",
+    "startMs": 5420,
+    "endMs": 5450,
+    "timestampMs": 5680,
+    "confidence": 0.890653
+  },
+  {
+    "text": "�",
+    "startMs": 5450,
+    "endMs": 5520,
+    "timestampMs": 5680,
+    "confidence": 0.807031
+  },
+  {
+    "text": "�",
+    "startMs": 5520,
+    "endMs": 5520,
+    "timestampMs": 5740,
+    "confidence": 0.973708
+  },
+  {
+    "text": "�",
+    "startMs": 5520,
+    "endMs": 5550,
+    "timestampMs": 5740,
+    "confidence": 0.460173
+  },
+  {
+    "text": "ह",
+    "startMs": 5550,
+    "endMs": 5660,
+    "timestampMs": 5820,
+    "confidence": 0.423179
+  },
+  {
+    "text": "े",
+    "startMs": 5660,
+    "endMs": 5770,
+    "timestampMs": 5860,
+    "confidence": 0.850136
+  },
+  {
+    "text": " �",
+    "startMs": 5770,
+    "endMs": 5840,
+    "timestampMs": 6060,
+    "confidence": 0.885148
+  },
+  {
+    "text": "�",
+    "startMs": 5840,
+    "endMs": 5960,
+    "timestampMs": 6060,
+    "confidence": 0.868898
+  },
+  {
+    "text": "ा",
+    "startMs": 5960,
+    "endMs": 5980,
+    "timestampMs": 6140,
+    "confidence": 0.807048
+  },
+  {
+    "text": "�",
+    "startMs": 5980,
+    "endMs": 6050,
+    "timestampMs": 6240,
+    "confidence": 0.953284
+  },
+  {
+    "text": "�",
+    "startMs": 6050,
+    "endMs": 6080,
+    "timestampMs": 6240,
+    "confidence": 0.574734
+  },
+  {
+    "text": " स",
+    "startMs": 6080,
+    "endMs": 6230,
+    "timestampMs": 6400,
+    "confidence": 0.742177
+  },
+  {
+    "text": "े",
+    "startMs": 6230,
+    "endMs": 6290,
+    "timestampMs": 6460,
+    "confidence": 0.991654
+  },
+  {
+    "text": " �",
+    "startMs": 6290,
+    "endMs": 6370,
+    "timestampMs": 6640,
+    "confidence": 0.972451
+  },
+  {
+    "text": "�",
+    "startMs": 6370,
+    "endMs": 6400,
+    "timestampMs": 6640,
+    "confidence": 0.978224
+  },
+  {
+    "text": "ा",
+    "startMs": 6400,
+    "endMs": 6510,
+    "timestampMs": 6700,
+    "confidence": 0.951831
+  },
+  {
+    "text": "त",
+    "startMs": 6510,
+    "endMs": 6620,
+    "timestampMs": 6780,
+    "confidence": 0.516106
+  },
+  {
+    "text": " �",
+    "startMs": 6620,
+    "endMs": 6690,
+    "timestampMs": 6960,
+    "confidence": 0.881468
+  },
+  {
+    "text": "�",
+    "startMs": 6690,
+    "endMs": 6760,
+    "timestampMs": 6960,
+    "confidence": 0.387401
+  },
+  {
+    "text": "स",
+    "startMs": 6760,
+    "endMs": 6830,
+    "timestampMs": 7020,
+    "confidence": 0.89299
+  },
+  {
+    "text": " �",
+    "startMs": 6830,
+    "endMs": 6900,
+    "timestampMs": 7120,
+    "confidence": 0.696716
+  },
+  {
+    "text": "�",
+    "startMs": 6900,
+    "endMs": 6930,
+    "timestampMs": 7120,
+    "confidence": 0.763518
+  },
+  {
+    "text": "�",
+    "startMs": 6930,
+    "endMs": 7000,
+    "timestampMs": 7200,
+    "confidence": 0.92746
+  },
+  {
+    "text": "�",
+    "startMs": 7000,
+    "endMs": 7030,
+    "timestampMs": 7200,
+    "confidence": 0.747364
+  },
+  {
+    "text": "े",
+    "startMs": 7030,
+    "endMs": 7140,
+    "timestampMs": 7280,
+    "confidence": 0.745451
+  },
+  {
+    "text": " �",
+    "startMs": 7140,
+    "endMs": 7210,
+    "timestampMs": 7360,
+    "confidence": 0.862621
+  },
+  {
+    "text": "�",
+    "startMs": 7210,
+    "endMs": 7240,
+    "timestampMs": 7360,
+    "confidence": 0.49226
+  },
+  {
+    "text": "क",
+    "startMs": 7240,
+    "endMs": 7600,
+    "timestampMs": 7480,
+    "confidence": 0.895772
+  },
+  {
+    "text": " �",
+    "startMs": 7600,
+    "endMs": 7650,
+    "timestampMs": 7900,
+    "confidence": 0.953643
+  },
+  {
+    "text": "�",
+    "startMs": 7650,
+    "endMs": 7750,
+    "timestampMs": 7900,
+    "confidence": 0.963323
+  },
+  {
+    "text": "म",
+    "startMs": 7750,
+    "endMs": 7780,
+    "timestampMs": 7960,
+    "confidence": 0.976276
+  },
+  {
+    "text": "े",
+    "startMs": 7780,
+    "endMs": 7830,
+    "timestampMs": 8060,
+    "confidence": 0.975727
+  },
+  {
+    "text": "�",
+    "startMs": 7830,
+    "endMs": 7880,
+    "timestampMs": 8180,
+    "confidence": 0.983492
+  },
+  {
+    "text": "�",
+    "startMs": 7880,
+    "endMs": 7900,
+    "timestampMs": 8180,
+    "confidence": 0.983123
+  },
+  {
+    "text": " �",
+    "startMs": 7900,
+    "endMs": 7950,
+    "timestampMs": 8360,
+    "confidence": 0.975013
+  },
+  {
+    "text": "�",
+    "startMs": 7950,
+    "endMs": 7970,
+    "timestampMs": 8360,
+    "confidence": 0.72027
+  },
+  {
+    "text": "�",
+    "startMs": 7970,
+    "endMs": 8020,
+    "timestampMs": 8400,
+    "confidence": 0.739575
+  },
+  {
+    "text": "�",
+    "startMs": 8020,
+    "endMs": 8040,
+    "timestampMs": 8460,
+    "confidence": 0.482306
+  },
+  {
+    "text": "्",
+    "startMs": 8040,
+    "endMs": 8120,
+    "timestampMs": 8520,
+    "confidence": 0.36258
+  },
+  {
+    "text": "�",
+    "startMs": 8120,
+    "endMs": 8170,
+    "timestampMs": 8520,
+    "confidence": 0.60223
+  },
+  {
+    "text": "�",
+    "startMs": 8170,
+    "endMs": 8190,
+    "timestampMs": 8520,
+    "confidence": 0.898594
+  },
+  {
+    "text": "ी",
+    "startMs": 8190,
+    "endMs": 8270,
+    "timestampMs": 8560,
+    "confidence": 0.891916
+  },
+  {
+    "text": " क",
+    "startMs": 8270,
+    "endMs": 8350,
+    "timestampMs": 8680,
+    "confidence": 0.928996
+  },
+  {
+    "text": "े",
+    "startMs": 8350,
+    "endMs": 8480,
+    "timestampMs": 8740,
+    "confidence": 0.909585
+  },
+  {
+    "text": " स",
+    "startMs": 8480,
+    "endMs": 8510,
+    "timestampMs": 8800,
+    "confidence": 0.900834
+  },
+  {
+    "text": "ा",
+    "startMs": 8510,
+    "endMs": 8600,
+    "timestampMs": 8840,
+    "confidence": 0.922272
+  },
+  {
+    "text": "म",
+    "startMs": 8600,
+    "endMs": 8670,
+    "timestampMs": 8880,
+    "confidence": 0.847304
+  },
+  {
+    "text": "न",
+    "startMs": 8670,
+    "endMs": 8750,
+    "timestampMs": 8960,
+    "confidence": 0.85925
+  },
+  {
+    "text": "े",
+    "startMs": 8750,
+    "endMs": 8830,
+    "timestampMs": 9000,
+    "confidence": 0.992526
+  },
+  {
+    "text": " �",
+    "startMs": 8830,
+    "endMs": 8880,
+    "timestampMs": 9100,
+    "confidence": 0.474016
+  },
+  {
+    "text": "�",
+    "startMs": 8880,
+    "endMs": 8900,
+    "timestampMs": 9100,
+    "confidence": 0.965894
+  },
+  {
+    "text": "�",
+    "startMs": 8900,
+    "endMs": 8950,
+    "timestampMs": 9120,
+    "confidence": 0.664488
+  },
+  {
+    "text": "�",
+    "startMs": 8950,
+    "endMs": 8970,
+    "timestampMs": 9120,
+    "confidence": 0.698789
+  },
+  {
+    "text": "ा",
+    "startMs": 8970,
+    "endMs": 9050,
+    "timestampMs": 9160,
+    "confidence": 0.865781
+  },
+  {
+    "text": " �",
+    "startMs": 9050,
+    "endMs": 9100,
+    "timestampMs": 9240,
+    "confidence": 0.486472
+  },
+  {
+    "text": "�",
+    "startMs": 9100,
+    "endMs": 9120,
+    "timestampMs": 9240,
+    "confidence": 0.916217
+  },
+  {
+    "text": "ह",
+    "startMs": 9120,
+    "endMs": 9200,
+    "timestampMs": 9320,
+    "confidence": 0.800384
+  },
+  {
+    "text": "त",
+    "startMs": 9200,
+    "endMs": 9280,
+    "timestampMs": 9420,
+    "confidence": 0.828013
+  },
+  {
+    "text": "ा",
+    "startMs": 9280,
+    "endMs": 9370,
+    "timestampMs": 9460,
+    "confidence": 0.995676
+  },
+  {
+    "text": " ह",
+    "startMs": 9370,
+    "endMs": 9440,
+    "timestampMs": 9580,
+    "confidence": 0.980488
+  },
+  {
+    "text": "ै",
+    "startMs": 9440,
+    "endMs": 9840,
+    "timestampMs": 9620,
+    "confidence": 0.994395
+  },
+  {
+    "text": " �",
+    "startMs": 9840,
+    "endMs": 9910,
+    "timestampMs": 10060,
+    "confidence": 0.924508
+  },
+  {
+    "text": "�",
+    "startMs": 9910,
+    "endMs": 9970,
+    "timestampMs": 10060,
+    "confidence": 0.791476
+  },
+  {
+    "text": "स",
+    "startMs": 9970,
+    "endMs": 9990,
+    "timestampMs": 10080,
+    "confidence": 0.914332
+  },
+  {
+    "text": "क",
+    "startMs": 9990,
+    "endMs": 10070,
+    "timestampMs": 10180,
+    "confidence": 0.907021
+  },
+  {
+    "text": "ी",
+    "startMs": 10070,
+    "endMs": 10150,
+    "timestampMs": 10220,
+    "confidence": 0.912511
+  },
+  {
+    "text": " �",
+    "startMs": 10150,
+    "endMs": 10200,
+    "timestampMs": 10440,
+    "confidence": 0.951988
+  },
+  {
+    "text": "�",
+    "startMs": 10200,
+    "endMs": 10220,
+    "timestampMs": 10440,
+    "confidence": 0.48124
+  },
+  {
+    "text": "�",
+    "startMs": 10220,
+    "endMs": 10290,
+    "timestampMs": 10440,
+    "confidence": 0.986636
+  },
+  {
+    "text": "�",
+    "startMs": 10290,
+    "endMs": 10320,
+    "timestampMs": 10440,
+    "confidence": 0.91039
+  },
+  {
+    "text": "्",
+    "startMs": 10320,
+    "endMs": 10370,
+    "timestampMs": 10480,
+    "confidence": 0.730892
+  },
+  {
+    "text": "र",
+    "startMs": 10370,
+    "endMs": 10450,
+    "timestampMs": 10540,
+    "confidence": 0.897046
+  },
+  {
+    "text": "ा",
+    "startMs": 10450,
+    "endMs": 10530,
+    "timestampMs": 10560,
+    "confidence": 0.421855
+  },
+  {
+    "text": " क",
+    "startMs": 10530,
+    "endMs": 10610,
+    "timestampMs": 10660,
+    "confidence": 0.557481
+  },
+  {
+    "text": "ि",
+    "startMs": 10610,
+    "endMs": 10690,
+    "timestampMs": 10680,
+    "confidence": 0.690308
+  },
+  {
+    "text": "ल",
+    "startMs": 10690,
+    "endMs": 10770,
+    "timestampMs": 10780,
+    "confidence": 0.84346
+  },
+  {
+    "text": "ा",
+    "startMs": 10770,
+    "endMs": 10870,
+    "timestampMs": 10800,
+    "confidence": 0.89284
+  },
+  {
+    "text": "�",
+    "startMs": 10870,
+    "endMs": 10900,
+    "timestampMs": 10840,
+    "confidence": 0.902665
+  },
+  {
+    "text": "�",
+    "startMs": 10900,
+    "endMs": 10920,
+    "timestampMs": 10840,
+    "confidence": 0.530544
+  },
+  {
+    "text": "�",
+    "startMs": 10920,
+    "endMs": 10970,
+    "timestampMs": 10900,
+    "confidence": 0.837706
+  },
+  {
+    "text": "�",
+    "startMs": 10970,
+    "endMs": 10990,
+    "timestampMs": 10900,
+    "confidence": 0.64866
+  },
+  {
+    "text": "ी",
+    "startMs": 10990,
+    "endMs": 11070,
+    "timestampMs": 10960,
+    "confidence": 0.864598
+  },
+  {
+    "text": " �",
+    "startMs": 11070,
+    "endMs": 11120,
+    "timestampMs": 11060,
+    "confidence": 0.915177
+  },
+  {
+    "text": "�",
+    "startMs": 11120,
+    "endMs": 11140,
+    "timestampMs": 11060,
+    "confidence": 0.779302
+  },
+  {
+    "text": "ा",
+    "startMs": 11140,
+    "endMs": 11240,
+    "timestampMs": 11060,
+    "confidence": 0.752079
+  },
+  {
+    "text": "ल",
+    "startMs": 11240,
+    "endMs": 11300,
+    "timestampMs": 11120,
+    "confidence": 0.886788
+  },
+  {
+    "text": "ी",
+    "startMs": 11300,
+    "endMs": 11380,
+    "timestampMs": 11200,
+    "confidence": 0.954693
+  },
+  {
+    "text": " �",
+    "startMs": 11380,
+    "endMs": 11430,
+    "timestampMs": 11340,
+    "confidence": 0.898136
+  },
+  {
+    "text": "�",
+    "startMs": 11430,
+    "endMs": 11450,
+    "timestampMs": 11340,
+    "confidence": 0.982381
+  },
+  {
+    "text": "ा",
+    "startMs": 11450,
+    "endMs": 11530,
+    "timestampMs": 11420,
+    "confidence": 0.981384
+  },
+  {
+    "text": "�",
+    "startMs": 11530,
+    "endMs": 11840,
+    "timestampMs": 11520,
+    "confidence": 0.419783
+  },
+  {
+    "text": "�",
+    "startMs": 11840,
+    "endMs": 11850,
+    "timestampMs": 11520,
+    "confidence": 0.62834
+  },
+  {
+    "text": " �",
+    "startMs": 11850,
+    "endMs": 11910,
+    "timestampMs": 11960,
+    "confidence": 0.310364
+  },
+  {
+    "text": "�",
+    "startMs": 11910,
+    "endMs": 11940,
+    "timestampMs": 11960,
+    "confidence": 0.907805
+  },
+  {
+    "text": "क",
+    "startMs": 11940,
+    "endMs": 12080,
+    "timestampMs": 12100,
+    "confidence": 0.970532
+  },
+  {
+    "text": " �",
+    "startMs": 12080,
+    "endMs": 12110,
+    "timestampMs": 12220,
+    "confidence": 0.910522
+  },
+  {
+    "text": "�",
+    "startMs": 12110,
+    "endMs": 12140,
+    "timestampMs": 12220,
+    "confidence": 0.8121
+  },
+  {
+    "text": "म",
+    "startMs": 12140,
+    "endMs": 12240,
+    "timestampMs": 12320,
+    "confidence": 0.419701
+  },
+  {
+    "text": " �",
+    "startMs": 12240,
+    "endMs": 12310,
+    "timestampMs": 12480,
+    "confidence": 0.575775
+  },
+  {
+    "text": "�",
+    "startMs": 12310,
+    "endMs": 12340,
+    "timestampMs": 12480,
+    "confidence": 0.779605
+  },
+  {
+    "text": "�",
+    "startMs": 12340,
+    "endMs": 12410,
+    "timestampMs": 12480,
+    "confidence": 0.716428
+  },
+  {
+    "text": "�",
+    "startMs": 12410,
+    "endMs": 12440,
+    "timestampMs": 12480,
+    "confidence": 0.719733
+  },
+  {
+    "text": "�",
+    "startMs": 12440,
+    "endMs": 12510,
+    "timestampMs": 12520,
+    "confidence": 0.33846
+  },
+  {
+    "text": "�",
+    "startMs": 12510,
+    "endMs": 12540,
+    "timestampMs": 12520,
+    "confidence": 0.515088
+  },
+  {
+    "text": "य",
+    "startMs": 12540,
+    "endMs": 12640,
+    "timestampMs": 12580,
+    "confidence": 0.443852
+  },
+  {
+    "text": "ा",
+    "startMs": 12640,
+    "endMs": 12740,
+    "timestampMs": 12680,
+    "confidence": 0.955383
+  },
+  {
+    "text": " ह",
+    "startMs": 12740,
+    "endMs": 12830,
+    "timestampMs": 12780,
+    "confidence": 0.985004
+  },
+  {
+    "text": "ै",
+    "startMs": 12830,
+    "endMs": 13040,
+    "timestampMs": 13000,
+    "confidence": 0.994368
+  },
+  {
+    "text": " �",
+    "startMs": 13040,
+    "endMs": 13130,
+    "timestampMs": 13280,
+    "confidence": 0.934822
+  },
+  {
+    "text": "�",
+    "startMs": 13130,
+    "endMs": 13230,
+    "timestampMs": 13280,
+    "confidence": 0.686025
+  },
+  {
+    "text": "र",
+    "startMs": 13230,
+    "endMs": 13260,
+    "timestampMs": 13360,
+    "confidence": 0.976537
+  },
+  {
+    "text": " �",
+    "startMs": 13260,
+    "endMs": 13290,
+    "timestampMs": 13500,
+    "confidence": 0.885334
+  },
+  {
+    "text": "�",
+    "startMs": 13290,
+    "endMs": 13320,
+    "timestampMs": 13500,
+    "confidence": 0.683615
+  },
+  {
+    "text": "�",
+    "startMs": 13320,
+    "endMs": 13380,
+    "timestampMs": 13500,
+    "confidence": 0.796994
+  },
+  {
+    "text": "�",
+    "startMs": 13380,
+    "endMs": 13410,
+    "timestampMs": 13500,
+    "confidence": 0.661359
+  },
+  {
+    "text": "क",
+    "startMs": 13410,
+    "endMs": 13510,
+    "timestampMs": 13540,
+    "confidence": 0.902035
+  },
+  {
+    "text": "ा",
+    "startMs": 13510,
+    "endMs": 13610,
+    "timestampMs": 13640,
+    "confidence": 0.944692
+  },
+  {
+    "text": "न",
+    "startMs": 13610,
+    "endMs": 13730,
+    "timestampMs": 13680,
+    "confidence": 0.952728
+  },
+  {
+    "text": " �",
+    "startMs": 13730,
+    "endMs": 13770,
+    "timestampMs": 13780,
+    "confidence": 0.634398
+  },
+  {
+    "text": "�",
+    "startMs": 13770,
+    "endMs": 13800,
+    "timestampMs": 13780,
+    "confidence": 0.946841
+  },
+  {
+    "text": "े",
+    "startMs": 13800,
+    "endMs": 13900,
+    "timestampMs": 13820,
+    "confidence": 0.968247
+  },
+  {
+    "text": " �",
+    "startMs": 13900,
+    "endMs": 13960,
+    "timestampMs": 13920,
+    "confidence": 0.909616
+  },
+  {
+    "text": "�",
+    "startMs": 13960,
+    "endMs": 13990,
+    "timestampMs": 13920,
+    "confidence": 0.706402
+  },
+  {
+    "text": "स",
+    "startMs": 13990,
+    "endMs": 14130,
+    "timestampMs": 14020,
+    "confidence": 0.878172
+  },
+  {
+    "text": " �",
+    "startMs": 14130,
+    "endMs": 14150,
+    "timestampMs": 14240,
+    "confidence": 0.918788
+  },
+  {
+    "text": "�",
+    "startMs": 14150,
+    "endMs": 14180,
+    "timestampMs": 14240,
+    "confidence": 0.926253
+  },
+  {
+    "text": "क",
+    "startMs": 14180,
+    "endMs": 14340,
+    "timestampMs": 14360,
+    "confidence": 0.980615
+  },
+  {
+    "text": " �",
+    "startMs": 14340,
+    "endMs": 14360,
+    "timestampMs": 14480,
+    "confidence": 0.970125
+  },
+  {
+    "text": "�",
+    "startMs": 14360,
+    "endMs": 14410,
+    "timestampMs": 14480,
+    "confidence": 0.932227
+  },
+  {
+    "text": "�",
+    "startMs": 14410,
+    "endMs": 14430,
+    "timestampMs": 14500,
+    "confidence": 0.886289
+  },
+  {
+    "text": "�",
+    "startMs": 14430,
+    "endMs": 14460,
+    "timestampMs": 14500,
+    "confidence": 0.689563
+  },
+  {
+    "text": "र",
+    "startMs": 14460,
+    "endMs": 14560,
+    "timestampMs": 14560,
+    "confidence": 0.961722
+  },
+  {
+    "text": "ा",
+    "startMs": 14560,
+    "endMs": 14660,
+    "timestampMs": 14620,
+    "confidence": 0.836289
+  },
+  {
+    "text": "न",
+    "startMs": 14660,
+    "endMs": 14790,
+    "timestampMs": 14660,
+    "confidence": 0.849654
+  },
+  {
+    "text": "ा",
+    "startMs": 14790,
+    "endMs": 14860,
+    "timestampMs": 14760,
+    "confidence": 0.918934
+  },
+  {
+    "text": " �",
+    "startMs": 14860,
+    "endMs": 14920,
+    "timestampMs": 14900,
+    "confidence": 0.879131
+  },
+  {
+    "text": "�",
+    "startMs": 14920,
+    "endMs": 14950,
+    "timestampMs": 14900,
+    "confidence": 0.676241
+  },
+  {
+    "text": "ो",
+    "startMs": 14950,
+    "endMs": 15040,
+    "timestampMs": 14920,
+    "confidence": 0.783385
+  },
+  {
+    "text": "�",
+    "startMs": 15040,
+    "endMs": 15100,
+    "timestampMs": 15020,
+    "confidence": 0.895757
+  },
+  {
+    "text": "�",
+    "startMs": 15100,
+    "endMs": 15300,
+    "timestampMs": 15020,
+    "confidence": 0.880382
+  },
+  {
+    "text": " �",
+    "startMs": 15310,
+    "endMs": 15400,
+    "timestampMs": 15640,
+    "confidence": 0.789488
+  },
+  {
+    "text": "�",
+    "startMs": 15400,
+    "endMs": 15500,
+    "timestampMs": 15640,
+    "confidence": 0.0671211
+  },
+  {
+    "text": "ा",
+    "startMs": 15500,
+    "endMs": 15500,
+    "timestampMs": 15680,
+    "confidence": 0.828264
+  },
+  {
+    "text": "�",
+    "startMs": 15500,
+    "endMs": 15570,
+    "timestampMs": 15780,
+    "confidence": 0.54553
+  },
+  {
+    "text": "�",
+    "startMs": 15570,
+    "endMs": 15600,
+    "timestampMs": 15780,
+    "confidence": 0.773148
+  },
+  {
+    "text": " 10",
+    "startMs": 15600,
+    "endMs": 15880,
+    "timestampMs": 16180,
+    "confidence": 0.248489
+  },
+  {
+    "text": " �",
+    "startMs": 15880,
+    "endMs": 15910,
+    "timestampMs": 16300,
+    "confidence": 0.791998
+  },
+  {
+    "text": "�",
+    "startMs": 15910,
+    "endMs": 15920,
+    "timestampMs": 16300,
+    "confidence": 0.77507
+  },
+  {
+    "text": "�",
+    "startMs": 15920,
+    "endMs": 15980,
+    "timestampMs": 16320,
+    "confidence": 0.71463
+  },
+  {
+    "text": "�",
+    "startMs": 15980,
+    "endMs": 16010,
+    "timestampMs": 16320,
+    "confidence": 0.689001
+  },
+  {
+    "text": "�",
+    "startMs": 16010,
+    "endMs": 16080,
+    "timestampMs": 16360,
+    "confidence": 0.976852
+  },
+  {
+    "text": "�",
+    "startMs": 16080,
+    "endMs": 16110,
+    "timestampMs": 16360,
+    "confidence": 0.748226
+  },
+  {
+    "text": "े",
+    "startMs": 16110,
+    "endMs": 16210,
+    "timestampMs": 16460,
+    "confidence": 0.440924
+  },
+  {
+    "text": " क",
+    "startMs": 16210,
+    "endMs": 16330,
+    "timestampMs": 16880,
+    "confidence": 0.428768
+  },
+  {
+    "text": "ा",
+    "startMs": 16330,
+    "endMs": 16410,
+    "timestampMs": 17040,
+    "confidence": 0.963823
+  },
+  {
+    "text": "�",
+    "startMs": 16410,
+    "endMs": 16480,
+    "timestampMs": 17060,
+    "confidence": 0.868187
+  },
+  {
+    "text": "�",
+    "startMs": 16480,
+    "endMs": 16500,
+    "timestampMs": 17080,
+    "confidence": 0.514023
+  },
+  {
+    "text": " क",
+    "startMs": 16500,
+    "endMs": 16710,
+    "timestampMs": 17180,
+    "confidence": 0.569521
+  },
+  {
+    "text": "ा",
+    "startMs": 16710,
+    "endMs": 16780,
+    "timestampMs": 17220,
+    "confidence": 0.976844
+  },
+  {
+    "text": " �",
+    "startMs": 16780,
+    "endMs": 16810,
+    "timestampMs": 17340,
+    "confidence": 0.774324
+  },
+  {
+    "text": "�",
+    "startMs": 16810,
+    "endMs": 16850,
+    "timestampMs": 17340,
+    "confidence": 0.469885
+  },
+  {
+    "text": "ि",
+    "startMs": 16850,
+    "endMs": 16910,
+    "timestampMs": 17340,
+    "confidence": 0.638995
+  },
+  {
+    "text": "ल",
+    "startMs": 16910,
+    "endMs": 17010,
+    "timestampMs": 17360,
+    "confidence": 0.921769
+  },
+  {
+    "text": "ा",
+    "startMs": 17010,
+    "endMs": 17130,
+    "timestampMs": 17460,
+    "confidence": 0.941366
+  },
+  {
+    "text": "स",
+    "startMs": 17130,
+    "endMs": 17210,
+    "timestampMs": 17620,
+    "confidence": 0.842886
+  },
+  {
+    "text": ",",
+    "startMs": 17210,
+    "endMs": 17280,
+    "timestampMs": 18040,
+    "confidence": 0.351419
+  },
+  {
+    "text": " �",
+    "startMs": 17280,
+    "endMs": 17350,
+    "timestampMs": 18100,
+    "confidence": 0.911589
+  },
+  {
+    "text": "�",
+    "startMs": 17350,
+    "endMs": 17380,
+    "timestampMs": 18100,
+    "confidence": 0.947111
+  },
+  {
+    "text": "ो",
+    "startMs": 17380,
+    "endMs": 17480,
+    "timestampMs": 18160,
+    "confidence": 0.951136
+  },
+  {
+    "text": "�",
+    "startMs": 17480,
+    "endMs": 17550,
+    "timestampMs": 18220,
+    "confidence": 0.797067
+  },
+  {
+    "text": "�",
+    "startMs": 17550,
+    "endMs": 17580,
+    "timestampMs": 18220,
+    "confidence": 0.995589
+  },
+  {
+    "text": "ा",
+    "startMs": 17580,
+    "endMs": 17780,
+    "timestampMs": 18300,
+    "confidence": 0.794078
+  },
+  {
+    "text": "त",
+    "startMs": 17780,
+    "endMs": 17880,
+    "timestampMs": 18400,
+    "confidence": 0.801727
+  },
+  {
+    "text": "े",
+    "startMs": 17880,
+    "endMs": 17950,
+    "timestampMs": 18500,
+    "confidence": 0.97065
+  },
+  {
+    "text": " �",
+    "startMs": 17950,
+    "endMs": 17980,
+    "timestampMs": 18880,
+    "confidence": 0.902511
+  },
+  {
+    "text": "�",
+    "startMs": 17980,
+    "endMs": 17990,
+    "timestampMs": 18880,
+    "confidence": 0.981846
+  },
+  {
+    "text": "ल",
+    "startMs": 17990,
+    "endMs": 18080,
+    "timestampMs": 19000,
+    "confidence": 0.734549
+  },
+  {
+    "text": "्",
+    "startMs": 18080,
+    "endMs": 18180,
+    "timestampMs": 19020,
+    "confidence": 0.667428
+  },
+  {
+    "text": "�",
+    "startMs": 18180,
+    "endMs": 18250,
+    "timestampMs": 19080,
+    "confidence": 0.960281
+  },
+  {
+    "text": "�",
+    "startMs": 18250,
+    "endMs": 18280,
+    "timestampMs": 19080,
+    "confidence": 0.714006
+  },
+  {
+    "text": "ी",
+    "startMs": 18280,
+    "endMs": 18380,
+    "timestampMs": 19100,
+    "confidence": 0.875042
+  },
+  {
+    "text": " स",
+    "startMs": 18380,
+    "endMs": 18480,
+    "timestampMs": 19200,
+    "confidence": 0.899271
+  },
+  {
+    "text": "े",
+    "startMs": 18480,
+    "endMs": 18650,
+    "timestampMs": 19240,
+    "confidence": 0.986886
+  },
+  {
+    "text": " �",
+    "startMs": 18650,
+    "endMs": 18680,
+    "timestampMs": 19340,
+    "confidence": 0.970819
+  },
+  {
+    "text": "�",
+    "startMs": 18680,
+    "endMs": 18770,
+    "timestampMs": 19340,
+    "confidence": 0.933542
+  },
+  {
+    "text": "ी",
+    "startMs": 18770,
+    "endMs": 18780,
+    "timestampMs": 19400,
+    "confidence": 0.88102
+  },
+  {
+    "text": "त",
+    "startMs": 18780,
+    "endMs": 18880,
+    "timestampMs": 19460,
+    "confidence": 0.713326
+  },
+  {
+    "text": "े",
+    "startMs": 18880,
+    "endMs": 18980,
+    "timestampMs": 19540,
+    "confidence": 0.980984
+  },
+  {
+    "text": " �",
+    "startMs": 18980,
+    "endMs": 19050,
+    "timestampMs": 19840,
+    "confidence": 0.925212
+  },
+  {
+    "text": "�",
+    "startMs": 19050,
+    "endMs": 19080,
+    "timestampMs": 19840,
+    "confidence": 0.789295
+  },
+  {
+    "text": "र",
+    "startMs": 19080,
+    "endMs": 19180,
+    "timestampMs": 19900,
+    "confidence": 0.9825
+  },
+  {
+    "text": " �",
+    "startMs": 19180,
+    "endMs": 19280,
+    "timestampMs": 20020,
+    "confidence": 0.943601
+  },
+  {
+    "text": "�",
+    "startMs": 19280,
+    "endMs": 19280,
+    "timestampMs": 20020,
+    "confidence": 0.883622
+  },
+  {
+    "text": "ल",
+    "startMs": 19280,
+    "endMs": 19380,
+    "timestampMs": 20080,
+    "confidence": 0.909335
+  },
+  {
+    "text": "े",
+    "startMs": 19380,
+    "endMs": 19480,
+    "timestampMs": 20160,
+    "confidence": 0.929207
+  },
+  {
+    "text": " �",
+    "startMs": 19480,
+    "endMs": 19550,
+    "timestampMs": 20280,
+    "confidence": 0.895969
+  },
+  {
+    "text": "�",
+    "startMs": 19550,
+    "endMs": 19580,
+    "timestampMs": 20280,
+    "confidence": 0.967159
+  },
+  {
+    "text": "ा",
+    "startMs": 19580,
+    "endMs": 19770,
+    "timestampMs": 20280,
+    "confidence": 0.985932
+  },
+  {
+    "text": "त",
+    "startMs": 19770,
+    "endMs": 19780,
+    "timestampMs": 20340,
+    "confidence": 0.809352
+  },
+  {
+    "text": "े",
+    "startMs": 19780,
+    "endMs": 19940,
+    "timestampMs": 20440,
+    "confidence": 0.989929
+  },
+  {
+    "text": ",",
+    "startMs": 19940,
+    "endMs": 19950,
+    "timestampMs": 20900,
+    "confidence": 0.37149
+  },
+  {
+    "text": " �",
+    "startMs": 19950,
+    "endMs": 20020,
+    "timestampMs": 20980,
+    "confidence": 0.955377
+  },
+  {
+    "text": "�",
+    "startMs": 20020,
+    "endMs": 20050,
+    "timestampMs": 20980,
+    "confidence": 0.856063
+  },
+  {
+    "text": "ि",
+    "startMs": 20050,
+    "endMs": 20150,
+    "timestampMs": 21000,
+    "confidence": 0.860679
+  },
+  {
+    "text": "न",
+    "startMs": 20150,
+    "endMs": 20250,
+    "timestampMs": 21060,
+    "confidence": 0.806769
+  },
+  {
+    "text": "क",
+    "startMs": 20250,
+    "endMs": 20350,
+    "timestampMs": 21160,
+    "confidence": 0.519356
+  },
+  {
+    "text": "े",
+    "startMs": 20350,
+    "endMs": 20450,
+    "timestampMs": 21240,
+    "confidence": 0.922625
+  },
+  {
+    "text": " 100",
+    "startMs": 20450,
+    "endMs": 20810,
+    "timestampMs": 21440,
+    "confidence": 0.504229
+  },
+  {
+    "text": " क",
+    "startMs": 20810,
+    "endMs": 20860,
+    "timestampMs": 21600,
+    "confidence": 0.847498
+  },
+  {
+    "text": "�",
+    "startMs": 20860,
+    "endMs": 20930,
+    "timestampMs": 21660,
+    "confidence": 0.732569
+  },
+  {
+    "text": "�",
+    "startMs": 20930,
+    "endMs": 20960,
+    "timestampMs": 21740,
+    "confidence": 0.515023
+  },
+  {
+    "text": ",",
+    "startMs": 20960,
+    "endMs": 21030,
+    "timestampMs": 22000,
+    "confidence": 0.250458
+  },
+  {
+    "text": " 1000",
+    "startMs": 21030,
+    "endMs": 21450,
+    "timestampMs": 22360,
+    "confidence": 0.249187
+  },
+  {
+    "text": " �",
+    "startMs": 21450,
+    "endMs": 21530,
+    "timestampMs": 22560,
+    "confidence": 0.853441
+  },
+  {
+    "text": "�",
+    "startMs": 21530,
+    "endMs": 21550,
+    "timestampMs": 22560,
+    "confidence": 0.953305
+  },
+  {
+    "text": "�",
+    "startMs": 21550,
+    "endMs": 21610,
+    "timestampMs": 22600,
+    "confidence": 0.996291
+  },
+  {
+    "text": "�",
+    "startMs": 21610,
+    "endMs": 21700,
+    "timestampMs": 22600,
+    "confidence": 0.937046
+  },
+  {
+    "text": "�",
+    "startMs": 21700,
+    "endMs": 21720,
+    "timestampMs": 22640,
+    "confidence": 0.99004
+  },
+  {
+    "text": "�",
+    "startMs": 21720,
+    "endMs": 21740,
+    "timestampMs": 22640,
+    "confidence": 0.929505
+  },
+  {
+    "text": "े",
+    "startMs": 21740,
+    "endMs": 21920,
+    "timestampMs": 22740,
+    "confidence": 0.686427
+  },
+  {
+    "text": ",",
+    "startMs": 21920,
+    "endMs": 21990,
+    "timestampMs": 23200,
+    "confidence": 0.457565
+  },
+  {
+    "text": " �",
+    "startMs": 21990,
+    "endMs": 22020,
+    "timestampMs": 23300,
+    "confidence": 0.898615
+  },
+  {
+    "text": "�",
+    "startMs": 22020,
+    "endMs": 22090,
+    "timestampMs": 23300,
+    "confidence": 0.502287
+  },
+  {
+    "text": "�",
+    "startMs": 22090,
+    "endMs": 22100,
+    "timestampMs": 23400,
+    "confidence": 0.974031
+  },
+  {
+    "text": "�",
+    "startMs": 22100,
+    "endMs": 22120,
+    "timestampMs": 23400,
+    "confidence": 0.742606
+  },
+  {
+    "text": "�",
+    "startMs": 22120,
+    "endMs": 22190,
+    "timestampMs": 23540,
+    "confidence": 0.873967
+  },
+  {
+    "text": "�",
+    "startMs": 22190,
+    "endMs": 22220,
+    "timestampMs": 23540,
+    "confidence": 0.299018
+  },
+  {
+    "text": ",",
+    "startMs": 22220,
+    "endMs": 22290,
+    "timestampMs": 23680,
+    "confidence": 0.507276
+  },
+  {
+    "text": " �",
+    "startMs": 22290,
+    "endMs": 22350,
+    "timestampMs": 23740,
+    "confidence": 0.939954
+  },
+  {
+    "text": "�",
+    "startMs": 22350,
+    "endMs": 22390,
+    "timestampMs": 23740,
+    "confidence": 0.589497
+  },
+  {
+    "text": "�",
+    "startMs": 22390,
+    "endMs": 22460,
+    "timestampMs": 23860,
+    "confidence": 0.431874
+  },
+  {
+    "text": "�",
+    "startMs": 22460,
+    "endMs": 22490,
+    "timestampMs": 23860,
+    "confidence": 0.531079
+  },
+  {
+    "text": "्",
+    "startMs": 22490,
+    "endMs": 22580,
+    "timestampMs": 24000,
+    "confidence": 0.875549
+  },
+  {
+    "text": "�",
+    "startMs": 22580,
+    "endMs": 22660,
+    "timestampMs": 24000,
+    "confidence": 0.731344
+  },
+  {
+    "text": "�",
+    "startMs": 22660,
+    "endMs": 22690,
+    "timestampMs": 24000,
+    "confidence": 0.922643
+  },
+  {
+    "text": "ी",
+    "startMs": 22690,
+    "endMs": 22860,
+    "timestampMs": 24000,
+    "confidence": 0.977068
+  },
+  {
+    "text": ",",
+    "startMs": 22860,
+    "endMs": 22930,
+    "timestampMs": 24180,
+    "confidence": 0.868803
+  },
+  {
+    "text": " �",
+    "startMs": 22930,
+    "endMs": 22960,
+    "timestampMs": 24260,
+    "confidence": 0.87704
+  },
+  {
+    "text": "�",
+    "startMs": 22960,
+    "endMs": 23060,
+    "timestampMs": 24260,
+    "confidence": 0.721804
+  },
+  {
+    "text": "ी",
+    "startMs": 23060,
+    "endMs": 23110,
+    "timestampMs": 24300,
+    "confidence": 0.736852
+  },
+  {
+    "text": "न",
+    "startMs": 23110,
+    "endMs": 23160,
+    "timestampMs": 24380,
+    "confidence": 0.869974
+  },
+  {
+    "text": "ी",
+    "startMs": 23160,
+    "endMs": 23260,
+    "timestampMs": 24480,
+    "confidence": 0.698372
+  },
+  {
+    "text": ",",
+    "startMs": 23260,
+    "endMs": 23330,
+    "timestampMs": 24640,
+    "confidence": 0.796145
+  },
+  {
+    "text": " �",
+    "startMs": 23330,
+    "endMs": 23400,
+    "timestampMs": 24720,
+    "confidence": 0.960545
+  },
+  {
+    "text": "�",
+    "startMs": 23400,
+    "endMs": 23430,
+    "timestampMs": 24720,
+    "confidence": 0.820759
+  },
+  {
+    "text": "ै",
+    "startMs": 23430,
+    "endMs": 23530,
+    "timestampMs": 24780,
+    "confidence": 0.234228
+  },
+  {
+    "text": "स",
+    "startMs": 23530,
+    "endMs": 23670,
+    "timestampMs": 24860,
+    "confidence": 0.950755
+  },
+  {
+    "text": " क",
+    "startMs": 23670,
+    "endMs": 23730,
+    "timestampMs": 24960,
+    "confidence": 0.897092
+  },
+  {
+    "text": "ा",
+    "startMs": 23730,
+    "endMs": 23900,
+    "timestampMs": 24980,
+    "confidence": 0.975033
+  },
+  {
+    "text": " �",
+    "startMs": 23900,
+    "endMs": 23910,
+    "timestampMs": 25100,
+    "confidence": 0.575418
+  },
+  {
+    "text": "�",
+    "startMs": 23910,
+    "endMs": 23930,
+    "timestampMs": 25100,
+    "confidence": 0.775975
+  },
+  {
+    "text": "र",
+    "startMs": 23930,
+    "endMs": 24030,
+    "timestampMs": 25160,
+    "confidence": 0.819977
+  },
+  {
+    "text": "्",
+    "startMs": 24030,
+    "endMs": 24140,
+    "timestampMs": 25180,
+    "confidence": 0.496772
+  },
+  {
+    "text": "�",
+    "startMs": 24140,
+    "endMs": 24200,
+    "timestampMs": 25200,
+    "confidence": 0.905566
+  },
+  {
+    "text": "�",
+    "startMs": 24200,
+    "endMs": 24230,
+    "timestampMs": 25200,
+    "confidence": 0.820339
+  },
+  {
+    "text": "ा",
+    "startMs": 24230,
+    "endMs": 24330,
+    "timestampMs": 25280,
+    "confidence": 0.988001
+  },
+  {
+    "text": " �",
+    "startMs": 24330,
+    "endMs": 24400,
+    "timestampMs": 25360,
+    "confidence": 0.874544
+  },
+  {
+    "text": "�",
+    "startMs": 24400,
+    "endMs": 24430,
+    "timestampMs": 25360,
+    "confidence": 0.321071
+  },
+  {
+    "text": "ि",
+    "startMs": 24430,
+    "endMs": 24530,
+    "timestampMs": 25380,
+    "confidence": 0.709024
+  },
+  {
+    "text": "क",
+    "startMs": 24530,
+    "endMs": 24640,
+    "timestampMs": 25440,
+    "confidence": 0.914196
+  },
+  {
+    "text": "ा",
+    "startMs": 24640,
+    "endMs": 24730,
+    "timestampMs": 25480,
+    "confidence": 0.975896
+  },
+  {
+    "text": "ल",
+    "startMs": 24730,
+    "endMs": 24830,
+    "timestampMs": 25540,
+    "confidence": 0.853908
+  },
+  {
+    "text": "ो",
+    "startMs": 24830,
+    "endMs": 24930,
+    "timestampMs": 25660,
+    "confidence": 0.96659
+  },
+  {
+    "text": ",",
+    "startMs": 24930,
+    "endMs": 25020,
+    "timestampMs": 26040,
+    "confidence": 0.638185
+  },
+  {
+    "text": " �",
+    "startMs": 25020,
+    "endMs": 25070,
+    "timestampMs": 26120,
+    "confidence": 0.90492
+  },
+  {
+    "text": "�",
+    "startMs": 25070,
+    "endMs": 25100,
+    "timestampMs": 26120,
+    "confidence": 0.88963
+  },
+  {
+    "text": "ो",
+    "startMs": 25100,
+    "endMs": 25200,
+    "timestampMs": 26140,
+    "confidence": 0.86426
+  },
+  {
+    "text": " �",
+    "startMs": 25200,
+    "endMs": 25270,
+    "timestampMs": 26260,
+    "confidence": 0.876926
+  },
+  {
+    "text": "�",
+    "startMs": 25270,
+    "endMs": 25300,
+    "timestampMs": 26260,
+    "confidence": 0.786333
+  },
+  {
+    "text": "�",
+    "startMs": 25300,
+    "endMs": 25390,
+    "timestampMs": 26300,
+    "confidence": 0.94097
+  },
+  {
+    "text": "�",
+    "startMs": 25390,
+    "endMs": 25400,
+    "timestampMs": 26360,
+    "confidence": 0.539516
+  },
+  {
+    "text": "्",
+    "startMs": 25400,
+    "endMs": 25500,
+    "timestampMs": 26360,
+    "confidence": 0.650794
+  },
+  {
+    "text": "�",
+    "startMs": 25500,
+    "endMs": 25570,
+    "timestampMs": 26420,
+    "confidence": 0.871633
+  },
+  {
+    "text": "�",
+    "startMs": 25570,
+    "endMs": 25600,
+    "timestampMs": 26420,
+    "confidence": 0.429025
+  },
+  {
+    "text": "त",
+    "startMs": 25600,
+    "endMs": 25800,
+    "timestampMs": 26440,
+    "confidence": 0.927805
+  },
+  {
+    "text": "े",
+    "startMs": 25800,
+    "endMs": 25900,
+    "timestampMs": 26500,
+    "confidence": 0.99134
+  },
+  {
+    "text": " स",
+    "startMs": 25900,
+    "endMs": 26000,
+    "timestampMs": 26660,
+    "confidence": 0.801747
+  },
+  {
+    "text": "र",
+    "startMs": 26000,
+    "endMs": 26060,
+    "timestampMs": 26700,
+    "confidence": 0.301255
+  },
+  {
+    "text": "्",
+    "startMs": 26060,
+    "endMs": 26100,
+    "timestampMs": 26700,
+    "confidence": 0.810972
+  },
+  {
+    "text": "�",
+    "startMs": 26100,
+    "endMs": 26170,
+    "timestampMs": 26780,
+    "confidence": 0.954054
+  },
+  {
+    "text": "�",
+    "startMs": 26170,
+    "endMs": 26200,
+    "timestampMs": 26780,
+    "confidence": 0.453806
+  },
+  {
+    "text": " �",
+    "startMs": 26200,
+    "endMs": 26270,
+    "timestampMs": 26920,
+    "confidence": 0.230311
+  },
+  {
+    "text": "�",
+    "startMs": 26270,
+    "endMs": 26310,
+    "timestampMs": 26920,
+    "confidence": 0.574173
+  },
+  {
+    "text": "ी",
+    "startMs": 26310,
+    "endMs": 26410,
+    "timestampMs": 26980,
+    "confidence": 0.953366
+  },
+  {
+    "text": "न",
+    "startMs": 26410,
+    "endMs": 26500,
+    "timestampMs": 27040,
+    "confidence": 0.97327
+  },
+  {
+    "text": " स",
+    "startMs": 26500,
+    "endMs": 26600,
+    "timestampMs": 27180,
+    "confidence": 0.864826
+  },
+  {
+    "text": "ो",
+    "startMs": 26600,
+    "endMs": 27300,
+    "timestampMs": 27240,
+    "confidence": 0.948728
+  },
+  {
+    "text": " �",
+    "startMs": 27300,
+    "endMs": 27400,
+    "timestampMs": 27960,
+    "confidence": 0.978777
+  },
+  {
+    "text": "�",
+    "startMs": 27400,
+    "endMs": 27400,
+    "timestampMs": 27960,
+    "confidence": 0.95003
+  },
+  {
+    "text": "ि",
+    "startMs": 27400,
+    "endMs": 27600,
+    "timestampMs": 28020,
+    "confidence": 0.882408
+  },
+  {
+    "text": "र",
+    "startMs": 27600,
+    "endMs": 27640,
+    "timestampMs": 28060,
+    "confidence": 0.990267
+  },
+  {
+    "text": " स",
+    "startMs": 27640,
+    "endMs": 27800,
+    "timestampMs": 28200,
+    "confidence": 0.911788
+  },
+  {
+    "text": "ा",
+    "startMs": 27800,
+    "endMs": 27900,
+    "timestampMs": 28280,
+    "confidence": 0.940831
+  },
+  {
+    "text": "म",
+    "startMs": 27900,
+    "endMs": 27940,
+    "timestampMs": 28340,
+    "confidence": 0.983117
+  },
+  {
+    "text": "न",
+    "startMs": 27940,
+    "endMs": 28000,
+    "timestampMs": 28420,
+    "confidence": 0.966846
+  },
+  {
+    "text": "े",
+    "startMs": 28000,
+    "endMs": 28110,
+    "timestampMs": 28460,
+    "confidence": 0.996309
+  },
+  {
+    "text": " �",
+    "startMs": 28110,
+    "endMs": 28170,
+    "timestampMs": 28580,
+    "confidence": 0.956364
+  },
+  {
+    "text": "�",
+    "startMs": 28170,
+    "endMs": 28200,
+    "timestampMs": 28580,
+    "confidence": 0.928299
+  },
+  {
+    "text": "क",
+    "startMs": 28200,
+    "endMs": 28300,
+    "timestampMs": 28680,
+    "confidence": 0.989933
+  },
+  {
+    "text": " �",
+    "startMs": 28300,
+    "endMs": 28370,
+    "timestampMs": 28780,
+    "confidence": 0.967834
+  },
+  {
+    "text": "�",
+    "startMs": 28370,
+    "endMs": 28400,
+    "timestampMs": 28780,
+    "confidence": 0.904799
+  },
+  {
+    "text": "य",
+    "startMs": 28400,
+    "endMs": 28510,
+    "timestampMs": 28860,
+    "confidence": 0.405859
+  },
+  {
+    "text": "ा",
+    "startMs": 28510,
+    "endMs": 28600,
+    "timestampMs": 29000,
+    "confidence": 0.962562
+  },
+  {
+    "text": " क",
+    "startMs": 28600,
+    "endMs": 28700,
+    "timestampMs": 29120,
+    "confidence": 0.875964
+  },
+  {
+    "text": "ै",
+    "startMs": 28700,
+    "endMs": 28800,
+    "timestampMs": 29120,
+    "confidence": 0.523378
+  },
+  {
+    "text": "�",
+    "startMs": 28800,
+    "endMs": 28860,
+    "timestampMs": 29180,
+    "confidence": 0.803707
+  },
+  {
+    "text": "�",
+    "startMs": 28860,
+    "endMs": 28890,
+    "timestampMs": 29200,
+    "confidence": 0.584829
+  },
+  {
+    "text": "े",
+    "startMs": 28890,
+    "endMs": 29010,
+    "timestampMs": 29240,
+    "confidence": 0.429072
+  },
+  {
+    "text": " �",
+    "startMs": 29010,
+    "endMs": 29060,
+    "timestampMs": 29400,
+    "confidence": 0.421996
+  },
+  {
+    "text": "�",
+    "startMs": 29060,
+    "endMs": 29090,
+    "timestampMs": 29400,
+    "confidence": 0.856009
+  },
+  {
+    "text": "�",
+    "startMs": 29090,
+    "endMs": 29180,
+    "timestampMs": 29400,
+    "confidence": 0.722527
+  },
+  {
+    "text": "�",
+    "startMs": 29180,
+    "endMs": 29200,
+    "timestampMs": 29400,
+    "confidence": 0.4937
+  },
+  {
+    "text": "ल",
+    "startMs": 29200,
+    "endMs": 29300,
+    "timestampMs": 29440,
+    "confidence": 0.950356
+  },
+  {
+    "text": "ा",
+    "startMs": 29300,
+    "endMs": 29500,
+    "timestampMs": 29540,
+    "confidence": 0.947739
+  },
+  {
+    "text": ",",
+    "startMs": 29500,
+    "endMs": 29920,
+    "timestampMs": 29960,
+    "confidence": 0.752374
+  },
+  {
+    "text": " �",
+    "startMs": 29920,
+    "endMs": 29970,
+    "timestampMs": 30080,
+    "confidence": 0.845
+  },
+  {
+    "text": "�",
+    "startMs": 29970,
+    "endMs": 30000,
+    "timestampMs": 30080,
+    "confidence": 0.953366
+  },
+  {
+    "text": "ह",
+    "startMs": 30000,
+    "endMs": 30100,
+    "timestampMs": 30120,
+    "confidence": 0.79489
+  },
+  {
+    "text": "ा",
+    "startMs": 30100,
+    "endMs": 30200,
+    "timestampMs": 30200,
+    "confidence": 0.854845
+  },
+  {
+    "text": " �",
+    "startMs": 30200,
+    "endMs": 30270,
+    "timestampMs": 30300,
+    "confidence": 0.550011
+  },
+  {
+    "text": "�",
+    "startMs": 30270,
+    "endMs": 30300,
+    "timestampMs": 30300,
+    "confidence": 0.841519
+  },
+  {
+    "text": "ा",
+    "startMs": 30300,
+    "endMs": 30400,
+    "timestampMs": 30440,
+    "confidence": 0.983282
+  },
+  {
+    "text": "�",
+    "startMs": 30400,
+    "endMs": 30470,
+    "timestampMs": 30500,
+    "confidence": 0.663262
+  },
+  {
+    "text": "�",
+    "startMs": 30470,
+    "endMs": 30730,
+    "timestampMs": 30500,
+    "confidence": 0.475906
+  },
+  {
+    "text": " 60",
+    "startMs": 30730,
+    "endMs": 30730,
+    "timestampMs": 31060,
+    "confidence": 0.29934
+  },
+  {
+    "text": " �",
+    "startMs": 30730,
+    "endMs": 30790,
+    "timestampMs": 31240,
+    "confidence": 0.895963
+  },
+  {
+    "text": "�",
+    "startMs": 30790,
+    "endMs": 30820,
+    "timestampMs": 31240,
+    "confidence": 0.975142
+  },
+  {
+    "text": "�",
+    "startMs": 30820,
+    "endMs": 30880,
+    "timestampMs": 31260,
+    "confidence": 0.994344
+  },
+  {
+    "text": "�",
+    "startMs": 30880,
+    "endMs": 30910,
+    "timestampMs": 31260,
+    "confidence": 0.971498
+  },
+  {
+    "text": "�",
+    "startMs": 30910,
+    "endMs": 30970,
+    "timestampMs": 31300,
+    "confidence": 0.980765
+  },
+  {
+    "text": "�",
+    "startMs": 30970,
+    "endMs": 31000,
+    "timestampMs": 31300,
+    "confidence": 0.899432
+  },
+  {
+    "text": "ै",
+    "startMs": 31000,
+    "endMs": 31110,
+    "timestampMs": 31380,
+    "confidence": 0.371197
+  },
+  {
+    "text": " क",
+    "startMs": 31110,
+    "endMs": 31180,
+    "timestampMs": 31520,
+    "confidence": 0.813609
+  },
+  {
+    "text": "ी",
+    "startMs": 31180,
+    "endMs": 31300,
+    "timestampMs": 31620,
+    "confidence": 0.677344
+  },
+  {
+    "text": ",",
+    "startMs": 31300,
+    "endMs": 31720,
+    "timestampMs": 32000,
+    "confidence": 0.690419
+  },
+  {
+    "text": " �",
+    "startMs": 31720,
+    "endMs": 31760,
+    "timestampMs": 32020,
+    "confidence": 0.921956
+  },
+  {
+    "text": "�",
+    "startMs": 31760,
+    "endMs": 31880,
+    "timestampMs": 32020,
+    "confidence": 0.971141
+  },
+  {
+    "text": "ि",
+    "startMs": 31880,
+    "endMs": 31980,
+    "timestampMs": 32080,
+    "confidence": 0.917421
+  },
+  {
+    "text": "र",
+    "startMs": 31980,
+    "endMs": 32000,
+    "timestampMs": 32120,
+    "confidence": 0.994306
+  },
+  {
+    "text": " �",
+    "startMs": 32000,
+    "endMs": 32080,
+    "timestampMs": 32260,
+    "confidence": 0.926212
+  },
+  {
+    "text": "�",
+    "startMs": 32080,
+    "endMs": 32120,
+    "timestampMs": 32260,
+    "confidence": 0.955565
+  },
+  {
+    "text": "ी",
+    "startMs": 32120,
+    "endMs": 32240,
+    "timestampMs": 32260,
+    "confidence": 0.948145
+  },
+  {
+    "text": " �",
+    "startMs": 32240,
+    "endMs": 32320,
+    "timestampMs": 32420,
+    "confidence": 0.865442
+  },
+  {
+    "text": "�",
+    "startMs": 32320,
+    "endMs": 32360,
+    "timestampMs": 32420,
+    "confidence": 0.72841
+  },
+  {
+    "text": "ं",
+    "startMs": 32360,
+    "endMs": 32480,
+    "timestampMs": 32460,
+    "confidence": 0.580526
+  },
+  {
+    "text": "�",
+    "startMs": 32480,
+    "endMs": 32560,
+    "timestampMs": 32540,
+    "confidence": 0.951366
+  },
+  {
+    "text": "�",
+    "startMs": 32560,
+    "endMs": 32600,
+    "timestampMs": 32540,
+    "confidence": 0.521792
+  },
+  {
+    "text": "ी",
+    "startMs": 32600,
+    "endMs": 32720,
+    "timestampMs": 32640,
+    "confidence": 0.952817
+  },
+  {
+    "text": " �",
+    "startMs": 32720,
+    "endMs": 32800,
+    "timestampMs": 32760,
+    "confidence": 0.926155
+  },
+  {
+    "text": "�",
+    "startMs": 32800,
+    "endMs": 32840,
+    "timestampMs": 32760,
+    "confidence": 0.8955
+  },
+  {
+    "text": "ा",
+    "startMs": 32840,
+    "endMs": 33040,
+    "timestampMs": 32800,
+    "confidence": 0.894301
+  },
+  {
+    "text": "�",
+    "startMs": 33040,
+    "endMs": 33040,
+    "timestampMs": 32860,
+    "confidence": 0.810086
+  },
+  {
+    "text": "�",
+    "startMs": 33040,
+    "endMs": 33070,
+    "timestampMs": 32860,
+    "confidence": 0.364912
+  },
+  {
+    "text": "न",
+    "startMs": 33070,
+    "endMs": 33300,
+    "timestampMs": 32980,
+    "confidence": 0.658505
+  },
+  {
+    "text": " �",
+    "startMs": 33580,
+    "endMs": 33750,
+    "timestampMs": 34540,
+    "confidence": 0.856077
+  },
+  {
+    "text": "�",
+    "startMs": 33750,
+    "endMs": 33960,
+    "timestampMs": 39760,
+    "confidence": 0.656259
+  },
+  {
+    "text": "�",
+    "startMs": 33960,
+    "endMs": 34420,
+    "timestampMs": 39760,
+    "confidence": 0.297386
+  },
+  {
+    "text": "�",
+    "startMs": 34420,
+    "endMs": 34860,
+    "timestampMs": 39760,
+    "confidence": 0.955374
+  },
+  {
+    "text": "�",
+    "startMs": 34860,
+    "endMs": 35090,
+    "timestampMs": 39760,
+    "confidence": 0.970256
+  },
+  {
+    "text": "�",
+    "startMs": 35090,
+    "endMs": 35310,
+    "timestampMs": 39760,
+    "confidence": 0.943345
+  },
+  {
+    "text": "े",
+    "startMs": 35310,
+    "endMs": 35990,
+    "timestampMs": 41840,
+    "confidence": 0.818093
+  },
+  {
+    "text": " क",
+    "startMs": 35990,
+    "endMs": 36670,
+    "timestampMs": 41840,
+    "confidence": 0.367276
+  },
+  {
+    "text": "ी",
+    "startMs": 36670,
+    "endMs": 37630,
+    "timestampMs": 42020,
+    "confidence": 0.22334
+  },
+  {
+    "text": " �",
+    "startMs": 37630,
+    "endMs": 37800,
+    "timestampMs": 42100,
+    "confidence": 0.520129
+  },
+  {
+    "text": "�",
+    "startMs": 37800,
+    "endMs": 38020,
+    "timestampMs": 42740,
+    "confidence": 0.0665137
+  },
+  {
+    "text": "�",
+    "startMs": 38020,
+    "endMs": 38470,
+    "timestampMs": 42740,
+    "confidence": 0.241463
+  },
+  {
+    "text": "�",
+    "startMs": 38470,
+    "endMs": 38690,
+    "timestampMs": 42740,
+    "confidence": 0.859904
+  },
+  {
+    "text": "�",
+    "startMs": 38690,
+    "endMs": 39360,
+    "timestampMs": 42740,
+    "confidence": 0.99372
+  },
+  {
+    "text": "�",
+    "startMs": 39360,
+    "endMs": 39580,
+    "timestampMs": 42740,
+    "confidence": 0.966858
+  },
+  {
+    "text": "े",
+    "startMs": 39580,
+    "endMs": 40040,
+    "timestampMs": 42800,
+    "confidence": 0.76116
+  },
+  {
+    "text": " स",
+    "startMs": 40040,
+    "endMs": 40720,
+    "timestampMs": 42800,
+    "confidence": 0.0338375
+  },
+  {
+    "text": "ा",
+    "startMs": 40720,
+    "endMs": 41400,
+    "timestampMs": 42800,
+    "confidence": 0.303769
+  },
+  {
+    "text": "म",
+    "startMs": 41400,
+    "endMs": 42080,
+    "timestampMs": 42800,
+    "confidence": 0.88527
+  },
+  {
+    "text": "न",
+    "startMs": 42080,
+    "endMs": 42760,
+    "timestampMs": 42800,
+    "confidence": 0.80088
+  },
+  {
+    "text": "े",
+    "startMs": 42760,
+    "endMs": 43590,
+    "timestampMs": 42800,
+    "confidence": 0.592851
+  },
+  {
+    "text": " �",
+    "startMs": 43590,
+    "endMs": 43890,
+    "timestampMs": 42800,
+    "confidence": 0.714233
+  },
+  {
+    "text": "�",
+    "startMs": 43890,
+    "endMs": 44330,
+    "timestampMs": 42800,
+    "confidence": 0.0435486
+  },
+  {
+    "text": "�",
+    "startMs": 44330,
+    "endMs": 44570,
+    "timestampMs": 42800,
+    "confidence": 0.342903
+  },
+  {
+    "text": "�",
+    "startMs": 44570,
+    "endMs": 44780,
+    "timestampMs": 42800,
+    "confidence": 0.873321
+  },
+  {
+    "text": "ल",
+    "startMs": 44780,
+    "endMs": 45460,
+    "timestampMs": 42800,
+    "confidence": 0.971767
+  },
+  {
+    "text": "ा",
+    "startMs": 45460,
+    "endMs": 46300,
+    "timestampMs": 42980,
+    "confidence": 0.438854
+  },
+  {
+    "text": ",",
+    "startMs": 46300,
+    "endMs": 46320,
+    "timestampMs": 42980,
+    "confidence": 0.537509
+  },
+  {
+    "text": " �",
+    "startMs": 46320,
+    "endMs": 46340,
+    "timestampMs": 43340,
+    "confidence": 0.871695
+  },
+  {
+    "text": "�",
+    "startMs": 46340,
+    "endMs": 46350,
+    "timestampMs": 43720,
+    "confidence": 0.0383189
+  },
+  {
+    "text": "ह",
+    "startMs": 46350,
+    "endMs": 46380,
+    "timestampMs": 43720,
+    "confidence": 0.300618
+  },
+  {
+    "text": "ी",
+    "startMs": 46380,
+    "endMs": 46410,
+    "timestampMs": 43720,
+    "confidence": 0.979804
+  },
+  {
+    "text": "ं",
+    "startMs": 46410,
+    "endMs": 46430,
+    "timestampMs": 43720,
+    "confidence": 0.934066
+  },
+  {
+    "text": ",",
+    "startMs": 46430,
+    "endMs": 46480,
+    "timestampMs": 43720,
+    "confidence": 0.18379
+  },
+  {
+    "text": " �",
+    "startMs": 46480,
+    "endMs": 46480,
+    "timestampMs": 43720,
+    "confidence": 0.827827
+  },
+  {
+    "text": "�",
+    "startMs": 46480,
+    "endMs": 46490,
+    "timestampMs": 43720,
+    "confidence": 0.064738
+  },
+  {
+    "text": "�",
+    "startMs": 46490,
+    "endMs": 46510,
+    "timestampMs": 43720,
+    "confidence": 0.809327
+  },
+  {
+    "text": "�",
+    "startMs": 46510,
+    "endMs": 46520,
+    "timestampMs": 43720,
+    "confidence": 0.594358
+  },
+  {
+    "text": "क",
+    "startMs": 46520,
+    "endMs": 46550,
+    "timestampMs": 43760,
+    "confidence": 0.126712
+  },
+  {
+    "text": "ी",
+    "startMs": 46550,
+    "endMs": 46580,
+    "timestampMs": 43840,
+    "confidence": 0.387385
+  },
+  {
+    "text": " �",
+    "startMs": 46580,
+    "endMs": 46600,
+    "timestampMs": 44740,
+    "confidence": 0.740946
+  },
+  {
+    "text": "�",
+    "startMs": 46600,
+    "endMs": 46610,
+    "timestampMs": 44740,
+    "confidence": 0.0648464
+  },
+  {
+    "text": "ा",
+    "startMs": 46610,
+    "endMs": 46640,
+    "timestampMs": 44820,
+    "confidence": 0.913089
+  },
+  {
+    "text": "�",
+    "startMs": 46640,
+    "endMs": 46660,
+    "timestampMs": 44860,
+    "confidence": 0.639667
+  },
+  {
+    "text": "�",
+    "startMs": 46660,
+    "endMs": 46670,
+    "timestampMs": 44860,
+    "confidence": 0.892902
+  },
+  {
+    "text": " �",
+    "startMs": 46670,
+    "endMs": 46690,
+    "timestampMs": 44980,
+    "confidence": 0.461062
+  },
+  {
+    "text": "�",
+    "startMs": 46690,
+    "endMs": 46700,
+    "timestampMs": 44980,
+    "confidence": 0.0656221
+  },
+  {
+    "text": "स",
+    "startMs": 46700,
+    "endMs": 46760,
+    "timestampMs": 45080,
+    "confidence": 0.729274
+  },
+  {
+    "text": " क",
+    "startMs": 46760,
+    "endMs": 46790,
+    "timestampMs": 45200,
+    "confidence": 0.318091
+  },
+  {
+    "text": "ै",
+    "startMs": 46790,
+    "endMs": 46810,
+    "timestampMs": 45260,
+    "confidence": 0.422772
+  },
+  {
+    "text": "�",
+    "startMs": 46810,
+    "endMs": 46820,
+    "timestampMs": 45280,
+    "confidence": 0.943786
+  },
+  {
+    "text": "�",
+    "startMs": 46820,
+    "endMs": 46830,
+    "timestampMs": 45280,
+    "confidence": 0.803349
+  },
+  {
+    "text": "े",
+    "startMs": 46830,
+    "endMs": 46850,
+    "timestampMs": 45340,
+    "confidence": 0.904066
+  },
+  {
+    "text": " स",
+    "startMs": 46850,
+    "endMs": 46880,
+    "timestampMs": 45460,
+    "confidence": 0.540814
+  },
+  {
+    "text": "े",
+    "startMs": 46880,
+    "endMs": 46910,
+    "timestampMs": 45460,
+    "confidence": 0.931249
+  },
+  {
+    "text": " �",
+    "startMs": 46910,
+    "endMs": 46930,
+    "timestampMs": 45620,
+    "confidence": 0.897297
+  },
+  {
+    "text": "�",
+    "startMs": 46930,
+    "endMs": 46940,
+    "timestampMs": 45620,
+    "confidence": 0.625671
+  },
+  {
+    "text": "�",
+    "startMs": 46940,
+    "endMs": 46960,
+    "timestampMs": 45640,
+    "confidence": 0.899311
+  },
+  {
+    "text": "�",
+    "startMs": 46960,
+    "endMs": 46970,
+    "timestampMs": 45640,
+    "confidence": 0.789422
+  },
+  {
+    "text": "्",
+    "startMs": 46970,
+    "endMs": 47000,
+    "timestampMs": 45720,
+    "confidence": 0.627163
+  },
+  {
+    "text": "�",
+    "startMs": 47000,
+    "endMs": 47020,
+    "timestampMs": 45720,
+    "confidence": 0.964768
+  },
+  {
+    "text": "�",
+    "startMs": 47020,
+    "endMs": 47030,
+    "timestampMs": 45720,
+    "confidence": 0.744799
+  },
+  {
+    "text": "ी",
+    "startMs": 47030,
+    "endMs": 47060,
+    "timestampMs": 45740,
+    "confidence": 0.879261
+  },
+  {
+    "text": " ह",
+    "startMs": 47060,
+    "endMs": 47090,
+    "timestampMs": 45880,
+    "confidence": 0.76643
+  },
+  {
+    "text": "ै",
+    "startMs": 47090,
+    "endMs": 47120,
+    "timestampMs": 45880,
+    "confidence": 0.976524
+  },
+  {
+    "text": ",",
+    "startMs": 47120,
+    "endMs": 47140,
+    "timestampMs": 46180,
+    "confidence": 0.693078
+  },
+  {
+    "text": " �",
+    "startMs": 47140,
+    "endMs": 47160,
+    "timestampMs": 46300,
+    "confidence": 0.923217
+  },
+  {
+    "text": "�",
+    "startMs": 47160,
+    "endMs": 47170,
+    "timestampMs": 46300,
+    "confidence": 0.321315
+  },
+  {
+    "text": "र",
+    "startMs": 47170,
+    "endMs": 47200,
+    "timestampMs": 46320,
+    "confidence": 0.792479
+  },
+  {
+    "text": " �",
+    "startMs": 47200,
+    "endMs": 47220,
+    "timestampMs": 46420,
+    "confidence": 0.940074
+  },
+  {
+    "text": "�",
+    "startMs": 47220,
+    "endMs": 47230,
+    "timestampMs": 46420,
+    "confidence": 0.687799
+  },
+  {
+    "text": "�",
+    "startMs": 47230,
+    "endMs": 47250,
+    "timestampMs": 46500,
+    "confidence": 0.923123
+  },
+  {
+    "text": "�",
+    "startMs": 47250,
+    "endMs": 47260,
+    "timestampMs": 46500,
+    "confidence": 0.790338
+  },
+  {
+    "text": "े",
+    "startMs": 47260,
+    "endMs": 47310,
+    "timestampMs": 46540,
+    "confidence": 0.0679822
+  },
+  {
+    "text": " स",
+    "startMs": 47310,
+    "endMs": 47320,
+    "timestampMs": 46640,
+    "confidence": 0.793179
+  },
+  {
+    "text": "े",
+    "startMs": 47320,
+    "endMs": 47350,
+    "timestampMs": 46720,
+    "confidence": 0.981304
+  },
+  {
+    "text": " �",
+    "startMs": 47350,
+    "endMs": 47380,
+    "timestampMs": 46940,
+    "confidence": 0.957527
+  },
+  {
+    "text": "�",
+    "startMs": 47380,
+    "endMs": 47380,
+    "timestampMs": 46940,
+    "confidence": 0.855499
+  },
+  {
+    "text": "म",
+    "startMs": 47380,
+    "endMs": 47410,
+    "timestampMs": 47040,
+    "confidence": 0.609813
+  },
+  {
+    "text": " �",
+    "startMs": 47410,
+    "endMs": 47430,
+    "timestampMs": 47180,
+    "confidence": 0.711591
+  },
+  {
+    "text": "�",
+    "startMs": 47430,
+    "endMs": 47440,
+    "timestampMs": 47180,
+    "confidence": 0.888576
+  },
+  {
+    "text": "ा",
+    "startMs": 47440,
+    "endMs": 47470,
+    "timestampMs": 47220,
+    "confidence": 0.980883
+  },
+  {
+    "text": "�",
+    "startMs": 47470,
+    "endMs": 47490,
+    "timestampMs": 47220,
+    "confidence": 0.552066
+  },
+  {
+    "text": "�",
+    "startMs": 47490,
+    "endMs": 47500,
+    "timestampMs": 47220,
+    "confidence": 0.854829
+  },
+  {
+    "text": " क",
+    "startMs": 47500,
+    "endMs": 47530,
+    "timestampMs": 47360,
+    "confidence": 0.901118
+  },
+  {
+    "text": "ी",
+    "startMs": 47530,
+    "endMs": 47550,
+    "timestampMs": 47380,
+    "confidence": 0.603245
+  },
+  {
+    "text": " �",
+    "startMs": 47550,
+    "endMs": 47580,
+    "timestampMs": 47440,
+    "confidence": 0.646326
+  },
+  {
+    "text": "�",
+    "startMs": 47580,
+    "endMs": 47590,
+    "timestampMs": 47440,
+    "confidence": 0.163898
+  },
+  {
+    "text": "र",
+    "startMs": 47590,
+    "endMs": 47620,
+    "timestampMs": 47460,
+    "confidence": 0.878471
+  },
+  {
+    "text": "ा",
+    "startMs": 47620,
+    "endMs": 47650,
+    "timestampMs": 47520,
+    "confidence": 0.384776
+  },
+  {
+    "text": " �",
+    "startMs": 47650,
+    "endMs": 47670,
+    "timestampMs": 47620,
+    "confidence": 0.715043
+  },
+  {
+    "text": "�",
+    "startMs": 47670,
+    "endMs": 47710,
+    "timestampMs": 47620,
+    "confidence": 0.627539
+  },
+  {
+    "text": "े",
+    "startMs": 47710,
+    "endMs": 47710,
+    "timestampMs": 47660,
+    "confidence": 0.602123
+  },
+  {
+    "text": "�",
+    "startMs": 47710,
+    "endMs": 47730,
+    "timestampMs": 47720,
+    "confidence": 0.968875
+  },
+  {
+    "text": "�",
+    "startMs": 47730,
+    "endMs": 47740,
+    "timestampMs": 47720,
+    "confidence": 0.353518
+  },
+  {
+    "text": "्",
+    "startMs": 47740,
+    "endMs": 47790,
+    "timestampMs": 47720,
+    "confidence": 0.409875
+  },
+  {
+    "text": "�",
+    "startMs": 47790,
+    "endMs": 47800,
+    "timestampMs": 47800,
+    "confidence": 0.701004
+  },
+  {
+    "text": "�",
+    "startMs": 47800,
+    "endMs": 47800,
+    "timestampMs": 47800,
+    "confidence": 0.64416
+  },
+  {
+    "text": "त",
+    "startMs": 47800,
+    "endMs": 47830,
+    "timestampMs": 47880,
+    "confidence": 0.753414
+  },
+  {
+    "text": "े",
+    "startMs": 47830,
+    "endMs": 47860,
+    "timestampMs": 47880,
+    "confidence": 0.987232
+  },
+  {
+    "text": " ह",
+    "startMs": 47860,
+    "endMs": 47890,
+    "timestampMs": 48000,
+    "confidence": 0.954163
+  },
+  {
+    "text": "ो",
+    "startMs": 47890,
+    "endMs": 48330,
+    "timestampMs": 48000,
+    "confidence": 0.854685
+  },
+  {
+    "text": ",",
+    "startMs": 48330,
+    "endMs": 48350,
+    "timestampMs": 48320,
+    "confidence": 0.683239
+  },
+  {
+    "text": " �",
+    "startMs": 48350,
+    "endMs": 48370,
+    "timestampMs": 48460,
+    "confidence": 0.884199
+  },
+  {
+    "text": "�",
+    "startMs": 48370,
+    "endMs": 48380,
+    "timestampMs": 48460,
+    "confidence": 0.766804
+  },
+  {
+    "text": "ो",
+    "startMs": 48380,
+    "endMs": 48430,
+    "timestampMs": 48560,
+    "confidence": 0.982225
+  },
+  {
+    "text": "�",
+    "startMs": 48430,
+    "endMs": 48460,
+    "timestampMs": 48600,
+    "confidence": 0.805551
+  },
+  {
+    "text": "�",
+    "startMs": 48460,
+    "endMs": 48470,
+    "timestampMs": 48600,
+    "confidence": 0.935292
+  },
+  {
+    "text": " स",
+    "startMs": 48470,
+    "endMs": 48530,
+    "timestampMs": 48720,
+    "confidence": 0.575005
+  },
+  {
+    "text": "र",
+    "startMs": 48530,
+    "endMs": 48590,
+    "timestampMs": 48780,
+    "confidence": 0.335418
+  },
+  {
+    "text": "्",
+    "startMs": 48590,
+    "endMs": 48620,
+    "timestampMs": 48800,
+    "confidence": 0.79777
+  },
+  {
+    "text": "�",
+    "startMs": 48620,
+    "endMs": 48660,
+    "timestampMs": 48800,
+    "confidence": 0.986128
+  },
+  {
+    "text": "�",
+    "startMs": 48660,
+    "endMs": 48670,
+    "timestampMs": 48800,
+    "confidence": 0.729861
+  },
+  {
+    "text": " �",
+    "startMs": 48670,
+    "endMs": 48710,
+    "timestampMs": 48960,
+    "confidence": 0.925218
+  },
+  {
+    "text": "�",
+    "startMs": 48710,
+    "endMs": 48720,
+    "timestampMs": 48960,
+    "confidence": 0.975417
+  },
+  {
+    "text": "ा",
+    "startMs": 48720,
+    "endMs": 48790,
+    "timestampMs": 49000,
+    "confidence": 0.986698
+  },
+  {
+    "text": "�",
+    "startMs": 48790,
+    "endMs": 48800,
+    "timestampMs": 49060,
+    "confidence": 0.590872
+  },
+  {
+    "text": "�",
+    "startMs": 48800,
+    "endMs": 48860,
+    "timestampMs": 49060,
+    "confidence": 0.927746
+  },
+  {
+    "text": " क",
+    "startMs": 48860,
+    "endMs": 48870,
+    "timestampMs": 49160,
+    "confidence": 0.894098
+  },
+  {
+    "text": "े",
+    "startMs": 48870,
+    "endMs": 48920,
+    "timestampMs": 49180,
+    "confidence": 0.907013
+  },
+  {
+    "text": " �",
+    "startMs": 48920,
+    "endMs": 48960,
+    "timestampMs": 49280,
+    "confidence": 0.905361
+  },
+  {
+    "text": "�",
+    "startMs": 48960,
+    "endMs": 48970,
+    "timestampMs": 49280,
+    "confidence": 0.942919
+  },
+  {
+    "text": "ह",
+    "startMs": 48970,
+    "endMs": 49020,
+    "timestampMs": 49360,
+    "confidence": 0.989882
+  },
+  {
+    "text": "ी",
+    "startMs": 49020,
+    "endMs": 49100,
+    "timestampMs": 49380,
+    "confidence": 0.992392
+  },
+  {
+    "text": "ं",
+    "startMs": 49100,
+    "endMs": 49300,
+    "timestampMs": 49680,
+    "confidence": 0.977535
+  },
+  {
+    "text": ",",
+    "startMs": 49300,
+    "endMs": 50300,
+    "timestampMs": 49720,
+    "confidence": 0.612958
+  },
+  {
+    "text": " �",
+    "startMs": 50300,
+    "endMs": 50340,
+    "timestampMs": 49940,
+    "confidence": 0.590969
+  },
+  {
+    "text": "�",
+    "startMs": 50340,
+    "endMs": 50360,
+    "timestampMs": 49940,
+    "confidence": 0.753924
+  },
+  {
+    "text": "ा",
+    "startMs": 50360,
+    "endMs": 50420,
+    "timestampMs": 50020,
+    "confidence": 0.873644
+  },
+  {
+    "text": "स",
+    "startMs": 50420,
+    "endMs": 50480,
+    "timestampMs": 50080,
+    "confidence": 0.823391
+  },
+  {
+    "text": " �",
+    "startMs": 50480,
+    "endMs": 50520,
+    "timestampMs": 50300,
+    "confidence": 0.89093
+  },
+  {
+    "text": "�",
+    "startMs": 50520,
+    "endMs": 50540,
+    "timestampMs": 50300,
+    "confidence": 0.471068
+  },
+  {
+    "text": "न",
+    "startMs": 50540,
+    "endMs": 50640,
+    "timestampMs": 50360,
+    "confidence": 0.775254
+  },
+  {
+    "text": "�",
+    "startMs": 50640,
+    "endMs": 50650,
+    "timestampMs": 50440,
+    "confidence": 0.807215
+  },
+  {
+    "text": "�",
+    "startMs": 50650,
+    "endMs": 50660,
+    "timestampMs": 50440,
+    "confidence": 0.894901
+  },
+  {
+    "text": "�",
+    "startMs": 50660,
+    "endMs": 50700,
+    "timestampMs": 50460,
+    "confidence": 0.974633
+  },
+  {
+    "text": "�",
+    "startMs": 50700,
+    "endMs": 50720,
+    "timestampMs": 50460,
+    "confidence": 0.660798
+  },
+  {
+    "text": "ह",
+    "startMs": 50720,
+    "endMs": 50780,
+    "timestampMs": 50540,
+    "confidence": 0.31666
+  },
+  {
+    "text": "�",
+    "startMs": 50780,
+    "endMs": 50820,
+    "timestampMs": 50560,
+    "confidence": 0.53786
+  },
+  {
+    "text": "�",
+    "startMs": 50820,
+    "endMs": 50840,
+    "timestampMs": 50560,
+    "confidence": 0.366588
+  },
+  {
+    "text": " क",
+    "startMs": 50840,
+    "endMs": 50910,
+    "timestampMs": 50720,
+    "confidence": 0.891484
+  },
+  {
+    "text": "े",
+    "startMs": 50910,
+    "endMs": 50960,
+    "timestampMs": 50720,
+    "confidence": 0.653323
+  },
+  {
+    "text": " �",
+    "startMs": 50960,
+    "endMs": 51000,
+    "timestampMs": 50820,
+    "confidence": 0.872475
+  },
+  {
+    "text": "�",
+    "startMs": 51000,
+    "endMs": 51020,
+    "timestampMs": 50820,
+    "confidence": 0.896402
+  },
+  {
+    "text": "ै",
+    "startMs": 51020,
+    "endMs": 51080,
+    "timestampMs": 50840,
+    "confidence": 0.51396
+  },
+  {
+    "text": "स",
+    "startMs": 51080,
+    "endMs": 51140,
+    "timestampMs": 50900,
+    "confidence": 0.718803
+  },
+  {
+    "text": "े",
+    "startMs": 51140,
+    "endMs": 51300,
+    "timestampMs": 50980,
+    "confidence": 0.984645
+  },
+  {
+    "text": " �",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51080,
+    "confidence": 0.92194
+  },
+  {
+    "text": "�",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51080,
+    "confidence": 0.653517
+  },
+  {
+    "text": "े",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51080,
+    "confidence": 0.963806
+  },
+  {
+    "text": "त",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51180,
+    "confidence": 0.858423
+  },
+  {
+    "text": "े",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51220,
+    "confidence": 0.974905
+  },
+  {
+    "text": " ह",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51280,
+    "confidence": 0.924635
+  },
+  {
+    "text": "ै",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51280,
+    "confidence": 0.960532
+  },
+  {
+    "text": "�",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51280,
+    "confidence": 0.170768
+  },
+  {
+    "text": "�",
+    "startMs": 51300,
+    "endMs": 51300,
+    "timestampMs": 51280,
+    "confidence": 0.962658
+  },
+  {
+    "text": " �",
+    "startMs": 51300,
+    "endMs": 51420,
+    "timestampMs": 52140,
+    "confidence": 0.987479
+  },
+  {
+    "text": "�",
+    "startMs": 51420,
+    "endMs": 51550,
+    "timestampMs": 52160,
+    "confidence": 0.601073
+  },
+  {
+    "text": "ह",
+    "startMs": 51550,
+    "endMs": 51680,
+    "timestampMs": 52240,
+    "confidence": 0.998569
+  },
+  {
+    "text": "ी",
+    "startMs": 51680,
+    "endMs": 51690,
+    "timestampMs": 52360,
+    "confidence": 0.917496
+  },
+  {
+    "text": " �",
+    "startMs": 51690,
+    "endMs": 51790,
+    "timestampMs": 52400,
+    "confidence": 0.9758
+  },
+  {
+    "text": "�",
+    "startMs": 51790,
+    "endMs": 51930,
+    "timestampMs": 52400,
+    "confidence": 0.857269
+  },
+  {
+    "text": "ी",
+    "startMs": 51930,
+    "endMs": 52010,
+    "timestampMs": 52520,
+    "confidence": 0.690979
+  },
+  {
+    "text": " �",
+    "startMs": 52010,
+    "endMs": 52020,
+    "timestampMs": 52640,
+    "confidence": 0.967021
+  },
+  {
+    "text": "�",
+    "startMs": 52020,
+    "endMs": 52050,
+    "timestampMs": 52640,
+    "confidence": 0.98808
+  },
+  {
+    "text": "म",
+    "startMs": 52050,
+    "endMs": 52180,
+    "timestampMs": 52680,
+    "confidence": 0.951528
+  },
+  {
+    "text": "े",
+    "startMs": 52180,
+    "endMs": 52310,
+    "timestampMs": 52760,
+    "confidence": 0.980198
+  },
+  {
+    "text": "�",
+    "startMs": 52310,
+    "endMs": 52400,
+    "timestampMs": 52820,
+    "confidence": 0.993908
+  },
+  {
+    "text": "�",
+    "startMs": 52400,
+    "endMs": 52440,
+    "timestampMs": 52820,
+    "confidence": 0.983072
+  },
+  {
+    "text": " क",
+    "startMs": 52440,
+    "endMs": 52560,
+    "timestampMs": 52940,
+    "confidence": 0.980716
+  },
+  {
+    "text": "ी",
+    "startMs": 52560,
+    "endMs": 52690,
+    "timestampMs": 52960,
+    "confidence": 0.98305
+  },
+  {
+    "text": " क",
+    "startMs": 52690,
+    "endMs": 52820,
+    "timestampMs": 53060,
+    "confidence": 0.892993
+  },
+  {
+    "text": "ल",
+    "startMs": 52820,
+    "endMs": 52950,
+    "timestampMs": 53100,
+    "confidence": 0.859263
+  },
+  {
+    "text": "त",
+    "startMs": 52950,
+    "endMs": 53080,
+    "timestampMs": 53180,
+    "confidence": 0.967726
+  },
+  {
+    "text": "ी",
+    "startMs": 53080,
+    "endMs": 53300,
+    "timestampMs": 53260,
+    "confidence": 0.994291
+  },
+  {
+    "text": " �",
+    "startMs": 53300,
+    "endMs": 53360,
+    "timestampMs": 53800,
+    "confidence": 0.998186
+  },
+  {
+    "text": "�",
+    "startMs": 53360,
+    "endMs": 53420,
+    "timestampMs": 53800,
+    "confidence": 0.999548
+  },
+  {
+    "text": "म",
+    "startMs": 53420,
+    "endMs": 53420,
+    "timestampMs": 53840,
+    "confidence": 0.999847
+  },
+  {
+    "text": "े",
+    "startMs": 53420,
+    "endMs": 53520,
+    "timestampMs": 53940,
+    "confidence": 0.999539
+  },
+  {
+    "text": "�",
+    "startMs": 53520,
+    "endMs": 53540,
+    "timestampMs": 54020,
+    "confidence": 0.999394
+  },
+  {
+    "text": "�",
+    "startMs": 53540,
+    "endMs": 53580,
+    "timestampMs": 54020,
+    "confidence": 0.998915
+  },
+  {
+    "text": " �",
+    "startMs": 53580,
+    "endMs": 53600,
+    "timestampMs": 54120,
+    "confidence": 0.776685
+  },
+  {
+    "text": "�",
+    "startMs": 53600,
+    "endMs": 53650,
+    "timestampMs": 54120,
+    "confidence": 0.946698
+  },
+  {
+    "text": "े",
+    "startMs": 53650,
+    "endMs": 53660,
+    "timestampMs": 54180,
+    "confidence": 0.994647
+  },
+  {
+    "text": " �",
+    "startMs": 53660,
+    "endMs": 53700,
+    "timestampMs": 54300,
+    "confidence": 0.988127
+  },
+  {
+    "text": "�",
+    "startMs": 53700,
+    "endMs": 53720,
+    "timestampMs": 54300,
+    "confidence": 0.990074
+  },
+  {
+    "text": "ा",
+    "startMs": 53720,
+    "endMs": 53780,
+    "timestampMs": 54380,
+    "confidence": 0.994253
+  },
+  {
+    "text": "�",
+    "startMs": 53780,
+    "endMs": 53820,
+    "timestampMs": 54400,
+    "confidence": 0.696579
+  },
+  {
+    "text": "�",
+    "startMs": 53820,
+    "endMs": 53840,
+    "timestampMs": 54400,
+    "confidence": 0.867274
+  },
+  {
+    "text": " �",
+    "startMs": 53840,
+    "endMs": 53880,
+    "timestampMs": 54500,
+    "confidence": 0.997556
+  },
+  {
+    "text": "�",
+    "startMs": 53880,
+    "endMs": 53900,
+    "timestampMs": 54500,
+    "confidence": 0.995433
+  },
+  {
+    "text": "न",
+    "startMs": 53900,
+    "endMs": 53960,
+    "timestampMs": 54560,
+    "confidence": 0.993453
+  },
+  {
+    "text": "ा",
+    "startMs": 53960,
+    "endMs": 54020,
+    "timestampMs": 54600,
+    "confidence": 0.99732
+  },
+  {
+    "text": "न",
+    "startMs": 54020,
+    "endMs": 54080,
+    "timestampMs": 54660,
+    "confidence": 0.982077
+  },
+  {
+    "text": "े",
+    "startMs": 54080,
+    "endMs": 54140,
+    "timestampMs": 54720,
+    "confidence": 0.999729
+  },
+  {
+    "text": " क",
+    "startMs": 54140,
+    "endMs": 54210,
+    "timestampMs": 54800,
+    "confidence": 0.971061
+  },
+  {
+    "text": "ा",
+    "startMs": 54210,
+    "endMs": 54260,
+    "timestampMs": 54840,
+    "confidence": 0.997691
+  },
+  {
+    "text": " �",
+    "startMs": 54260,
+    "endMs": 54300,
+    "timestampMs": 54960,
+    "confidence": 0.99076
+  },
+  {
+    "text": "�",
+    "startMs": 54300,
+    "endMs": 54320,
+    "timestampMs": 54960,
+    "confidence": 0.787128
+  },
+  {
+    "text": "र",
+    "startMs": 54320,
+    "endMs": 54380,
+    "timestampMs": 54980,
+    "confidence": 0.97563
+  },
+  {
+    "text": "ी",
+    "startMs": 54380,
+    "endMs": 54440,
+    "timestampMs": 55040,
+    "confidence": 0.9911
+  },
+  {
+    "text": "क",
+    "startMs": 54440,
+    "endMs": 54500,
+    "timestampMs": 55100,
+    "confidence": 0.986624
+  },
+  {
+    "text": "ा",
+    "startMs": 54500,
+    "endMs": 54560,
+    "timestampMs": 55180,
+    "confidence": 0.993013
+  },
+  {
+    "text": " �",
+    "startMs": 54560,
+    "endMs": 54600,
+    "timestampMs": 55280,
+    "confidence": 0.991121
+  },
+  {
+    "text": "�",
+    "startMs": 54600,
+    "endMs": 54620,
+    "timestampMs": 55280,
+    "confidence": 0.999779
+  },
+  {
+    "text": "ह",
+    "startMs": 54620,
+    "endMs": 54680,
+    "timestampMs": 55360,
+    "confidence": 0.995683
+  },
+  {
+    "text": "ी",
+    "startMs": 54680,
+    "endMs": 54740,
+    "timestampMs": 55360,
+    "confidence": 0.999956
+  },
+  {
+    "text": "ं",
+    "startMs": 54740,
+    "endMs": 54800,
+    "timestampMs": 55360,
+    "confidence": 0.998911
+  },
+  {
+    "text": " �",
+    "startMs": 54800,
+    "endMs": 54860,
+    "timestampMs": 55460,
+    "confidence": 0.994065
+  },
+  {
+    "text": "�",
+    "startMs": 54860,
+    "endMs": 54870,
+    "timestampMs": 55460,
+    "confidence": 0.969638
+  },
+  {
+    "text": "�",
+    "startMs": 54870,
+    "endMs": 54900,
+    "timestampMs": 55520,
+    "confidence": 0.810622
+  },
+  {
+    "text": "�",
+    "startMs": 54900,
+    "endMs": 54920,
+    "timestampMs": 55520,
+    "confidence": 0.642306
+  },
+  {
+    "text": "ल",
+    "startMs": 54920,
+    "endMs": 54980,
+    "timestampMs": 55580,
+    "confidence": 0.61594
+  },
+  {
+    "text": "ा",
+    "startMs": 54980,
+    "endMs": 55300,
+    "timestampMs": 55640,
+    "confidence": 0.998133
+  },
+  {
+    "text": " स",
+    "startMs": 55300,
+    "endMs": 55420,
+    "timestampMs": 56120,
+    "confidence": 0.586156
+  },
+  {
+    "text": "र",
+    "startMs": 55420,
+    "endMs": 55540,
+    "timestampMs": 56220,
+    "confidence": 0.720787
+  },
+  {
+    "text": "्",
+    "startMs": 55540,
+    "endMs": 55650,
+    "timestampMs": 56240,
+    "confidence": 0.697051
+  },
+  {
+    "text": "�",
+    "startMs": 55650,
+    "endMs": 55780,
+    "timestampMs": 56280,
+    "confidence": 0.997836
+  },
+  {
+    "text": "�",
+    "startMs": 55780,
+    "endMs": 55780,
+    "timestampMs": 56280,
+    "confidence": 0.901266
+  },
+  {
+    "text": " �",
+    "startMs": 55780,
+    "endMs": 55900,
+    "timestampMs": 56460,
+    "confidence": 0.995965
+  },
+  {
+    "text": "�",
+    "startMs": 55900,
+    "endMs": 56020,
+    "timestampMs": 56460,
+    "confidence": 0.75124
+  },
+  {
+    "text": "ी",
+    "startMs": 56020,
+    "endMs": 56020,
+    "timestampMs": 56540,
+    "confidence": 0.995765
+  },
+  {
+    "text": "न",
+    "startMs": 56020,
+    "endMs": 56140,
+    "timestampMs": 56620,
+    "confidence": 0.758345
+  },
+  {
+    "text": " �",
+    "startMs": 56140,
+    "endMs": 56220,
+    "timestampMs": 56760,
+    "confidence": 0.951306
+  },
+  {
+    "text": "�",
+    "startMs": 56220,
+    "endMs": 56280,
+    "timestampMs": 56760,
+    "confidence": 0.951043
+  },
+  {
+    "text": "ी",
+    "startMs": 56280,
+    "endMs": 56400,
+    "timestampMs": 56800,
+    "confidence": 0.992714
+  },
+  {
+    "text": "�",
+    "startMs": 56400,
+    "endMs": 56460,
+    "timestampMs": 56820,
+    "confidence": 0.851289
+  },
+  {
+    "text": "�",
+    "startMs": 56460,
+    "endMs": 56500,
+    "timestampMs": 56820,
+    "confidence": 0.99673
+  },
+  {
+    "text": "े",
+    "startMs": 56500,
+    "endMs": 56620,
+    "timestampMs": 56860,
+    "confidence": 0.293057
+  },
+  {
+    "text": "ं",
+    "startMs": 56620,
+    "endMs": 56740,
+    "timestampMs": 56940,
+    "confidence": 0.986019
+  },
+  {
+    "text": " �",
+    "startMs": 56740,
+    "endMs": 56820,
+    "timestampMs": 57000,
+    "confidence": 0.997193
+  },
+  {
+    "text": "�",
+    "startMs": 56820,
+    "endMs": 56860,
+    "timestampMs": 57000,
+    "confidence": 0.994833
+  },
+  {
+    "text": "�",
+    "startMs": 56860,
+    "endMs": 56940,
+    "timestampMs": 57080,
+    "confidence": 0.999756
+  },
+  {
+    "text": "�",
+    "startMs": 56940,
+    "endMs": 56980,
+    "timestampMs": 57080,
+    "confidence": 0.924235
+  },
+  {
+    "text": "ल",
+    "startMs": 56980,
+    "endMs": 57100,
+    "timestampMs": 57140,
+    "confidence": 0.737286
+  },
+  {
+    "text": "ी",
+    "startMs": 57100,
+    "endMs": 57300,
+    "timestampMs": 57240,
+    "confidence": 0.996942
+  },
+  {
+    "text": " �",
+    "startMs": 57300,
+    "endMs": 57420,
+    "timestampMs": 57720,
+    "confidence": 0.999169
+  },
+  {
+    "text": "�",
+    "startMs": 57420,
+    "endMs": 57540,
+    "timestampMs": 57720,
+    "confidence": 0.982478
+  },
+  {
+    "text": "ह",
+    "startMs": 57540,
+    "endMs": 57620,
+    "timestampMs": 57740,
+    "confidence": 0.999813
+  },
+  {
+    "text": "ल",
+    "startMs": 57620,
+    "endMs": 57660,
+    "timestampMs": 57820,
+    "confidence": 0.997935
+  },
+  {
+    "text": "ी",
+    "startMs": 57660,
+    "endMs": 57780,
+    "timestampMs": 57920,
+    "confidence": 0.997786
+  },
+  {
+    "text": " �",
+    "startMs": 57780,
+    "endMs": 57860,
+    "timestampMs": 58420,
+    "confidence": 0.755598
+  },
+  {
+    "text": "�",
+    "startMs": 57860,
+    "endMs": 57900,
+    "timestampMs": 58420,
+    "confidence": 0.999973
+  },
+  {
+    "text": "ा",
+    "startMs": 57900,
+    "endMs": 58100,
+    "timestampMs": 58540,
+    "confidence": 0.999859
+  },
+  {
+    "text": "�",
+    "startMs": 58100,
+    "endMs": 58140,
+    "timestampMs": 58540,
+    "confidence": 0.925968
+  },
+  {
+    "text": "�",
+    "startMs": 58140,
+    "endMs": 58260,
+    "timestampMs": 58560,
+    "confidence": 0.923932
+  },
+  {
+    "text": " क",
+    "startMs": 58260,
+    "endMs": 58320,
+    "timestampMs": 58660,
+    "confidence": 0.994328
+  },
+  {
+    "text": "ो",
+    "startMs": 58320,
+    "endMs": 58380,
+    "timestampMs": 58680,
+    "confidence": 0.999077
+  },
+  {
+    "text": " �",
+    "startMs": 58380,
+    "endMs": 58460,
+    "timestampMs": 58820,
+    "confidence": 0.997413
+  },
+  {
+    "text": "�",
+    "startMs": 58460,
+    "endMs": 58500,
+    "timestampMs": 58820,
+    "confidence": 0.997984
+  },
+  {
+    "text": "ा",
+    "startMs": 58500,
+    "endMs": 58620,
+    "timestampMs": 58860,
+    "confidence": 0.999725
+  },
+  {
+    "text": "म",
+    "startMs": 58620,
+    "endMs": 58740,
+    "timestampMs": 58900,
+    "confidence": 0.983592
+  },
+  {
+    "text": " �",
+    "startMs": 58740,
+    "endMs": 58820,
+    "timestampMs": 59020,
+    "confidence": 0.995782
+  },
+  {
+    "text": "�",
+    "startMs": 58820,
+    "endMs": 58860,
+    "timestampMs": 59020,
+    "confidence": 0.995401
+  },
+  {
+    "text": "ि",
+    "startMs": 58860,
+    "endMs": 58980,
+    "timestampMs": 59060,
+    "confidence": 0.919084
+  },
+  {
+    "text": "य",
+    "startMs": 58980,
+    "endMs": 59100,
+    "timestampMs": 59100,
+    "confidence": 0.999075
+  },
+  {
+    "text": "ा",
+    "startMs": 59100,
+    "endMs": 59300,
+    "timestampMs": 59200,
+    "confidence": 0.999929
+  },
+  {
+    "text": " �",
+    "startMs": 59300,
+    "endMs": 59370,
+    "timestampMs": 59680,
+    "confidence": 0.999417
+  },
+  {
+    "text": "�",
+    "startMs": 59370,
+    "endMs": 59450,
+    "timestampMs": 59680,
+    "confidence": 0.99963
+  },
+  {
+    "text": "म",
+    "startMs": 59450,
+    "endMs": 59530,
+    "timestampMs": 59720,
+    "confidence": 0.999866
+  },
+  {
+    "text": "े",
+    "startMs": 59530,
+    "endMs": 59550,
+    "timestampMs": 59820,
+    "confidence": 0.999672
+  },
+  {
+    "text": "�",
+    "startMs": 59550,
+    "endMs": 59580,
+    "timestampMs": 59920,
+    "confidence": 0.999813
+  },
+  {
+    "text": "�",
+    "startMs": 59580,
+    "endMs": 59600,
+    "timestampMs": 59920,
+    "confidence": 0.9996
+  },
+  {
+    "text": " स",
+    "startMs": 59600,
+    "endMs": 59680,
+    "timestampMs": 60100,
+    "confidence": 0.805519
+  },
+  {
+    "text": "्",
+    "startMs": 59680,
+    "endMs": 59760,
+    "timestampMs": 60120,
+    "confidence": 0.696613
+  },
+  {
+    "text": "�",
+    "startMs": 59760,
+    "endMs": 59810,
+    "timestampMs": 60140,
+    "confidence": 0.996288
+  },
+  {
+    "text": "�",
+    "startMs": 59810,
+    "endMs": 59830,
+    "timestampMs": 60140,
+    "confidence": 0.943801
+  },
+  {
+    "text": "े",
+    "startMs": 59830,
+    "endMs": 59910,
+    "timestampMs": 60200,
+    "confidence": 0.40538
+  },
+  {
+    "text": "�",
+    "startMs": 59910,
+    "endMs": 59960,
+    "timestampMs": 60200,
+    "confidence": 0.992833
+  },
+  {
+    "text": "�",
+    "startMs": 59960,
+    "endMs": 59980,
+    "timestampMs": 60200,
+    "confidence": 0.573118
+  },
+  {
+    "text": "ल",
+    "startMs": 59980,
+    "endMs": 60090,
+    "timestampMs": 60320,
+    "confidence": 0.596323
+  },
+  {
+    "text": " म",
+    "startMs": 60090,
+    "endMs": 60140,
+    "timestampMs": 60460,
+    "confidence": 0.913931
+  },
+  {
+    "text": "स",
+    "startMs": 60140,
+    "endMs": 60220,
+    "timestampMs": 60520,
+    "confidence": 0.935126
+  },
+  {
+    "text": "ा",
+    "startMs": 60220,
+    "endMs": 60300,
+    "timestampMs": 60640,
+    "confidence": 0.995649
+  },
+  {
+    "text": "ल",
+    "startMs": 60300,
+    "endMs": 60380,
+    "timestampMs": 60640,
+    "confidence": 0.997428
+  },
+  {
+    "text": "ा",
+    "startMs": 60380,
+    "endMs": 60460,
+    "timestampMs": 60740,
+    "confidence": 0.998049
+  },
+  {
+    "text": " क",
+    "startMs": 60460,
+    "endMs": 60540,
+    "timestampMs": 60900,
+    "confidence": 0.961293
+  },
+  {
+    "text": "�",
+    "startMs": 60540,
+    "endMs": 60590,
+    "timestampMs": 60920,
+    "confidence": 0.995099
+  },
+  {
+    "text": "�",
+    "startMs": 60590,
+    "endMs": 60610,
+    "timestampMs": 60920,
+    "confidence": 0.974862
+  },
+  {
+    "text": "ल",
+    "startMs": 60610,
+    "endMs": 60690,
+    "timestampMs": 60980,
+    "confidence": 0.997029
+  },
+  {
+    "text": "ह",
+    "startMs": 60690,
+    "endMs": 60830,
+    "timestampMs": 61040,
+    "confidence": 0.557197
+  },
+  {
+    "text": "र",
+    "startMs": 60830,
+    "endMs": 60850,
+    "timestampMs": 61100,
+    "confidence": 0.976122
+  },
+  {
+    "text": " �",
+    "startMs": 60850,
+    "endMs": 60900,
+    "timestampMs": 61260,
+    "confidence": 0.992379
+  },
+  {
+    "text": "�",
+    "startMs": 60900,
+    "endMs": 60920,
+    "timestampMs": 61260,
+    "confidence": 0.999687
+  },
+  {
+    "text": "ा",
+    "startMs": 60920,
+    "endMs": 61000,
+    "timestampMs": 61320,
+    "confidence": 0.999878
+  },
+  {
+    "text": "�",
+    "startMs": 61000,
+    "endMs": 61050,
+    "timestampMs": 61340,
+    "confidence": 0.781333
+  },
+  {
+    "text": "�",
+    "startMs": 61050,
+    "endMs": 61300,
+    "timestampMs": 61380,
+    "confidence": 0.703927
+  },
+  {
+    "text": " �",
+    "startMs": 61300,
+    "endMs": 61350,
+    "timestampMs": 61900,
+    "confidence": 0.994038
+  },
+  {
+    "text": "�",
+    "startMs": 61350,
+    "endMs": 61500,
+    "timestampMs": 61900,
+    "confidence": 0.64844
+  },
+  {
+    "text": "�",
+    "startMs": 61500,
+    "endMs": 61500,
+    "timestampMs": 61960,
+    "confidence": 0.987954
+  },
+  {
+    "text": "�",
+    "startMs": 61500,
+    "endMs": 61660,
+    "timestampMs": 61960,
+    "confidence": 0.980047
+  },
+  {
+    "text": "स",
+    "startMs": 61660,
+    "endMs": 61710,
+    "timestampMs": 62060,
+    "confidence": 0.964249
+  },
+  {
+    "text": "्",
+    "startMs": 61710,
+    "endMs": 61780,
+    "timestampMs": 62060,
+    "confidence": 0.597716
+  },
+  {
+    "text": "र",
+    "startMs": 61780,
+    "endMs": 61900,
+    "timestampMs": 62120,
+    "confidence": 0.96869
+  },
+  {
+    "text": "ी",
+    "startMs": 61900,
+    "endMs": 62020,
+    "timestampMs": 62220,
+    "confidence": 0.99612
+  },
+  {
+    "text": " �",
+    "startMs": 62020,
+    "endMs": 62100,
+    "timestampMs": 62760,
+    "confidence": 0.768405
+  },
+  {
+    "text": "�",
+    "startMs": 62100,
+    "endMs": 62140,
+    "timestampMs": 62760,
+    "confidence": 0.737631
+  },
+  {
+    "text": "ि",
+    "startMs": 62140,
+    "endMs": 62380,
+    "timestampMs": 62760,
+    "confidence": 0.98744
+  },
+  {
+    "text": "ल",
+    "startMs": 62380,
+    "endMs": 62500,
+    "timestampMs": 62800,
+    "confidence": 0.999207
+  },
+  {
+    "text": "ा",
+    "startMs": 62500,
+    "endMs": 62590,
+    "timestampMs": 62860,
+    "confidence": 0.999382
+  },
+  {
+    "text": "स",
+    "startMs": 62590,
+    "endMs": 62620,
+    "timestampMs": 62940,
+    "confidence": 0.968357
+  },
+  {
+    "text": " क",
+    "startMs": 62620,
+    "endMs": 62740,
+    "timestampMs": 63060,
+    "confidence": 0.99386
+  },
+  {
+    "text": "ी",
+    "startMs": 62740,
+    "endMs": 62860,
+    "timestampMs": 63060,
+    "confidence": 0.980151
+  },
+  {
+    "text": " �",
+    "startMs": 62860,
+    "endMs": 62940,
+    "timestampMs": 63160,
+    "confidence": 0.995934
+  },
+  {
+    "text": "�",
+    "startMs": 62940,
+    "endMs": 62990,
+    "timestampMs": 63160,
+    "confidence": 0.998548
+  },
+  {
+    "text": "�",
+    "startMs": 62990,
+    "endMs": 63060,
+    "timestampMs": 63200,
+    "confidence": 0.996137
+  },
+  {
+    "text": "�",
+    "startMs": 63060,
+    "endMs": 63100,
+    "timestampMs": 63200,
+    "confidence": 0.997497
+  },
+  {
+    "text": "ा",
+    "startMs": 63100,
+    "endMs": 63300,
+    "timestampMs": 63260,
+    "confidence": 0.976105
+  },
+  {
+    "text": " म",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63440,
+    "confidence": 0.941541
+  },
+  {
+    "text": "ि",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63520,
+    "confidence": 0.997337
+  },
+  {
+    "text": "�",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63540,
+    "confidence": 0.960611
+  },
+  {
+    "text": "�",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63540,
+    "confidence": 0.985244
+  },
+  {
+    "text": "्",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63620,
+    "confidence": 0.736605
+  },
+  {
+    "text": "�",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63640,
+    "confidence": 0.845493
+  },
+  {
+    "text": "�",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63640,
+    "confidence": 0.987234
+  },
+  {
+    "text": "ी",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63640,
+    "confidence": 0.991635
+  },
+  {
+    "text": " क",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63740,
+    "confidence": 0.97935
+  },
+  {
+    "text": "ा",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63800,
+    "confidence": 0.996757
+  },
+  {
+    "text": " क",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63960,
+    "confidence": 0.931024
+  },
+  {
+    "text": "�",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63960,
+    "confidence": 0.999985
+  },
+  {
+    "text": "�",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63960,
+    "confidence": 0.999066
+  },
+  {
+    "text": "ल",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 63960,
+    "confidence": 0.998559
+  },
+  {
+    "text": "ह",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 64060,
+    "confidence": 0.998338
+  },
+  {
+    "text": "र",
+    "startMs": 63300,
+    "endMs": 63300,
+    "timestampMs": 64100,
+    "confidence": 0.999611
+  },
+  {
+    "text": " स",
+    "startMs": 63300,
+    "endMs": 63450,
+    "timestampMs": 64480,
+    "confidence": 0.977372
+  },
+  {
+    "text": "र",
+    "startMs": 63450,
+    "endMs": 63600,
+    "timestampMs": 64580,
+    "confidence": 0.998028
+  },
+  {
+    "text": "्",
+    "startMs": 63600,
+    "endMs": 63750,
+    "timestampMs": 64600,
+    "confidence": 0.998982
+  },
+  {
+    "text": "�",
+    "startMs": 63750,
+    "endMs": 63850,
+    "timestampMs": 64660,
+    "confidence": 0.999737
+  },
+  {
+    "text": "�",
+    "startMs": 63850,
+    "endMs": 63900,
+    "timestampMs": 64660,
+    "confidence": 0.998906
+  },
+  {
+    "text": " �",
+    "startMs": 63900,
+    "endMs": 64000,
+    "timestampMs": 64820,
+    "confidence": 0.998096
+  },
+  {
+    "text": "�",
+    "startMs": 64000,
+    "endMs": 64050,
+    "timestampMs": 64820,
+    "confidence": 0.972209
+  },
+  {
+    "text": "ी",
+    "startMs": 64050,
+    "endMs": 64350,
+    "timestampMs": 64880,
+    "confidence": 0.999689
+  },
+  {
+    "text": "न",
+    "startMs": 64350,
+    "endMs": 64370,
+    "timestampMs": 64940,
+    "confidence": 0.997798
+  },
+  {
+    "text": " �",
+    "startMs": 64370,
+    "endMs": 64450,
+    "timestampMs": 65060,
+    "confidence": 0.995228
+  },
+  {
+    "text": "�",
+    "startMs": 64450,
+    "endMs": 64500,
+    "timestampMs": 65060,
+    "confidence": 0.999394
+  },
+  {
+    "text": "�",
+    "startMs": 64500,
+    "endMs": 64610,
+    "timestampMs": 65060,
+    "confidence": 0.990276
+  },
+  {
+    "text": "�",
+    "startMs": 64610,
+    "endMs": 64650,
+    "timestampMs": 65060,
+    "confidence": 0.941203
+  },
+  {
+    "text": "�",
+    "startMs": 64650,
+    "endMs": 64770,
+    "timestampMs": 65080,
+    "confidence": 0.993303
+  },
+  {
+    "text": "�",
+    "startMs": 64770,
+    "endMs": 64800,
+    "timestampMs": 65080,
+    "confidence": 0.943317
+  },
+  {
+    "text": "ै",
+    "startMs": 64800,
+    "endMs": 64950,
+    "timestampMs": 65160,
+    "confidence": 0.645159
+  },
+  {
+    "text": " क",
+    "startMs": 64950,
+    "endMs": 65100,
+    "timestampMs": 65280,
+    "confidence": 0.931209
+  },
+  {
+    "text": "ा",
+    "startMs": 65100,
+    "endMs": 65300,
+    "timestampMs": 65780,
+    "confidence": 0.999674
+  },
+  {
+    "text": " �",
+    "startMs": 65300,
+    "endMs": 65460,
+    "timestampMs": 66080,
+    "confidence": 0.988197
+  },
+  {
+    "text": "�",
+    "startMs": 65460,
+    "endMs": 65620,
+    "timestampMs": 66080,
+    "confidence": 0.933058
+  },
+  {
+    "text": "ी",
+    "startMs": 65620,
+    "endMs": 65780,
+    "timestampMs": 66140,
+    "confidence": 0.997504
+  },
+  {
+    "text": "स",
+    "startMs": 65780,
+    "endMs": 65940,
+    "timestampMs": 66260,
+    "confidence": 0.996911
+  },
+  {
+    "text": "्",
+    "startMs": 65940,
+    "endMs": 66020,
+    "timestampMs": 66260,
+    "confidence": 0.793975
+  },
+  {
+    "text": "र",
+    "startMs": 66020,
+    "endMs": 66100,
+    "timestampMs": 66320,
+    "confidence": 0.983702
+  },
+  {
+    "text": "ी",
+    "startMs": 66100,
+    "endMs": 66260,
+    "timestampMs": 66420,
+    "confidence": 0.999346
+  },
+  {
+    "text": " �",
+    "startMs": 66260,
+    "endMs": 66370,
+    "timestampMs": 66860,
+    "confidence": 0.982416
+  },
+  {
+    "text": "�",
+    "startMs": 66370,
+    "endMs": 66580,
+    "timestampMs": 66860,
+    "confidence": 0.9991
+  },
+  {
+    "text": "य",
+    "startMs": 66580,
+    "endMs": 66740,
+    "timestampMs": 66940,
+    "confidence": 0.940616
+  },
+  {
+    "text": "ा",
+    "startMs": 66740,
+    "endMs": 66740,
+    "timestampMs": 67040,
+    "confidence": 0.999763
+  },
+  {
+    "text": " �",
+    "startMs": 66740,
+    "endMs": 66850,
+    "timestampMs": 67140,
+    "confidence": 0.990567
+  },
+  {
+    "text": "�",
+    "startMs": 66850,
+    "endMs": 66900,
+    "timestampMs": 67140,
+    "confidence": 0.984731
+  },
+  {
+    "text": "ो",
+    "startMs": 66900,
+    "endMs": 67060,
+    "timestampMs": 67200,
+    "confidence": 0.980675
+  },
+  {
+    "text": "�",
+    "startMs": 67060,
+    "endMs": 67170,
+    "timestampMs": 67280,
+    "confidence": 0.99131
+  },
+  {
+    "text": "�",
+    "startMs": 67170,
+    "endMs": 67300,
+    "timestampMs": 67280,
+    "confidence": 0.98619
+  },
+  {
+    "text": " �",
+    "startMs": 67300,
+    "endMs": 67370,
+    "timestampMs": 67800,
+    "confidence": 0.791133
+  },
+  {
+    "text": "�",
+    "startMs": 67370,
+    "endMs": 67420,
+    "timestampMs": 67800,
+    "confidence": 0.691181
+  },
+  {
+    "text": "�",
+    "startMs": 67420,
+    "endMs": 67440,
+    "timestampMs": 67800,
+    "confidence": 0.943048
+  },
+  {
+    "text": "�",
+    "startMs": 67440,
+    "endMs": 67440,
+    "timestampMs": 67800,
+    "confidence": 0.890387
+  },
+  {
+    "text": "्",
+    "startMs": 67440,
+    "endMs": 67600,
+    "timestampMs": 67840,
+    "confidence": 0.731524
+  },
+  {
+    "text": "र",
+    "startMs": 67600,
+    "endMs": 67670,
+    "timestampMs": 67920,
+    "confidence": 0.961164
+  },
+  {
+    "text": "क",
+    "startMs": 67670,
+    "endMs": 67680,
+    "timestampMs": 67980,
+    "confidence": 0.759575
+  },
+  {
+    "text": ",",
+    "startMs": 67680,
+    "endMs": 67730,
+    "timestampMs": 68160,
+    "confidence": 0.314244
+  },
+  {
+    "text": " �",
+    "startMs": 67730,
+    "endMs": 67780,
+    "timestampMs": 68180,
+    "confidence": 0.685789
+  },
+  {
+    "text": "�",
+    "startMs": 67780,
+    "endMs": 67800,
+    "timestampMs": 68180,
+    "confidence": 0.228337
+  },
+  {
+    "text": "ल",
+    "startMs": 67800,
+    "endMs": 67880,
+    "timestampMs": 68220,
+    "confidence": 0.773687
+  },
+  {
+    "text": "ा",
+    "startMs": 67880,
+    "endMs": 67980,
+    "timestampMs": 68300,
+    "confidence": 0.914018
+  },
+  {
+    "text": "�",
+    "startMs": 67980,
+    "endMs": 68010,
+    "timestampMs": 68360,
+    "confidence": 0.793385
+  },
+  {
+    "text": "�",
+    "startMs": 68010,
+    "endMs": 68030,
+    "timestampMs": 68360,
+    "confidence": 0.391253
+  },
+  {
+    "text": "�",
+    "startMs": 68030,
+    "endMs": 68090,
+    "timestampMs": 68420,
+    "confidence": 0.794052
+  },
+  {
+    "text": "�",
+    "startMs": 68090,
+    "endMs": 68100,
+    "timestampMs": 68420,
+    "confidence": 0.555878
+  },
+  {
+    "text": "ी",
+    "startMs": 68100,
+    "endMs": 68180,
+    "timestampMs": 68520,
+    "confidence": 0.688574
+  },
+  {
+    "text": ",",
+    "startMs": 68180,
+    "endMs": 68230,
+    "timestampMs": 68640,
+    "confidence": 0.976686
+  },
+  {
+    "text": " �",
+    "startMs": 68230,
+    "endMs": 68280,
+    "timestampMs": 68720,
+    "confidence": 0.891119
+  },
+  {
+    "text": "�",
+    "startMs": 68280,
+    "endMs": 68300,
+    "timestampMs": 68720,
+    "confidence": 0.435907
+  },
+  {
+    "text": "ा",
+    "startMs": 68300,
+    "endMs": 68390,
+    "timestampMs": 68780,
+    "confidence": 0.549043
+  },
+  {
+    "text": "ल",
+    "startMs": 68390,
+    "endMs": 68460,
+    "timestampMs": 68820,
+    "confidence": 0.97145
+  },
+  {
+    "text": ",",
+    "startMs": 68460,
+    "endMs": 68510,
+    "timestampMs": 68900,
+    "confidence": 0.277754
+  },
+  {
+    "text": " �",
+    "startMs": 68510,
+    "endMs": 68560,
+    "timestampMs": 68960,
+    "confidence": 0.824218
+  },
+  {
+    "text": "�",
+    "startMs": 68560,
+    "endMs": 68580,
+    "timestampMs": 68960,
+    "confidence": 0.680059
+  },
+  {
+    "text": "ी",
+    "startMs": 68580,
+    "endMs": 68660,
+    "timestampMs": 68980,
+    "confidence": 0.763471
+  },
+  {
+    "text": "न",
+    "startMs": 68660,
+    "endMs": 68740,
+    "timestampMs": 69040,
+    "confidence": 0.900428
+  },
+  {
+    "text": "ी",
+    "startMs": 68740,
+    "endMs": 68820,
+    "timestampMs": 69140,
+    "confidence": 0.67333
+  },
+  {
+    "text": ",",
+    "startMs": 68820,
+    "endMs": 68870,
+    "timestampMs": 69220,
+    "confidence": 0.967779
+  },
+  {
+    "text": " क",
+    "startMs": 68870,
+    "endMs": 68950,
+    "timestampMs": 69320,
+    "confidence": 0.611851
+  },
+  {
+    "text": "ा",
+    "startMs": 68950,
+    "endMs": 69030,
+    "timestampMs": 69400,
+    "confidence": 0.970284
+  },
+  {
+    "text": "ल",
+    "startMs": 69030,
+    "endMs": 69110,
+    "timestampMs": 69420,
+    "confidence": 0.944577
+  },
+  {
+    "text": "ी",
+    "startMs": 69110,
+    "endMs": 69230,
+    "timestampMs": 69500,
+    "confidence": 0.90623
+  },
+  {
+    "text": ",",
+    "startMs": 69230,
+    "endMs": 69240,
+    "timestampMs": 69520,
+    "confidence": 0.541121
+  },
+  {
+    "text": " म",
+    "startMs": 69240,
+    "endMs": 69320,
+    "timestampMs": 69600,
+    "confidence": 0.704633
+  },
+  {
+    "text": "ि",
+    "startMs": 69320,
+    "endMs": 69400,
+    "timestampMs": 69620,
+    "confidence": 0.674641
+  },
+  {
+    "text": "र",
+    "startMs": 69400,
+    "endMs": 69480,
+    "timestampMs": 69640,
+    "confidence": 0.959128
+  },
+  {
+    "text": "्",
+    "startMs": 69480,
+    "endMs": 69560,
+    "timestampMs": 69660,
+    "confidence": 0.637657
+  },
+  {
+    "text": "�",
+    "startMs": 69560,
+    "endMs": 69610,
+    "timestampMs": 69720,
+    "confidence": 0.962087
+  },
+  {
+    "text": "�",
+    "startMs": 69610,
+    "endMs": 69970,
+    "timestampMs": 69720,
+    "confidence": 0.540132
+  },
+  {
+    "text": ",",
+    "startMs": 69970,
+    "endMs": 70060,
+    "timestampMs": 69960,
+    "confidence": 0.52009
+  },
+  {
+    "text": " �",
+    "startMs": 70060,
+    "endMs": 70160,
+    "timestampMs": 70100,
+    "confidence": 0.626764
+  },
+  {
+    "text": "�",
+    "startMs": 70160,
+    "endMs": 70210,
+    "timestampMs": 70100,
+    "confidence": 0.937452
+  },
+  {
+    "text": "र",
+    "startMs": 70210,
+    "endMs": 70470,
+    "timestampMs": 70160,
+    "confidence": 0.970626
+  },
+  {
+    "text": " क",
+    "startMs": 70470,
+    "endMs": 70530,
+    "timestampMs": 70300,
+    "confidence": 0.574947
+  },
+  {
+    "text": "ा",
+    "startMs": 70530,
+    "endMs": 70690,
+    "timestampMs": 70320,
+    "confidence": 0.956318
+  },
+  {
+    "text": " �",
+    "startMs": 70690,
+    "endMs": 70790,
+    "timestampMs": 70540,
+    "confidence": 0.423722
+  },
+  {
+    "text": "�",
+    "startMs": 70790,
+    "endMs": 70840,
+    "timestampMs": 70540,
+    "confidence": 0.568387
+  },
+  {
+    "text": "ा",
+    "startMs": 70840,
+    "endMs": 70990,
+    "timestampMs": 70580,
+    "confidence": 0.927359
+  },
+  {
+    "text": "स",
+    "startMs": 70990,
+    "endMs": 71300,
+    "timestampMs": 70660,
+    "confidence": 0.76337
+  },
+  {
+    "text": ",",
+    "startMs": 71300,
+    "endMs": 71300,
+    "timestampMs": 70740,
+    "confidence": 0.458125
+  },
+  {
+    "text": " म",
+    "startMs": 71300,
+    "endMs": 71300,
+    "timestampMs": 70800,
+    "confidence": 0.564996
+  },
+  {
+    "text": "स",
+    "startMs": 71300,
+    "endMs": 71300,
+    "timestampMs": 70840,
+    "confidence": 0.501755
+  },
+  {
+    "text": "ा",
+    "startMs": 71300,
+    "endMs": 71300,
+    "timestampMs": 70920,
+    "confidence": 0.877286
+  },
+  {
+    "text": "ल",
+    "startMs": 71300,
+    "endMs": 71300,
+    "timestampMs": 70940,
+    "confidence": 0.902405
+  },
+  {
+    "text": "ा",
+    "startMs": 71300,
+    "endMs": 71300,
+    "timestampMs": 71080,
+    "confidence": 0.90996
+  },
+  {
+    "text": " �",
+    "startMs": 71300,
+    "endMs": 71400,
+    "timestampMs": 71500,
+    "confidence": 0.907807
+  },
+  {
+    "text": "�",
+    "startMs": 71400,
+    "endMs": 71410,
+    "timestampMs": 71500,
+    "confidence": 0.845619
+  },
+  {
+    "text": "र",
+    "startMs": 71410,
+    "endMs": 71510,
+    "timestampMs": 71540,
+    "confidence": 0.992349
+  },
+  {
+    "text": " �",
+    "startMs": 71510,
+    "endMs": 71610,
+    "timestampMs": 71680,
+    "confidence": 0.913543
+  },
+  {
+    "text": "�",
+    "startMs": 71610,
+    "endMs": 71610,
+    "timestampMs": 71680,
+    "confidence": 0.697393
+  },
+  {
+    "text": "ा",
+    "startMs": 71610,
+    "endMs": 71720,
+    "timestampMs": 71740,
+    "confidence": 0.969598
+  },
+  {
+    "text": "म",
+    "startMs": 71720,
+    "endMs": 71830,
+    "timestampMs": 71780,
+    "confidence": 0.79985
+  },
+  {
+    "text": " क",
+    "startMs": 71830,
+    "endMs": 71940,
+    "timestampMs": 71920,
+    "confidence": 0.886076
+  },
+  {
+    "text": "ि",
+    "startMs": 71940,
+    "endMs": 72160,
+    "timestampMs": 71920,
+    "confidence": 0.439403
+  },
+  {
+    "text": "य",
+    "startMs": 72160,
+    "endMs": 72300,
+    "timestampMs": 72000,
+    "confidence": 0.958522
+  },
+  {
+    "text": "ा",
+    "startMs": 72300,
+    "endMs": 72340,
+    "timestampMs": 72060,
+    "confidence": 0.98405
+  },
+  {
+    "text": ",",
+    "startMs": 72340,
+    "endMs": 72380,
+    "timestampMs": 72440,
+    "confidence": 0.532718
+  },
+  {
+    "text": " �",
+    "startMs": 72380,
+    "endMs": 72500,
+    "timestampMs": 72580,
+    "confidence": 0.356061
+  },
+  {
+    "text": "�",
+    "startMs": 72500,
+    "endMs": 72500,
+    "timestampMs": 72580,
+    "confidence": 0.752112
+  },
+  {
+    "text": "ी",
+    "startMs": 72500,
+    "endMs": 72630,
+    "timestampMs": 72620,
+    "confidence": 0.919998
+  },
+  {
+    "text": "स",
+    "startMs": 72630,
+    "endMs": 72760,
+    "timestampMs": 72700,
+    "confidence": 0.766479
+  },
+  {
+    "text": " �",
+    "startMs": 72760,
+    "endMs": 72860,
+    "timestampMs": 72820,
+    "confidence": 0.372416
+  },
+  {
+    "text": "�",
+    "startMs": 72860,
+    "endMs": 72880,
+    "timestampMs": 72820,
+    "confidence": 0.916745
+  },
+  {
+    "text": "�",
+    "startMs": 72880,
+    "endMs": 72960,
+    "timestampMs": 72860,
+    "confidence": 0.734244
+  },
+  {
+    "text": "�",
+    "startMs": 72960,
+    "endMs": 72990,
+    "timestampMs": 72860,
+    "confidence": 0.81291
+  },
+  {
+    "text": "�",
+    "startMs": 72990,
+    "endMs": 73120,
+    "timestampMs": 72860,
+    "confidence": 0.8465
+  },
+  {
+    "text": "�",
+    "startMs": 73120,
+    "endMs": 73300,
+    "timestampMs": 72860,
+    "confidence": 0.792572
+  },
+  {
+    "text": "े",
+    "startMs": 73300,
+    "endMs": 73300,
+    "timestampMs": 72980,
+    "confidence": 0.42989
+  },
+  {
+    "text": " �",
+    "startMs": 73300,
+    "endMs": 73360,
+    "timestampMs": 73400,
+    "confidence": 0.957735
+  },
+  {
+    "text": "�",
+    "startMs": 73360,
+    "endMs": 73370,
+    "timestampMs": 73480,
+    "confidence": 0.681966
+  },
+  {
+    "text": "क",
+    "startMs": 73370,
+    "endMs": 73450,
+    "timestampMs": 73580,
+    "confidence": 0.98571
+  },
+  {
+    "text": " म",
+    "startMs": 73450,
+    "endMs": 73550,
+    "timestampMs": 73680,
+    "confidence": 0.918403
+  },
+  {
+    "text": "ह",
+    "startMs": 73550,
+    "endMs": 73610,
+    "timestampMs": 73720,
+    "confidence": 0.567214
+  },
+  {
+    "text": "ी",
+    "startMs": 73610,
+    "endMs": 73690,
+    "timestampMs": 73760,
+    "confidence": 0.596727
+  },
+  {
+    "text": "न",
+    "startMs": 73690,
+    "endMs": 73770,
+    "timestampMs": 73860,
+    "confidence": 0.810899
+  },
+  {
+    "text": "े",
+    "startMs": 73770,
+    "endMs": 73850,
+    "timestampMs": 73900,
+    "confidence": 0.957702
+  },
+  {
+    "text": " �",
+    "startMs": 73850,
+    "endMs": 73900,
+    "timestampMs": 73980,
+    "confidence": 0.884252
+  },
+  {
+    "text": "�",
+    "startMs": 73900,
+    "endMs": 73910,
+    "timestampMs": 73980,
+    "confidence": 0.947348
+  },
+  {
+    "text": "ा",
+    "startMs": 73910,
+    "endMs": 74000,
+    "timestampMs": 74060,
+    "confidence": 0.986707
+  },
+  {
+    "text": "�",
+    "startMs": 74000,
+    "endMs": 74050,
+    "timestampMs": 74160,
+    "confidence": 0.956581
+  },
+  {
+    "text": "�",
+    "startMs": 74050,
+    "endMs": 74070,
+    "timestampMs": 74160,
+    "confidence": 0.712189
+  },
+  {
+    "text": ",",
+    "startMs": 74070,
+    "endMs": 74140,
+    "timestampMs": 74480,
+    "confidence": 0.743826
+  },
+  {
+    "text": " �",
+    "startMs": 74140,
+    "endMs": 74160,
+    "timestampMs": 74560,
+    "confidence": 0.938016
+  },
+  {
+    "text": "�",
+    "startMs": 74160,
+    "endMs": 74270,
+    "timestampMs": 74560,
+    "confidence": 0.966519
+  },
+  {
+    "text": "ो",
+    "startMs": 74270,
+    "endMs": 74320,
+    "timestampMs": 74660,
+    "confidence": 0.935224
+  },
+  {
+    "text": "�",
+    "startMs": 74320,
+    "endMs": 74330,
+    "timestampMs": 74760,
+    "confidence": 0.545749
+  },
+  {
+    "text": "�",
+    "startMs": 74330,
+    "endMs": 74340,
+    "timestampMs": 74760,
+    "confidence": 0.956681
+  },
+  {
+    "text": ",",
+    "startMs": 74340,
+    "endMs": 74390,
+    "timestampMs": 74920,
+    "confidence": 0.484777
+  },
+  {
+    "text": " �",
+    "startMs": 74390,
+    "endMs": 74440,
+    "timestampMs": 74980,
+    "confidence": 0.905684
+  },
+  {
+    "text": "�",
+    "startMs": 74440,
+    "endMs": 74460,
+    "timestampMs": 74980,
+    "confidence": 0.59071
+  },
+  {
+    "text": "े",
+    "startMs": 74460,
+    "endMs": 74540,
+    "timestampMs": 75040,
+    "confidence": 0.844861
+  },
+  {
+    "text": "�",
+    "startMs": 74540,
+    "endMs": 74590,
+    "timestampMs": 75060,
+    "confidence": 0.510934
+  },
+  {
+    "text": "�",
+    "startMs": 74590,
+    "endMs": 74610,
+    "timestampMs": 75060,
+    "confidence": 0.758992
+  },
+  {
+    "text": ",",
+    "startMs": 74610,
+    "endMs": 74660,
+    "timestampMs": 75200,
+    "confidence": 0.555762
+  },
+  {
+    "text": " स",
+    "startMs": 74660,
+    "endMs": 74740,
+    "timestampMs": 75280,
+    "confidence": 0.917298
+  },
+  {
+    "text": "ो",
+    "startMs": 74740,
+    "endMs": 74820,
+    "timestampMs": 75320,
+    "confidence": 0.660262
+  },
+  {
+    "text": "�",
+    "startMs": 74820,
+    "endMs": 74870,
+    "timestampMs": 75380,
+    "confidence": 0.321555
+  },
+  {
+    "text": "�",
+    "startMs": 74870,
+    "endMs": 74900,
+    "timestampMs": 75380,
+    "confidence": 0.499383
+  },
+  {
+    "text": " �",
+    "startMs": 74900,
+    "endMs": 74940,
+    "timestampMs": 75480,
+    "confidence": 0.278089
+  },
+  {
+    "text": "�",
+    "startMs": 74940,
+    "endMs": 74960,
+    "timestampMs": 75480,
+    "confidence": 0.712772
+  },
+  {
+    "text": "�",
+    "startMs": 74960,
+    "endMs": 75010,
+    "timestampMs": 75540,
+    "confidence": 0.907023
+  },
+  {
+    "text": "�",
+    "startMs": 75010,
+    "endMs": 75300,
+    "timestampMs": 75540,
+    "confidence": 0.675199
+  },
+  {
+    "text": " �",
+    "startMs": 75300,
+    "endMs": 75380,
+    "timestampMs": 76020,
+    "confidence": 0.938982
+  },
+  {
+    "text": "�",
+    "startMs": 75380,
+    "endMs": 75420,
+    "timestampMs": 76020,
+    "confidence": 0.899387
+  },
+  {
+    "text": "र",
+    "startMs": 75420,
+    "endMs": 75540,
+    "timestampMs": 76060,
+    "confidence": 0.997016
+  },
+  {
+    "text": " म",
+    "startMs": 75540,
+    "endMs": 75740,
+    "timestampMs": 76200,
+    "confidence": 0.819929
+  },
+  {
+    "text": "�",
+    "startMs": 75740,
+    "endMs": 75780,
+    "timestampMs": 76200,
+    "confidence": 0.903642
+  },
+  {
+    "text": "�",
+    "startMs": 75780,
+    "endMs": 75900,
+    "timestampMs": 76200,
+    "confidence": 0.617615
+  },
+  {
+    "text": "न",
+    "startMs": 75900,
+    "endMs": 75940,
+    "timestampMs": 76260,
+    "confidence": 0.913375
+  },
+  {
+    "text": "ा",
+    "startMs": 75940,
+    "endMs": 76020,
+    "timestampMs": 76340,
+    "confidence": 0.963012
+  },
+  {
+    "text": "�",
+    "startMs": 76020,
+    "endMs": 76100,
+    "timestampMs": 76360,
+    "confidence": 0.929415
+  },
+  {
+    "text": "�",
+    "startMs": 76100,
+    "endMs": 76140,
+    "timestampMs": 76360,
+    "confidence": 0.35812
+  },
+  {
+    "text": "ा",
+    "startMs": 76140,
+    "endMs": 76300,
+    "timestampMs": 76460,
+    "confidence": 0.903235
+  },
+  {
+    "text": ",",
+    "startMs": 76300,
+    "endMs": 76370,
+    "timestampMs": 76820,
+    "confidence": 0.783694
+  },
+  {
+    "text": " �",
+    "startMs": 76370,
+    "endMs": 76420,
+    "timestampMs": 76920,
+    "confidence": 0.426991
+  },
+  {
+    "text": "�",
+    "startMs": 76420,
+    "endMs": 76450,
+    "timestampMs": 76920,
+    "confidence": 0.628888
+  },
+  {
+    "text": "ी",
+    "startMs": 76450,
+    "endMs": 76630,
+    "timestampMs": 77000,
+    "confidence": 0.910952
+  },
+  {
+    "text": "न",
+    "startMs": 76630,
+    "endMs": 76720,
+    "timestampMs": 77080,
+    "confidence": 0.673558
+  },
+  {
+    "text": " स",
+    "startMs": 76720,
+    "endMs": 76810,
+    "timestampMs": 77200,
+    "confidence": 0.720935
+  },
+  {
+    "text": "ो",
+    "startMs": 76810,
+    "endMs": 76850,
+    "timestampMs": 77260,
+    "confidence": 0.665966
+  },
+  {
+    "text": " स",
+    "startMs": 76850,
+    "endMs": 76900,
+    "timestampMs": 77380,
+    "confidence": 0.61494
+  },
+  {
+    "text": "े",
+    "startMs": 76900,
+    "endMs": 76990,
+    "timestampMs": 77480,
+    "confidence": 0.974355
+  },
+  {
+    "text": ",",
+    "startMs": 76990,
+    "endMs": 77050,
+    "timestampMs": 77600,
+    "confidence": 0.656304
+  },
+  {
+    "text": " �",
+    "startMs": 77050,
+    "endMs": 77120,
+    "timestampMs": 77600,
+    "confidence": 0.86129
+  },
+  {
+    "text": "�",
+    "startMs": 77120,
+    "endMs": 77140,
+    "timestampMs": 77600,
+    "confidence": 0.851982
+  },
+  {
+    "text": "ं",
+    "startMs": 77140,
+    "endMs": 77230,
+    "timestampMs": 77680,
+    "confidence": 0.254159
+  },
+  {
+    "text": "�",
+    "startMs": 77230,
+    "endMs": 77290,
+    "timestampMs": 77760,
+    "confidence": 0.946539
+  },
+  {
+    "text": "�",
+    "startMs": 77290,
+    "endMs": 77320,
+    "timestampMs": 77760,
+    "confidence": 0.590093
+  },
+  {
+    "text": "्",
+    "startMs": 77320,
+    "endMs": 77410,
+    "timestampMs": 77780,
+    "confidence": 0.627225
+  },
+  {
+    "text": "र",
+    "startMs": 77410,
+    "endMs": 77550,
+    "timestampMs": 77780,
+    "confidence": 0.90644
+  },
+  {
+    "text": "ा",
+    "startMs": 77550,
+    "endMs": 77590,
+    "timestampMs": 77840,
+    "confidence": 0.909986
+  },
+  {
+    "text": ",",
+    "startMs": 77590,
+    "endMs": 77650,
+    "timestampMs": 78020,
+    "confidence": 0.311514
+  },
+  {
+    "text": " स",
+    "startMs": 77650,
+    "endMs": 77740,
+    "timestampMs": 78020,
+    "confidence": 0.820084
+  },
+  {
+    "text": "ो",
+    "startMs": 77740,
+    "endMs": 77830,
+    "timestampMs": 78040,
+    "confidence": 0.958923
+  },
+  {
+    "text": " �",
+    "startMs": 77830,
+    "endMs": 77890,
+    "timestampMs": 78140,
+    "confidence": 0.522318
+  },
+  {
+    "text": "�",
+    "startMs": 77890,
+    "endMs": 77920,
+    "timestampMs": 78140,
+    "confidence": 0.988114
+  },
+  {
+    "text": "�",
+    "startMs": 77920,
+    "endMs": 77980,
+    "timestampMs": 78200,
+    "confidence": 0.942647
+  },
+  {
+    "text": "�",
+    "startMs": 77980,
+    "endMs": 78010,
+    "timestampMs": 78200,
+    "confidence": 0.927626
+  },
+  {
+    "text": "�",
+    "startMs": 78010,
+    "endMs": 78070,
+    "timestampMs": 78200,
+    "confidence": 0.911657
+  },
+  {
+    "text": "�",
+    "startMs": 78070,
+    "endMs": 78100,
+    "timestampMs": 78200,
+    "confidence": 0.794634
+  },
+  {
+    "text": "े",
+    "startMs": 78100,
+    "endMs": 78300,
+    "timestampMs": 78280,
+    "confidence": 0.900112
+  },
+  {
+    "text": ",",
+    "startMs": 78300,
+    "endMs": 78350,
+    "timestampMs": 78460,
+    "confidence": 0.81708
+  },
+  {
+    "text": " �",
+    "startMs": 78350,
+    "endMs": 78400,
+    "timestampMs": 78460,
+    "confidence": 0.906958
+  },
+  {
+    "text": "�",
+    "startMs": 78400,
+    "endMs": 78420,
+    "timestampMs": 78460,
+    "confidence": 0.991911
+  },
+  {
+    "text": "ो",
+    "startMs": 78420,
+    "endMs": 78500,
+    "timestampMs": 78520,
+    "confidence": 0.986884
+  },
+  {
+    "text": "�",
+    "startMs": 78500,
+    "endMs": 78540,
+    "timestampMs": 78660,
+    "confidence": 0.959188
+  },
+  {
+    "text": "�",
+    "startMs": 78540,
+    "endMs": 78570,
+    "timestampMs": 78660,
+    "confidence": 0.995716
+  },
+  {
+    "text": ",",
+    "startMs": 78570,
+    "endMs": 78620,
+    "timestampMs": 79060,
+    "confidence": 0.653646
+  },
+  {
+    "text": " �",
+    "startMs": 78620,
+    "endMs": 78670,
+    "timestampMs": 79140,
+    "confidence": 0.850036
+  },
+  {
+    "text": "�",
+    "startMs": 78670,
+    "endMs": 78690,
+    "timestampMs": 79140,
+    "confidence": 0.883004
+  },
+  {
+    "text": "ा",
+    "startMs": 78690,
+    "endMs": 78820,
+    "timestampMs": 79180,
+    "confidence": 0.505543
+  },
+  {
+    "text": "�",
+    "startMs": 78820,
+    "endMs": 78820,
+    "timestampMs": 79280,
+    "confidence": 0.741028
+  },
+  {
+    "text": "�",
+    "startMs": 78820,
+    "endMs": 78890,
+    "timestampMs": 79280,
+    "confidence": 0.744904
+  },
+  {
+    "text": ",",
+    "startMs": 78890,
+    "endMs": 78940,
+    "timestampMs": 79380,
+    "confidence": 0.585959
+  },
+  {
+    "text": " �",
+    "startMs": 78940,
+    "endMs": 78960,
+    "timestampMs": 79440,
+    "confidence": 0.842145
+  },
+  {
+    "text": "�",
+    "startMs": 78960,
+    "endMs": 79010,
+    "timestampMs": 79440,
+    "confidence": 0.821982
+  },
+  {
+    "text": "�",
+    "startMs": 79010,
+    "endMs": 79030,
+    "timestampMs": 79440,
+    "confidence": 0.919945
+  },
+  {
+    "text": "�",
+    "startMs": 79030,
+    "endMs": 79040,
+    "timestampMs": 79440,
+    "confidence": 0.857394
+  },
+  {
+    "text": "न",
+    "startMs": 79040,
+    "endMs": 79110,
+    "timestampMs": 79480,
+    "confidence": 0.909722
+  },
+  {
+    "text": "ा",
+    "startMs": 79110,
+    "endMs": 79300,
+    "timestampMs": 79580,
+    "confidence": 0.972787
+  },
+  {
+    "text": " �",
+    "startMs": 79300,
+    "endMs": 79460,
+    "timestampMs": 80060,
+    "confidence": 0.945257
+  },
+  {
+    "text": "�",
+    "startMs": 79460,
+    "endMs": 79540,
+    "timestampMs": 80060,
+    "confidence": 0.845046
+  },
+  {
+    "text": "ा",
+    "startMs": 79540,
+    "endMs": 79940,
+    "timestampMs": 80180,
+    "confidence": 0.919188
+  },
+  {
+    "text": "�",
+    "startMs": 79940,
+    "endMs": 79980,
+    "timestampMs": 80220,
+    "confidence": 0.540545
+  },
+  {
+    "text": "�",
+    "startMs": 79980,
+    "endMs": 80020,
+    "timestampMs": 80220,
+    "confidence": 0.580565
+  },
+  {
+    "text": " �",
+    "startMs": 80020,
+    "endMs": 80180,
+    "timestampMs": 80340,
+    "confidence": 0.854389
+  },
+  {
+    "text": "�",
+    "startMs": 80180,
+    "endMs": 80260,
+    "timestampMs": 80340,
+    "confidence": 0.725908
+  },
+  {
+    "text": "ह",
+    "startMs": 80260,
+    "endMs": 80490,
+    "timestampMs": 80340,
+    "confidence": 0.787804
+  },
+  {
+    "text": "ी",
+    "startMs": 80490,
+    "endMs": 80900,
+    "timestampMs": 80420,
+    "confidence": 0.893189
+  },
+  {
+    "text": " �",
+    "startMs": 80900,
+    "endMs": 80960,
+    "timestampMs": 80520,
+    "confidence": 0.816928
+  },
+  {
+    "text": "�",
+    "startMs": 80960,
+    "endMs": 80980,
+    "timestampMs": 80520,
+    "confidence": 0.395127
+  },
+  {
+    "text": "ी",
+    "startMs": 80980,
+    "endMs": 81300,
+    "timestampMs": 80600,
+    "confidence": 0.597634
+  },
+  {
+    "text": ",",
+    "startMs": 81300,
+    "endMs": 81330,
+    "timestampMs": 81040,
+    "confidence": 0.733535
+  },
+  {
+    "text": " �",
+    "startMs": 81330,
+    "endMs": 81360,
+    "timestampMs": 81140,
+    "confidence": 0.950869
+  },
+  {
+    "text": "�",
+    "startMs": 81360,
+    "endMs": 81370,
+    "timestampMs": 81140,
+    "confidence": 0.914273
+  },
+  {
+    "text": "�",
+    "startMs": 81370,
+    "endMs": 81410,
+    "timestampMs": 81180,
+    "confidence": 0.959097
+  },
+  {
+    "text": "�",
+    "startMs": 81410,
+    "endMs": 81420,
+    "timestampMs": 81180,
+    "confidence": 0.499489
+  },
+  {
+    "text": "ल",
+    "startMs": 81420,
+    "endMs": 81460,
+    "timestampMs": 81260,
+    "confidence": 0.48598
+  },
+  {
+    "text": "ी",
+    "startMs": 81460,
+    "endMs": 81510,
+    "timestampMs": 81340,
+    "confidence": 0.923086
+  },
+  {
+    "text": " स",
+    "startMs": 81510,
+    "endMs": 81610,
+    "timestampMs": 81500,
+    "confidence": 0.727541
+  },
+  {
+    "text": "र",
+    "startMs": 81610,
+    "endMs": 81620,
+    "timestampMs": 81560,
+    "confidence": 0.390659
+  },
+  {
+    "text": "्",
+    "startMs": 81620,
+    "endMs": 81660,
+    "timestampMs": 81580,
+    "confidence": 0.440365
+  },
+  {
+    "text": "�",
+    "startMs": 81660,
+    "endMs": 81690,
+    "timestampMs": 81620,
+    "confidence": 0.960067
+  },
+  {
+    "text": "�",
+    "startMs": 81690,
+    "endMs": 81700,
+    "timestampMs": 81620,
+    "confidence": 0.730506
+  },
+  {
+    "text": " �",
+    "startMs": 81700,
+    "endMs": 81730,
+    "timestampMs": 81800,
+    "confidence": 0.940184
+  },
+  {
+    "text": "�",
+    "startMs": 81730,
+    "endMs": 81740,
+    "timestampMs": 81800,
+    "confidence": 0.755607
+  },
+  {
+    "text": "्",
+    "startMs": 81740,
+    "endMs": 81790,
+    "timestampMs": 81820,
+    "confidence": 0.816414
+  },
+  {
+    "text": "र",
+    "startMs": 81790,
+    "endMs": 81840,
+    "timestampMs": 81820,
+    "confidence": 0.92365
+  },
+  {
+    "text": "ा",
+    "startMs": 81840,
+    "endMs": 81890,
+    "timestampMs": 81880,
+    "confidence": 0.894398
+  },
+  {
+    "text": "�",
+    "startMs": 81890,
+    "endMs": 81920,
+    "timestampMs": 81940,
+    "confidence": 0.72266
+  },
+  {
+    "text": "�",
+    "startMs": 81920,
+    "endMs": 81930,
+    "timestampMs": 81940,
+    "confidence": 0.0574582
+  },
+  {
+    "text": "क",
+    "startMs": 81930,
+    "endMs": 82000,
+    "timestampMs": 81960,
+    "confidence": 0.680579
+  },
+  {
+    "text": " क",
+    "startMs": 82000,
+    "endMs": 82030,
+    "timestampMs": 82080,
+    "confidence": 0.810533
+  },
+  {
+    "text": "ी",
+    "startMs": 82030,
+    "endMs": 82080,
+    "timestampMs": 82100,
+    "confidence": 0.857323
+  },
+  {
+    "text": " स",
+    "startMs": 82080,
+    "endMs": 82130,
+    "timestampMs": 82280,
+    "confidence": 0.818787
+  },
+  {
+    "text": "ो",
+    "startMs": 82130,
+    "endMs": 82180,
+    "timestampMs": 82280,
+    "confidence": 0.8254
+  },
+  {
+    "text": "�",
+    "startMs": 82180,
+    "endMs": 82200,
+    "timestampMs": 82280,
+    "confidence": 0.948229
+  },
+  {
+    "text": "�",
+    "startMs": 82200,
+    "endMs": 82300,
+    "timestampMs": 82280,
+    "confidence": 0.799882
+  },
+  {
+    "text": " �",
+    "startMs": 82300,
+    "endMs": 82860,
+    "timestampMs": 84980,
+    "confidence": 0.854895
+  },
+  {
+    "text": "�",
+    "startMs": 82860,
+    "endMs": 82980,
+    "timestampMs": 99620,
+    "confidence": 0.212961
+  },
+  {
+    "text": "�",
+    "startMs": 82980,
+    "endMs": 83430,
+    "timestampMs": 99760,
+    "confidence": 0.643604
+  },
+  {
+    "text": "�",
+    "startMs": 83430,
+    "endMs": 83740,
+    "timestampMs": 102420,
+    "confidence": 0.574161
+  },
+  {
+    "text": " �",
+    "startMs": 83740,
+    "endMs": 84110,
+    "timestampMs": 103660,
+    "confidence": 0.686192
+  },
+  {
+    "text": "�",
+    "startMs": 84110,
+    "endMs": 84330,
+    "timestampMs": 103660,
+    "confidence": 0.444059
+  },
+  {
+    "text": "�",
+    "startMs": 84330,
+    "endMs": 84780,
+    "timestampMs": 103660,
+    "confidence": 0.694974
+  },
+  {
+    "text": "�",
+    "startMs": 84780,
+    "endMs": 85070,
+    "timestampMs": 103660,
+    "confidence": 0.888094
+  },
+  {
+    "text": " �",
+    "startMs": 85070,
+    "endMs": 85610,
+    "timestampMs": 103680,
+    "confidence": 0.568919
+  },
+  {
+    "text": "�",
+    "startMs": 85610,
+    "endMs": 85680,
+    "timestampMs": 103680,
+    "confidence": 0.45724
+  },
+  {
+    "text": "�",
+    "startMs": 85680,
+    "endMs": 86130,
+    "timestampMs": 103680,
+    "confidence": 0.693736
+  },
+  {
+    "text": "�",
+    "startMs": 86130,
+    "endMs": 86740,
+    "timestampMs": 103680,
+    "confidence": 0.865284
+  },
+  {
+    "text": "न",
+    "startMs": 86740,
+    "endMs": 87030,
+    "timestampMs": 103740,
+    "confidence": 0.416369
+  },
+  {
+    "text": "ी",
+    "startMs": 87030,
+    "endMs": 87710,
+    "timestampMs": 103740,
+    "confidence": 0.883255
+  },
+  {
+    "text": " �",
+    "startMs": 87710,
+    "endMs": 88290,
+    "timestampMs": 103860,
+    "confidence": 0.853686
+  },
+  {
+    "text": "�",
+    "startMs": 88290,
+    "endMs": 88390,
+    "timestampMs": 103860,
+    "confidence": 0.341015
+  },
+  {
+    "text": "�",
+    "startMs": 88390,
+    "endMs": 88840,
+    "timestampMs": 103860,
+    "confidence": 0.645566
+  },
+  {
+    "text": "�",
+    "startMs": 88840,
+    "endMs": 89050,
+    "timestampMs": 103860,
+    "confidence": 0.945049
+  },
+  {
+    "text": "क",
+    "startMs": 89050,
+    "endMs": 90020,
+    "timestampMs": 103920,
+    "confidence": 0.815409
+  },
+  {
+    "text": "ा",
+    "startMs": 90020,
+    "endMs": 90420,
+    "timestampMs": 104020,
+    "confidence": 0.90245
+  },
+  {
+    "text": "न",
+    "startMs": 90420,
+    "endMs": 91100,
+    "timestampMs": 104040,
+    "confidence": 0.938226
+  },
+  {
+    "text": " म",
+    "startMs": 91100,
+    "endMs": 91790,
+    "timestampMs": 104140,
+    "confidence": 0.826019
+  },
+  {
+    "text": "े",
+    "startMs": 91790,
+    "endMs": 92470,
+    "timestampMs": 104180,
+    "confidence": 0.92717
+  },
+  {
+    "text": "ं",
+    "startMs": 92470,
+    "endMs": 93150,
+    "timestampMs": 104200,
+    "confidence": 0.864755
+  },
+  {
+    "text": " �",
+    "startMs": 93150,
+    "endMs": 93780,
+    "timestampMs": 104280,
+    "confidence": 0.792767
+  },
+  {
+    "text": "�",
+    "startMs": 93780,
+    "endMs": 93830,
+    "timestampMs": 104280,
+    "confidence": 0.812108
+  },
+  {
+    "text": "े",
+    "startMs": 93830,
+    "endMs": 94510,
+    "timestampMs": 104280,
+    "confidence": 0.714685
+  },
+  {
+    "text": " �",
+    "startMs": 94510,
+    "endMs": 94980,
+    "timestampMs": 104460,
+    "confidence": 0.705221
+  },
+  {
+    "text": "�",
+    "startMs": 94980,
+    "endMs": 95190,
+    "timestampMs": 104460,
+    "confidence": 0.245513
+  },
+  {
+    "text": "ी",
+    "startMs": 95190,
+    "endMs": 95870,
+    "timestampMs": 104540,
+    "confidence": 0.926827
+  },
+  {
+    "text": "न",
+    "startMs": 95870,
+    "endMs": 96590,
+    "timestampMs": 104640,
+    "confidence": 0.916558
+  },
+  {
+    "text": " क",
+    "startMs": 96590,
+    "endMs": 97240,
+    "timestampMs": 104760,
+    "confidence": 0.815891
+  },
+  {
+    "text": "ा",
+    "startMs": 97240,
+    "endMs": 98190,
+    "timestampMs": 104800,
+    "confidence": 0.948489
+  },
+  {
+    "text": "म",
+    "startMs": 98190,
+    "endMs": 98600,
+    "timestampMs": 104840,
+    "confidence": 0.90077
+  },
+  {
+    "text": " क",
+    "startMs": 98600,
+    "endMs": 99550,
+    "timestampMs": 104960,
+    "confidence": 0.737151
+  },
+  {
+    "text": "ी",
+    "startMs": 99550,
+    "endMs": 99970,
+    "timestampMs": 104980,
+    "confidence": 0.833391
+  },
+  {
+    "text": "�",
+    "startMs": 99970,
+    "endMs": 100420,
+    "timestampMs": 105100,
+    "confidence": 0.662242
+  },
+  {
+    "text": "�",
+    "startMs": 100420,
+    "endMs": 100640,
+    "timestampMs": 105100,
+    "confidence": 0.774925
+  },
+  {
+    "text": "ी",
+    "startMs": 100640,
+    "endMs": 101320,
+    "timestampMs": 105100,
+    "confidence": 0.312862
+  },
+  {
+    "text": "�",
+    "startMs": 101320,
+    "endMs": 101770,
+    "timestampMs": 105240,
+    "confidence": 0.388142
+  },
+  {
+    "text": "�",
+    "startMs": 101770,
+    "endMs": 102300,
+    "timestampMs": 105240,
+    "confidence": 0.873675
+  },
+  {
+    "text": ",",
+    "startMs": 102300,
+    "endMs": 104410,
+    "timestampMs": 105460,
+    "confidence": 0.590693
+  },
+  {
+    "text": " �",
+    "startMs": 104410,
+    "endMs": 105540,
+    "timestampMs": 105700,
+    "confidence": 0.856979
+  },
+  {
+    "text": "�",
+    "startMs": 105540,
+    "endMs": 105800,
+    "timestampMs": 105700,
+    "confidence": 0.201534
+  },
+  {
+    "text": "क",
+    "startMs": 105800,
+    "endMs": 107330,
+    "timestampMs": 105860,
+    "confidence": 0.545963
+  },
+  {
+    "text": ",",
+    "startMs": 107330,
+    "endMs": 107380,
+    "timestampMs": 106260,
+    "confidence": 0.337985
+  },
+  {
+    "text": " स",
+    "startMs": 107380,
+    "endMs": 107390,
+    "timestampMs": 106380,
+    "confidence": 0.88983
+  },
+  {
+    "text": "�",
+    "startMs": 107390,
+    "endMs": 107410,
+    "timestampMs": 106460,
+    "confidence": 0.948026
+  },
+  {
+    "text": "�",
+    "startMs": 107410,
+    "endMs": 107420,
+    "timestampMs": 106460,
+    "confidence": 0.948166
+  },
+  {
+    "text": "स",
+    "startMs": 107420,
+    "endMs": 107470,
+    "timestampMs": 106520,
+    "confidence": 0.548066
+  },
+  {
+    "text": "े",
+    "startMs": 107470,
+    "endMs": 107520,
+    "timestampMs": 106600,
+    "confidence": 0.885328
+  },
+  {
+    "text": " �",
+    "startMs": 107520,
+    "endMs": 107550,
+    "timestampMs": 106700,
+    "confidence": 0.816827
+  },
+  {
+    "text": "�",
+    "startMs": 107550,
+    "endMs": 107560,
+    "timestampMs": 106700,
+    "confidence": 0.872651
+  },
+  {
+    "text": "�",
+    "startMs": 107560,
+    "endMs": 107590,
+    "timestampMs": 106760,
+    "confidence": 0.975232
+  },
+  {
+    "text": "�",
+    "startMs": 107590,
+    "endMs": 107600,
+    "timestampMs": 106760,
+    "confidence": 0.689477
+  },
+  {
+    "text": "्",
+    "startMs": 107600,
+    "endMs": 107680,
+    "timestampMs": 106840,
+    "confidence": 0.696085
+  },
+  {
+    "text": "�",
+    "startMs": 107680,
+    "endMs": 107680,
+    "timestampMs": 106840,
+    "confidence": 0.920635
+  },
+  {
+    "text": "�",
+    "startMs": 107680,
+    "endMs": 107690,
+    "timestampMs": 106840,
+    "confidence": 0.685597
+  },
+  {
+    "text": "ी",
+    "startMs": 107690,
+    "endMs": 107740,
+    "timestampMs": 106860,
+    "confidence": 0.951085
+  },
+  {
+    "text": "�",
+    "startMs": 107740,
+    "endMs": 107770,
+    "timestampMs": 107020,
+    "confidence": 0.581106
+  },
+  {
+    "text": "�",
+    "startMs": 107770,
+    "endMs": 107780,
+    "timestampMs": 107020,
+    "confidence": 0.627371
+  },
+  {
+    "text": "�",
+    "startMs": 107780,
+    "endMs": 107810,
+    "timestampMs": 107140,
+    "confidence": 0.380204
+  },
+  {
+    "text": "�",
+    "startMs": 107810,
+    "endMs": 107820,
+    "timestampMs": 107140,
+    "confidence": 0.626143
+  },
+  {
+    "text": " क",
+    "startMs": 107820,
+    "endMs": 107870,
+    "timestampMs": 107200,
+    "confidence": 0.499371
+  },
+  {
+    "text": "ो",
+    "startMs": 107870,
+    "endMs": 107920,
+    "timestampMs": 107240,
+    "confidence": 0.960023
+  },
+  {
+    "text": " �",
+    "startMs": 107920,
+    "endMs": 107950,
+    "timestampMs": 107500,
+    "confidence": 0.332208
+  },
+  {
+    "text": "�",
+    "startMs": 107950,
+    "endMs": 107960,
+    "timestampMs": 107500,
+    "confidence": 0.560674
+  },
+  {
+    "text": "ा",
+    "startMs": 107960,
+    "endMs": 108010,
+    "timestampMs": 107540,
+    "confidence": 0.973858
+  },
+  {
+    "text": "स",
+    "startMs": 108010,
+    "endMs": 108060,
+    "timestampMs": 107620,
+    "confidence": 0.965324
+  },
+  {
+    "text": " �",
+    "startMs": 108060,
+    "endMs": 108090,
+    "timestampMs": 107780,
+    "confidence": 0.594983
+  },
+  {
+    "text": "�",
+    "startMs": 108090,
+    "endMs": 108100,
+    "timestampMs": 107780,
+    "confidence": 0.36485
+  },
+  {
+    "text": "ा",
+    "startMs": 108100,
+    "endMs": 108150,
+    "timestampMs": 107800,
+    "confidence": 0.963565
+  },
+  {
+    "text": "म",
+    "startMs": 108150,
+    "endMs": 108380,
+    "timestampMs": 107860,
+    "confidence": 0.926751
+  },
+  {
+    "text": " �",
+    "startMs": 108380,
+    "endMs": 108420,
+    "timestampMs": 107980,
+    "confidence": 0.587962
+  },
+  {
+    "text": "�",
+    "startMs": 108420,
+    "endMs": 108550,
+    "timestampMs": 107980,
+    "confidence": 0.812552
+  },
+  {
+    "text": "ी",
+    "startMs": 108550,
+    "endMs": 108570,
+    "timestampMs": 108000,
+    "confidence": 0.931919
+  },
+  {
+    "text": "�",
+    "startMs": 108570,
+    "endMs": 108630,
+    "timestampMs": 108080,
+    "confidence": 0.966333
+  },
+  {
+    "text": "�",
+    "startMs": 108630,
+    "endMs": 108680,
+    "timestampMs": 108080,
+    "confidence": 0.91816
+  },
+  {
+    "text": "ी",
+    "startMs": 108680,
+    "endMs": 108800,
+    "timestampMs": 108140,
+    "confidence": 0.631565
+  },
+  {
+    "text": "�",
+    "startMs": 108800,
+    "endMs": 108870,
+    "timestampMs": 108260,
+    "confidence": 0.673491
+  },
+  {
+    "text": "�",
+    "startMs": 108870,
+    "endMs": 109000,
+    "timestampMs": 108260,
+    "confidence": 0.95384
+  },
+  {
+    "text": ",",
+    "startMs": 109000,
+    "endMs": 109080,
+    "timestampMs": 108540,
+    "confidence": 0.470367
+  },
+  {
+    "text": " �",
+    "startMs": 109080,
+    "endMs": 109080,
+    "timestampMs": 108780,
+    "confidence": 0.494366
+  },
+  {
+    "text": "�",
+    "startMs": 109080,
+    "endMs": 109300,
+    "timestampMs": 108780,
+    "confidence": 0.300076
+  },
+  {
+    "text": "ो",
+    "startMs": 109300,
+    "endMs": 109310,
+    "timestampMs": 108880,
+    "confidence": 0.928318
+  },
+  {
+    "text": ",",
+    "startMs": 109310,
+    "endMs": 109360,
+    "timestampMs": 109220,
+    "confidence": 0.689612
+  },
+  {
+    "text": " �",
+    "startMs": 109360,
+    "endMs": 109420,
+    "timestampMs": 109340,
+    "confidence": 0.443263
+  },
+  {
+    "text": "�",
+    "startMs": 109420,
+    "endMs": 109450,
+    "timestampMs": 109340,
+    "confidence": 0.88756
+  },
+  {
+    "text": "े",
+    "startMs": 109450,
+    "endMs": 109570,
+    "timestampMs": 109440,
+    "confidence": 0.867389
+  },
+  {
+    "text": "�",
+    "startMs": 109570,
+    "endMs": 109600,
+    "timestampMs": 109500,
+    "confidence": 0.952463
+  },
+  {
+    "text": "�",
+    "startMs": 109600,
+    "endMs": 109630,
+    "timestampMs": 109520,
+    "confidence": 0.648796
+  },
+  {
+    "text": " क",
+    "startMs": 109630,
+    "endMs": 109720,
+    "timestampMs": 109640,
+    "confidence": 0.649464
+  },
+  {
+    "text": "र",
+    "startMs": 109720,
+    "endMs": 109810,
+    "timestampMs": 109680,
+    "confidence": 0.972774
+  },
+  {
+    "text": "न",
+    "startMs": 109810,
+    "endMs": 109960,
+    "timestampMs": 109740,
+    "confidence": 0.904307
+  },
+  {
+    "text": "े",
+    "startMs": 109960,
+    "endMs": 109990,
+    "timestampMs": 109780,
+    "confidence": 0.959712
+  },
+  {
+    "text": " क",
+    "startMs": 109990,
+    "endMs": 110080,
+    "timestampMs": 109880,
+    "confidence": 0.664004
+  },
+  {
+    "text": "ा",
+    "startMs": 110080,
+    "endMs": 110210,
+    "timestampMs": 109900,
+    "confidence": 0.961894
+  },
+  {
+    "text": " �",
+    "startMs": 110210,
+    "endMs": 110230,
+    "timestampMs": 110020,
+    "confidence": 0.633537
+  },
+  {
+    "text": "�",
+    "startMs": 110230,
+    "endMs": 110260,
+    "timestampMs": 110020,
+    "confidence": 0.484282
+  },
+  {
+    "text": "र",
+    "startMs": 110260,
+    "endMs": 110350,
+    "timestampMs": 110080,
+    "confidence": 0.8637
+  },
+  {
+    "text": "ी",
+    "startMs": 110350,
+    "endMs": 110440,
+    "timestampMs": 110140,
+    "confidence": 0.881704
+  },
+  {
+    "text": "क",
+    "startMs": 110440,
+    "endMs": 110530,
+    "timestampMs": 110200,
+    "confidence": 0.77772
+  },
+  {
+    "text": "ा",
+    "startMs": 110530,
+    "endMs": 110610,
+    "timestampMs": 110280,
+    "confidence": 0.836249
+  },
+  {
+    "text": " �",
+    "startMs": 110610,
+    "endMs": 110710,
+    "timestampMs": 110380,
+    "confidence": 0.632918
+  },
+  {
+    "text": "�",
+    "startMs": 110710,
+    "endMs": 110770,
+    "timestampMs": 110380,
+    "confidence": 0.953634
+  },
+  {
+    "text": "�",
+    "startMs": 110770,
+    "endMs": 110770,
+    "timestampMs": 110420,
+    "confidence": 0.9194
+  },
+  {
+    "text": "�",
+    "startMs": 110770,
+    "endMs": 110890,
+    "timestampMs": 110440,
+    "confidence": 0.68666
+  },
+  {
+    "text": "ल",
+    "startMs": 110890,
+    "endMs": 110980,
+    "timestampMs": 110500,
+    "confidence": 0.905704
+  },
+  {
+    "text": "ी",
+    "startMs": 110980,
+    "endMs": 111000,
+    "timestampMs": 110580,
+    "confidence": 0.698472
+  },
+  {
+    "text": "�",
+    "startMs": 111000,
+    "endMs": 111040,
+    "timestampMs": 110640,
+    "confidence": 0.752382
+  },
+  {
+    "text": "�",
+    "startMs": 111040,
+    "endMs": 111070,
+    "timestampMs": 110640,
+    "confidence": 0.982083
+  },
+  {
+    "text": ",",
+    "startMs": 111070,
+    "endMs": 111300,
+    "timestampMs": 110980,
+    "confidence": 0.685213
+  },
+  {
+    "text": " �",
+    "startMs": 111300,
+    "endMs": 111390,
+    "timestampMs": 112640,
+    "confidence": 0.999992
+  },
+  {
+    "text": "�",
+    "startMs": 111390,
+    "endMs": 111420,
+    "timestampMs": 112640,
+    "confidence": 0.335081
+  },
+  {
+    "text": "ी",
+    "startMs": 111420,
+    "endMs": 111630,
+    "timestampMs": 113160,
+    "confidence": 0.999214
+  },
+  {
+    "text": "न",
+    "startMs": 111630,
+    "endMs": 111710,
+    "timestampMs": 113320,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 111710,
+    "endMs": 111810,
+    "timestampMs": 113680,
+    "confidence": 0.461266
+  },
+  {
+    "text": "�",
+    "startMs": 111810,
+    "endMs": 111840,
+    "timestampMs": 113680,
+    "confidence": 1
+  },
+  {
+    "text": "स",
+    "startMs": 111840,
+    "endMs": 111980,
+    "timestampMs": 113720,
+    "confidence": 0.999977
+  },
+  {
+    "text": "क",
+    "startMs": 111980,
+    "endMs": 112130,
+    "timestampMs": 113820,
+    "confidence": 0.861423
+  },
+  {
+    "text": "ी",
+    "startMs": 112130,
+    "endMs": 112260,
+    "timestampMs": 113840,
+    "confidence": 1
+  },
+  {
+    "text": " क",
+    "startMs": 112260,
+    "endMs": 112400,
+    "timestampMs": 113980,
+    "confidence": 0.999992
+  },
+  {
+    "text": "ह",
+    "startMs": 112400,
+    "endMs": 112530,
+    "timestampMs": 114080,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 112530,
+    "endMs": 112650,
+    "timestampMs": 114160,
+    "confidence": 0.999771
+  },
+  {
+    "text": "न",
+    "startMs": 112650,
+    "endMs": 112960,
+    "timestampMs": 114160,
+    "confidence": 1
+  },
+  {
+    "text": "ी",
+    "startMs": 112960,
+    "endMs": 113000,
+    "timestampMs": 114220,
+    "confidence": 0.999992
+  },
+  {
+    "text": " �",
+    "startMs": 113000,
+    "endMs": 113050,
+    "timestampMs": 114320,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 113050,
+    "endMs": 113090,
+    "timestampMs": 114320,
+    "confidence": 1
+  },
+  {
+    "text": "त",
+    "startMs": 113090,
+    "endMs": 113230,
+    "timestampMs": 114380,
+    "confidence": 0.944926
+  },
+  {
+    "text": "ा",
+    "startMs": 113230,
+    "endMs": 113460,
+    "timestampMs": 114440,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 113460,
+    "endMs": 113500,
+    "timestampMs": 114520,
+    "confidence": 0.906933
+  },
+  {
+    "text": "�",
+    "startMs": 113500,
+    "endMs": 113590,
+    "timestampMs": 114520,
+    "confidence": 0.998251
+  },
+  {
+    "text": "�",
+    "startMs": 113590,
+    "endMs": 113590,
+    "timestampMs": 114640,
+    "confidence": 0.999947
+  },
+  {
+    "text": "�",
+    "startMs": 113590,
+    "endMs": 113630,
+    "timestampMs": 114640,
+    "confidence": 0.999996
+  },
+  {
+    "text": ",",
+    "startMs": 113630,
+    "endMs": 113720,
+    "timestampMs": 114860,
+    "confidence": 0.999989
+  },
+  {
+    "text": " क",
+    "startMs": 113720,
+    "endMs": 113910,
+    "timestampMs": 115000,
+    "confidence": 0.999741
+  },
+  {
+    "text": "्",
+    "startMs": 113910,
+    "endMs": 114000,
+    "timestampMs": 115020,
+    "confidence": 0.99987
+  },
+  {
+    "text": "य",
+    "startMs": 114000,
+    "endMs": 114140,
+    "timestampMs": 115040,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 114140,
+    "endMs": 114280,
+    "timestampMs": 115080,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 114280,
+    "endMs": 114370,
+    "timestampMs": 115200,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 114370,
+    "endMs": 114410,
+    "timestampMs": 115200,
+    "confidence": 0.999947
+  },
+  {
+    "text": "ा",
+    "startMs": 114410,
+    "endMs": 114540,
+    "timestampMs": 115280,
+    "confidence": 0.999992
+  },
+  {
+    "text": "ल",
+    "startMs": 114540,
+    "endMs": 114830,
+    "timestampMs": 115280,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 114830,
+    "endMs": 114930,
+    "timestampMs": 115360,
+    "confidence": 1
+  },
+  {
+    "text": " ह",
+    "startMs": 114930,
+    "endMs": 114970,
+    "timestampMs": 115480,
+    "confidence": 1
+  },
+  {
+    "text": "ै",
+    "startMs": 114970,
+    "endMs": 115120,
+    "timestampMs": 115560,
+    "confidence": 1
+  },
+  {
+    "text": ",",
+    "startMs": 115120,
+    "endMs": 115200,
+    "timestampMs": 115760,
+    "confidence": 0.997992
+  },
+  {
+    "text": " क",
+    "startMs": 115200,
+    "endMs": 115340,
+    "timestampMs": 115800,
+    "confidence": 0.999939
+  },
+  {
+    "text": "्",
+    "startMs": 115340,
+    "endMs": 115480,
+    "timestampMs": 115840,
+    "confidence": 0.999969
+  },
+  {
+    "text": "य",
+    "startMs": 115480,
+    "endMs": 115740,
+    "timestampMs": 115900,
+    "confidence": 1
+  },
+  {
+    "text": "ो",
+    "startMs": 115740,
+    "endMs": 115770,
+    "timestampMs": 115900,
+    "confidence": 0.587829
+  },
+  {
+    "text": "ं",
+    "startMs": 115770,
+    "endMs": 115900,
+    "timestampMs": 115940,
+    "confidence": 0.999626
+  },
+  {
+    "text": " �",
+    "startMs": 115900,
+    "endMs": 115980,
+    "timestampMs": 116060,
+    "confidence": 0.98488
+  },
+  {
+    "text": "�",
+    "startMs": 115980,
+    "endMs": 116030,
+    "timestampMs": 116060,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 116030,
+    "endMs": 116170,
+    "timestampMs": 116120,
+    "confidence": 1
+  },
+  {
+    "text": "स",
+    "startMs": 116170,
+    "endMs": 116300,
+    "timestampMs": 116200,
+    "confidence": 1
+  },
+  {
+    "text": " ह",
+    "startMs": 116300,
+    "endMs": 116490,
+    "timestampMs": 116320,
+    "confidence": 1
+  },
+  {
+    "text": "ै",
+    "startMs": 116490,
+    "endMs": 116680,
+    "timestampMs": 116340,
+    "confidence": 1
+  },
+  {
+    "text": ",",
+    "startMs": 116680,
+    "endMs": 116680,
+    "timestampMs": 117020,
+    "confidence": 0.844507
+  },
+  {
+    "text": " �",
+    "startMs": 116680,
+    "endMs": 116780,
+    "timestampMs": 117160,
+    "confidence": 0.999691
+  },
+  {
+    "text": "�",
+    "startMs": 116780,
+    "endMs": 116950,
+    "timestampMs": 117160,
+    "confidence": 1
+  },
+  {
+    "text": "स",
+    "startMs": 116950,
+    "endMs": 117020,
+    "timestampMs": 117320,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 117020,
+    "endMs": 117040,
+    "timestampMs": 117620,
+    "confidence": 0.784858
+  },
+  {
+    "text": "�",
+    "startMs": 117040,
+    "endMs": 117080,
+    "timestampMs": 117620,
+    "confidence": 1
+  },
+  {
+    "text": "ो",
+    "startMs": 117080,
+    "endMs": 117220,
+    "timestampMs": 117700,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 117220,
+    "endMs": 117310,
+    "timestampMs": 117840,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 117310,
+    "endMs": 117350,
+    "timestampMs": 117840,
+    "confidence": 1
+  },
+  {
+    "text": "त",
+    "startMs": 117350,
+    "endMs": 117490,
+    "timestampMs": 117920,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 117490,
+    "endMs": 117630,
+    "timestampMs": 118000,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 117630,
+    "endMs": 117720,
+    "timestampMs": 118080,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 117720,
+    "endMs": 117760,
+    "timestampMs": 118100,
+    "confidence": 0.999947
+  },
+  {
+    "text": " �",
+    "startMs": 117760,
+    "endMs": 117880,
+    "timestampMs": 118380,
+    "confidence": 0.994154
+  },
+  {
+    "text": "�",
+    "startMs": 117880,
+    "endMs": 117890,
+    "timestampMs": 118400,
+    "confidence": 0.999992
+  },
+  {
+    "text": "ो",
+    "startMs": 117890,
+    "endMs": 118030,
+    "timestampMs": 118420,
+    "confidence": 1
+  },
+  {
+    "text": " स",
+    "startMs": 118030,
+    "endMs": 118260,
+    "timestampMs": 118640,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 118260,
+    "endMs": 118270,
+    "timestampMs": 118720,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 118270,
+    "endMs": 118300,
+    "timestampMs": 118720,
+    "confidence": 0.999992
+  },
+  {
+    "text": " ह",
+    "startMs": 118300,
+    "endMs": 118440,
+    "timestampMs": 118860,
+    "confidence": 0.980262
+  },
+  {
+    "text": "ो",
+    "startMs": 118440,
+    "endMs": 118580,
+    "timestampMs": 118880,
+    "confidence": 1
+  },
+  {
+    "text": ",",
+    "startMs": 118580,
+    "endMs": 119300,
+    "timestampMs": 119300,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 119300,
+    "endMs": 119350,
+    "timestampMs": 119460,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 119350,
+    "endMs": 119370,
+    "timestampMs": 119460,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 119370,
+    "endMs": 119420,
+    "timestampMs": 119540,
+    "confidence": 0.999985
+  },
+  {
+    "text": "�",
+    "startMs": 119420,
+    "endMs": 119440,
+    "timestampMs": 119540,
+    "confidence": 0.854641
+  },
+  {
+    "text": "�",
+    "startMs": 119440,
+    "endMs": 119490,
+    "timestampMs": 119580,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 119490,
+    "endMs": 119510,
+    "timestampMs": 119580,
+    "confidence": 0.999912
+  },
+  {
+    "text": " स",
+    "startMs": 119510,
+    "endMs": 119590,
+    "timestampMs": 119720,
+    "confidence": 0.999992
+  },
+  {
+    "text": "े",
+    "startMs": 119590,
+    "endMs": 119670,
+    "timestampMs": 119760,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 119670,
+    "endMs": 119720,
+    "timestampMs": 119880,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 119720,
+    "endMs": 119740,
+    "timestampMs": 119880,
+    "confidence": 1
+  },
+  {
+    "text": "्",
+    "startMs": 119740,
+    "endMs": 119820,
+    "timestampMs": 119900,
+    "confidence": 0.999298
+  },
+  {
+    "text": "र",
+    "startMs": 119820,
+    "endMs": 119900,
+    "timestampMs": 119900,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 119900,
+    "endMs": 119980,
+    "timestampMs": 119960,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 119980,
+    "endMs": 120030,
+    "timestampMs": 120000,
+    "confidence": 0.999977
+  },
+  {
+    "text": "�",
+    "startMs": 120030,
+    "endMs": 120090,
+    "timestampMs": 120000,
+    "confidence": 0.89211
+  },
+  {
+    "text": "क",
+    "startMs": 120090,
+    "endMs": 120180,
+    "timestampMs": 120100,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 120180,
+    "endMs": 120200,
+    "timestampMs": 120300,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 120200,
+    "endMs": 120200,
+    "timestampMs": 120300,
+    "confidence": 1
+  },
+  {
+    "text": "क",
+    "startMs": 120200,
+    "endMs": 120280,
+    "timestampMs": 120400,
+    "confidence": 0.999954
+  },
+  {
+    "text": " �",
+    "startMs": 120280,
+    "endMs": 120330,
+    "timestampMs": 120520,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 120330,
+    "endMs": 120350,
+    "timestampMs": 120520,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 120350,
+    "endMs": 120430,
+    "timestampMs": 120560,
+    "confidence": 1
+  },
+  {
+    "text": "र",
+    "startMs": 120430,
+    "endMs": 120510,
+    "timestampMs": 120600,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 120510,
+    "endMs": 120560,
+    "timestampMs": 120700,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 120560,
+    "endMs": 120580,
+    "timestampMs": 120700,
+    "confidence": 1
+  },
+  {
+    "text": "त",
+    "startMs": 120580,
+    "endMs": 120660,
+    "timestampMs": 120740,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 120660,
+    "endMs": 120740,
+    "timestampMs": 120820,
+    "confidence": 1
+  },
+  {
+    "text": " ह",
+    "startMs": 120740,
+    "endMs": 120820,
+    "timestampMs": 120940,
+    "confidence": 1
+  },
+  {
+    "text": "ै",
+    "startMs": 120820,
+    "endMs": 120900,
+    "timestampMs": 120980,
+    "confidence": 1
+  },
+  {
+    "text": ",",
+    "startMs": 120900,
+    "endMs": 120950,
+    "timestampMs": 121320,
+    "confidence": 1
+  },
+  {
+    "text": " स",
+    "startMs": 120950,
+    "endMs": 121080,
+    "timestampMs": 121480,
+    "confidence": 0.999962
+  },
+  {
+    "text": "�",
+    "startMs": 121080,
+    "endMs": 121100,
+    "timestampMs": 121560,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 121100,
+    "endMs": 121180,
+    "timestampMs": 121560,
+    "confidence": 1
+  },
+  {
+    "text": " स",
+    "startMs": 121180,
+    "endMs": 121260,
+    "timestampMs": 121720,
+    "confidence": 1
+  },
+  {
+    "text": "े",
+    "startMs": 121260,
+    "endMs": 121300,
+    "timestampMs": 121760,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 121300,
+    "endMs": 121310,
+    "timestampMs": 121960,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 121310,
+    "endMs": 121330,
+    "timestampMs": 121960,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 121330,
+    "endMs": 121410,
+    "timestampMs": 122040,
+    "confidence": 1
+  },
+  {
+    "text": "र",
+    "startMs": 121410,
+    "endMs": 121490,
+    "timestampMs": 122060,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 121490,
+    "endMs": 121550,
+    "timestampMs": 122180,
+    "confidence": 0.689432
+  },
+  {
+    "text": "�",
+    "startMs": 121550,
+    "endMs": 121560,
+    "timestampMs": 122180,
+    "confidence": 0.995084
+  },
+  {
+    "text": "ा",
+    "startMs": 121560,
+    "endMs": 121640,
+    "timestampMs": 122260,
+    "confidence": 1
+  },
+  {
+    "text": "र",
+    "startMs": 121640,
+    "endMs": 121720,
+    "timestampMs": 122380,
+    "confidence": 1
+  },
+  {
+    "text": ",",
+    "startMs": 121720,
+    "endMs": 121770,
+    "timestampMs": 122940,
+    "confidence": 0.971232
+  },
+  {
+    "text": " �",
+    "startMs": 121770,
+    "endMs": 121840,
+    "timestampMs": 123080,
+    "confidence": 0.999348
+  },
+  {
+    "text": "�",
+    "startMs": 121840,
+    "endMs": 121870,
+    "timestampMs": 123080,
+    "confidence": 0.644025
+  },
+  {
+    "text": "�",
+    "startMs": 121870,
+    "endMs": 121890,
+    "timestampMs": 123160,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 121890,
+    "endMs": 121910,
+    "timestampMs": 123160,
+    "confidence": 1
+  },
+  {
+    "text": "क",
+    "startMs": 121910,
+    "endMs": 121990,
+    "timestampMs": 123240,
+    "confidence": 0.963027
+  },
+  {
+    "text": "ी",
+    "startMs": 121990,
+    "endMs": 122060,
+    "timestampMs": 123260,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 122060,
+    "endMs": 122120,
+    "timestampMs": 123340,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 122120,
+    "endMs": 122140,
+    "timestampMs": 123340,
+    "confidence": 0.998555
+  },
+  {
+    "text": "�",
+    "startMs": 122140,
+    "endMs": 122190,
+    "timestampMs": 123360,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 122190,
+    "endMs": 122210,
+    "timestampMs": 123360,
+    "confidence": 1
+  },
+  {
+    "text": "क",
+    "startMs": 122210,
+    "endMs": 122280,
+    "timestampMs": 123420,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 122280,
+    "endMs": 122450,
+    "timestampMs": 123500,
+    "confidence": 1
+  },
+  {
+    "text": "न",
+    "startMs": 122450,
+    "endMs": 122450,
+    "timestampMs": 123540,
+    "confidence": 1
+  },
+  {
+    "text": " क",
+    "startMs": 122450,
+    "endMs": 122520,
+    "timestampMs": 123640,
+    "confidence": 1
+  },
+  {
+    "text": "ी",
+    "startMs": 122520,
+    "endMs": 122690,
+    "timestampMs": 123680,
+    "confidence": 1
+  },
+  {
+    "text": " क",
+    "startMs": 122690,
+    "endMs": 122690,
+    "timestampMs": 123900,
+    "confidence": 0.967933
+  },
+  {
+    "text": "�",
+    "startMs": 122690,
+    "endMs": 122740,
+    "timestampMs": 123940,
+    "confidence": 0.754137
+  },
+  {
+    "text": "�",
+    "startMs": 122740,
+    "endMs": 122810,
+    "timestampMs": 123940,
+    "confidence": 1
+  },
+  {
+    "text": "न",
+    "startMs": 122810,
+    "endMs": 122920,
+    "timestampMs": 123960,
+    "confidence": 0.998887
+  },
+  {
+    "text": "स",
+    "startMs": 122920,
+    "endMs": 122990,
+    "timestampMs": 124060,
+    "confidence": 0.823444
+  },
+  {
+    "text": "ी",
+    "startMs": 122990,
+    "endMs": 123000,
+    "timestampMs": 124100,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 123000,
+    "endMs": 123050,
+    "timestampMs": 124220,
+    "confidence": 0.999985
+  },
+  {
+    "text": "�",
+    "startMs": 123050,
+    "endMs": 123070,
+    "timestampMs": 124220,
+    "confidence": 1
+  },
+  {
+    "text": "ी",
+    "startMs": 123070,
+    "endMs": 123200,
+    "timestampMs": 124260,
+    "confidence": 0.999969
+  },
+  {
+    "text": "स",
+    "startMs": 123200,
+    "endMs": 123230,
+    "timestampMs": 124340,
+    "confidence": 0.979133
+  },
+  {
+    "text": " क",
+    "startMs": 123230,
+    "endMs": 123310,
+    "timestampMs": 124440,
+    "confidence": 1
+  },
+  {
+    "text": "ो",
+    "startMs": 123310,
+    "endMs": 123390,
+    "timestampMs": 124440,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 123390,
+    "endMs": 123440,
+    "timestampMs": 124580,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 123440,
+    "endMs": 123460,
+    "timestampMs": 124580,
+    "confidence": 1
+  },
+  {
+    "text": "ह",
+    "startMs": 123460,
+    "endMs": 123540,
+    "timestampMs": 124640,
+    "confidence": 0.989882
+  },
+  {
+    "text": "ी",
+    "startMs": 123540,
+    "endMs": 123620,
+    "timestampMs": 124660,
+    "confidence": 1
+  },
+  {
+    "text": "ं",
+    "startMs": 123620,
+    "endMs": 123750,
+    "timestampMs": 124660,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 123750,
+    "endMs": 123770,
+    "timestampMs": 124780,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 123770,
+    "endMs": 123800,
+    "timestampMs": 124780,
+    "confidence": 1
+  },
+  {
+    "text": "ह",
+    "startMs": 123800,
+    "endMs": 123850,
+    "timestampMs": 124780,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 123850,
+    "endMs": 123900,
+    "timestampMs": 124860,
+    "confidence": 0.999733
+  },
+  {
+    "text": "�",
+    "startMs": 123900,
+    "endMs": 123920,
+    "timestampMs": 124860,
+    "confidence": 0.999054
+  },
+  {
+    "text": "ा",
+    "startMs": 123920,
+    "endMs": 124000,
+    "timestampMs": 124980,
+    "confidence": 1
+  },
+  {
+    "text": "न",
+    "startMs": 124000,
+    "endMs": 124080,
+    "timestampMs": 125020,
+    "confidence": 0.999672
+  },
+  {
+    "text": " �",
+    "startMs": 124080,
+    "endMs": 124150,
+    "timestampMs": 125120,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 124150,
+    "endMs": 124150,
+    "timestampMs": 125120,
+    "confidence": 0.999931
+  },
+  {
+    "text": "ा",
+    "startMs": 124150,
+    "endMs": 124230,
+    "timestampMs": 125160,
+    "confidence": 0.999985
+  },
+  {
+    "text": "ह",
+    "startMs": 124230,
+    "endMs": 124310,
+    "timestampMs": 125200,
+    "confidence": 0.999802
+  },
+  {
+    "text": "ी",
+    "startMs": 124310,
+    "endMs": 124390,
+    "timestampMs": 125240,
+    "confidence": 0.661661
+  },
+  {
+    "text": "�",
+    "startMs": 124390,
+    "endMs": 124440,
+    "timestampMs": 125320,
+    "confidence": 0.999954
+  },
+  {
+    "text": "�",
+    "startMs": 124440,
+    "endMs": 124460,
+    "timestampMs": 125320,
+    "confidence": 0.999821
+  },
+  {
+    "text": ",",
+    "startMs": 124460,
+    "endMs": 125300,
+    "timestampMs": 125620,
+    "confidence": 0.999996
+  },
+  {
+    "text": " क",
+    "startMs": 125300,
+    "endMs": 125480,
+    "timestampMs": 125700,
+    "confidence": 0.990698
+  },
+  {
+    "text": "ो",
+    "startMs": 125480,
+    "endMs": 125570,
+    "timestampMs": 125760,
+    "confidence": 0.719213
+  },
+  {
+    "text": "म",
+    "startMs": 125570,
+    "endMs": 125660,
+    "timestampMs": 125820,
+    "confidence": 0.999992
+  },
+  {
+    "text": "े",
+    "startMs": 125660,
+    "endMs": 125660,
+    "timestampMs": 125880,
+    "confidence": 0.966155
+  },
+  {
+    "text": "ं",
+    "startMs": 125660,
+    "endMs": 125750,
+    "timestampMs": 125880,
+    "confidence": 0.997721
+  },
+  {
+    "text": "�",
+    "startMs": 125750,
+    "endMs": 125810,
+    "timestampMs": 125960,
+    "confidence": 0.999603
+  },
+  {
+    "text": "�",
+    "startMs": 125810,
+    "endMs": 125840,
+    "timestampMs": 125960,
+    "confidence": 1
+  },
+  {
+    "text": " म",
+    "startMs": 125840,
+    "endMs": 125930,
+    "timestampMs": 126020,
+    "confidence": 1
+  },
+  {
+    "text": "े",
+    "startMs": 125930,
+    "endMs": 126020,
+    "timestampMs": 126040,
+    "confidence": 1
+  },
+  {
+    "text": "ं",
+    "startMs": 126020,
+    "endMs": 126110,
+    "timestampMs": 126040,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 126110,
+    "endMs": 126170,
+    "timestampMs": 126140,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 126170,
+    "endMs": 126200,
+    "timestampMs": 126140,
+    "confidence": 1
+  },
+  {
+    "text": "त",
+    "startMs": 126200,
+    "endMs": 126290,
+    "timestampMs": 126200,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 126290,
+    "endMs": 126370,
+    "timestampMs": 126240,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 126370,
+    "endMs": 126470,
+    "timestampMs": 126300,
+    "confidence": 0.999657
+  },
+  {
+    "text": "�",
+    "startMs": 126470,
+    "endMs": 126530,
+    "timestampMs": 126300,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 126530,
+    "endMs": 126560,
+    "timestampMs": 126400,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 126560,
+    "endMs": 126620,
+    "timestampMs": 126400,
+    "confidence": 1
+  },
+  {
+    "text": ",",
+    "startMs": 126620,
+    "endMs": 126680,
+    "timestampMs": 126760,
+    "confidence": 1
+  },
+  {
+    "text": " �",
+    "startMs": 126680,
+    "endMs": 126710,
+    "timestampMs": 126940,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 126710,
+    "endMs": 126800,
+    "timestampMs": 126940,
+    "confidence": 1
+  },
+  {
+    "text": "ो",
+    "startMs": 126800,
+    "endMs": 126880,
+    "timestampMs": 126980,
+    "confidence": 0.717996
+  },
+  {
+    "text": "ल",
+    "startMs": 126880,
+    "endMs": 126890,
+    "timestampMs": 127020,
+    "confidence": 1
+  },
+  {
+    "text": "ो",
+    "startMs": 126890,
+    "endMs": 126980,
+    "timestampMs": 127100,
+    "confidence": 1
+  },
+  {
+    "text": " क",
+    "startMs": 126980,
+    "endMs": 127070,
+    "timestampMs": 127220,
+    "confidence": 1
+  },
+  {
+    "text": "ी",
+    "startMs": 127070,
+    "endMs": 127170,
+    "timestampMs": 127240,
+    "confidence": 0.999878
+  },
+  {
+    "text": "�",
+    "startMs": 127170,
+    "endMs": 127220,
+    "timestampMs": 127360,
+    "confidence": 0.990357
+  },
+  {
+    "text": "�",
+    "startMs": 127220,
+    "endMs": 127250,
+    "timestampMs": 127360,
+    "confidence": 0.999992
+  },
+  {
+    "text": "ी",
+    "startMs": 127250,
+    "endMs": 127340,
+    "timestampMs": 127420,
+    "confidence": 0.915218
+  },
+  {
+    "text": ",",
+    "startMs": 127340,
+    "endMs": 127400,
+    "timestampMs": 127580,
+    "confidence": 0.461891
+  },
+  {
+    "text": " स",
+    "startMs": 127400,
+    "endMs": 127550,
+    "timestampMs": 127800,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 127550,
+    "endMs": 127580,
+    "timestampMs": 127800,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 127580,
+    "endMs": 127620,
+    "timestampMs": 127800,
+    "confidence": 0.993123
+  },
+  {
+    "text": "�",
+    "startMs": 127620,
+    "endMs": 127640,
+    "timestampMs": 127880,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 127640,
+    "endMs": 127670,
+    "timestampMs": 127880,
+    "confidence": 1
+  },
+  {
+    "text": "ा",
+    "startMs": 127670,
+    "endMs": 127760,
+    "timestampMs": 127940,
+    "confidence": 0.977178
+  },
+  {
+    "text": "�",
+    "startMs": 127760,
+    "endMs": 127820,
+    "timestampMs": 128020,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 127820,
+    "endMs": 127850,
+    "timestampMs": 128020,
+    "confidence": 0.999958
+  },
+  {
+    "text": " स",
+    "startMs": 127850,
+    "endMs": 127940,
+    "timestampMs": 128160,
+    "confidence": 1
+  },
+  {
+    "text": "�",
+    "startMs": 127940,
+    "endMs": 128000,
+    "timestampMs": 128220,
+    "confidence": 0.808627
+  },
+  {
+    "text": "�",
+    "startMs": 128000,
+    "endMs": 128030,
+    "timestampMs": 128220,
+    "confidence": 0.999954
+  },
+  {
+    "text": "ा",
+    "startMs": 128030,
+    "endMs": 128120,
+    "timestampMs": 128280,
+    "confidence": 1
+  },
+  {
+    "text": ".",
+    "startMs": 128120,
+    "endMs": 128300,
+    "timestampMs": 128280,
+    "confidence": 0.974041
+  }
+]
