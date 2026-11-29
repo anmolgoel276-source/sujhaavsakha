@@ -17,7 +17,7 @@ export type Cover2Props = {
   highlightLine?: 0 | 1 | 2;       // which line is coral + biggest
   character: string;               // cast id
   mood?: Mood2;
-  episode: string;                 // e.g. "EP 01 · Chai wahi, pehchaan nayi"
+  episode?: string;                // optional pill, e.g. "EP 01 · …" (user prefers none)
 };
 
 const Rays: React.FC = () => (
@@ -45,8 +45,10 @@ export const CoverTemplate2: React.FC<Cover2Props> = ({ lines, highlightLine = 2
           <div key={i} style={{
             fontSize: i === highlightLine ? 210 : 126,
             color: i === highlightLine ? B.coral : B.ink,
-            textShadow: `0 7px 0 ${i === highlightLine ? "#B9542F" : "rgba(61,51,85,0.22)"}`,
-            WebkitTextStroke: i === highlightLine ? `4px ${B.ink}` : undefined,
+            // outline via shadows (text-stroke draws stray lines inside overlapping glyph shapes)
+            textShadow: i === highlightLine
+              ? [[-4, -4], [4, -4], [-4, 4], [4, 4], [0, -5], [0, 5], [-5, 0], [5, 0]].map(([x, y]) => `${x}px ${y}px 0 ${B.ink}`).join(", ") + `, 0 11px 0 ${B.ink}`
+              : "0 7px 0 rgba(61,51,85,0.22)",
             letterSpacing: -2,
           }}>{l}</div>
         ))}
@@ -60,10 +62,12 @@ export const CoverTemplate2: React.FC<Cover2Props> = ({ lines, highlightLine = 2
           </div>
         </div>
       </div>
-      {/* episode pill */}
-      <div style={{ position: "absolute", top: 1712, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-        <div style={{ background: B.ink, color: B.cream, borderRadius: 999, padding: "10px 44px 2px", fontSize: 58, fontWeight: 800, border: `5px solid ${B.cream}`, boxShadow: "0 8px 20px rgba(61,51,85,0.25)" }}>{episode}</div>
-      </div>
+      {/* optional episode pill */}
+      {episode && (
+        <div style={{ position: "absolute", top: 1712, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+          <div style={{ background: B.ink, color: B.cream, borderRadius: 999, padding: "10px 44px 2px", fontSize: 58, fontWeight: 800, border: `5px solid ${B.cream}`, boxShadow: "0 8px 20px rgba(61,51,85,0.25)" }}>{episode}</div>
+        </div>
+      )}
     </AbsoluteFill>
   );
 };
@@ -73,5 +77,14 @@ export const COVER_EP001: Cover2Props = {
   highlightLine: 2,
   character: "chaiwala",
   mood: "worried",
-  episode: "EP 01 · Chai wahi, pehchaan nayi",
 };
+
+/** Hook options for the Episode 1 cover. */
+export const COVER_EP001_OPTIONS: (Cover2Props & { name: string })[] = [
+  { name: "1 · Dard + number", lines: ["12 saal ki chai,", "munafa sirf", "₹300?"], highlightLine: 2, character: "chaiwala", mood: "worried" },
+  { name: "2 · Cafe se takkar", lines: ["Chai cafe se", "achhi, phir bhi", "₹300 roz?"], highlightLine: 2, character: "chaiwala", mood: "worried" },
+  { name: "3 · Result pehle", lines: ["Wahi chai,", "munafa", "5 GUNA!"], highlightLine: 2, character: "chaiwala", mood: "excited" },
+  { name: "4 · Nuksaan", lines: ["Ek chhoti galti,", "roz ka nuksaan", "₹1200!"], highlightLine: 2, character: "chaiwala", mood: "sad" },
+  { name: "5 · Sawaal", lines: ["₹10 ki chai,", "₹60 ki chai…", "farak kya?"], highlightLine: 2, character: "chaiwala", mood: "surprised" },
+  { name: "6 · Secret", lines: ["Recipe wahi,", "kamai 5×", "kaise?"], highlightLine: 2, character: "chaiwala", mood: "excited" },
+];

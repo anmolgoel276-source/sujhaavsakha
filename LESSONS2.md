@@ -27,3 +27,4 @@ Format: `- YYYY-MM-DD — what went wrong → what to do instead`
 - 2026-11-29 — Ep1 review: after slowing "phir bhi lambi line", the audio replayed "cheeni, gas" and repeated "meri chai sasti…" — ffmpeg -ss/-to seeking on mp3 cut the wrong stretches → scripts2/slow-segment2.py now cuts by exact sample positions; ALWAYS re-transcribe the edited stretch (whisper on ~10 s around it) to confirm no words are repeated or missing.
 - 2026-11-29 — Ep1 review: "₹20" felt late because Sakha pauses before "bees" ("daam kiya… bees") → reveals should land at the START of a dramatic pause, not after it.
 - 2026-11-29 — Ep1 review: "Chai wahi thi" screen changed late (an extra delay was left on the scene cut) → scene cuts sit exactly on the first word of their line; only add a hold when a reveal would otherwise be cut off.
+- 2026-11-29 — Cover hook text: CSS -webkit-text-stroke drew stray lines inside Baloo 2 letters (r, k, y, s) → outline big text with 8 text-shadows instead.
