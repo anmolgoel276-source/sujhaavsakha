@@ -37,7 +37,8 @@
   - Business owners: Ramesh (chai stall), Sunita (salon), Bunty (car wash), Gupta ji (furniture showroom), Imran (restaurant/chef), Harpal (cycle shop), Meera (book store).
   - Use as many characters as a reel needs. New owners/customers are added to cast2.ts per reel (mix hair, clothes, props, age: kid/adult/old).
 - **Character colour rules:** bright, vibrant clothes; every person has their own skin tone (fair / wheatish / medium / dusky / deep) and own colours — clothes are NOT tied to the episode palette.
-- **Indian look:** dress and props match Indian life — kurta, kurti, salwar-kameez with dupatta, saree with border, dhoti, Nehru jacket, gamcha, turban, frock; bangles, jhumkas, bindi, tilak, jhola, newspaper, walking stick.
+- **Indian look:** dress and props match Indian life — kurta, kurti, salwar-kameez with dupatta, saree with border, dhoti, Nehru jacket, gamcha, turban, frock; bangles, jhumkas, bindi, jhola, newspaper, walking stick.
+- Tilak is not a default accessory — only when asked or the story needs it.
 - All on-screen characters share one simple cartoon style. Code: `characters2/Person2.tsx`. Style: C (`style="vintage"`).
 
 ## Style rules
@@ -58,7 +59,7 @@
 ## Episode workflow
 1. Read LESSONS2.md.
 2. Script + storyboard → /storyboards2/epNNN2.md
-3. Voiceover → /audio2/epNNN2.mp3, then `npm run transcribe -- audio2/epNNN2.mp3` → word timings (`.words2.json`)
+3. Voiceover: script saved as /audio2/epNNN_2_vo.txt (Devanagari for ElevenLabs + Roman Hinglish for captions). User generates it in ElevenLabs → /audio2/epNNN2.mp3, then `npm run transcribe -- audio2/epNNN2.mp3` → word timings (`.words2.json`)
 4. Build scene code → /episodes2/epNNN2/
 5. Render → /renders2/epNNN2.mp4
 

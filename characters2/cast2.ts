@@ -35,7 +35,7 @@ export const CAST2: CastEntry2[] = [
 
   // ---------- Business owners ----------
   { id: "chaiwala", name: "Ramesh", role: "Chai stall · vest, gamcha", look: () => ({
-    gender: "male", skin: SKIN2.dusky, hair: HAIR2.black, mustache: true, tilak: true, shirt: "#FFF8EA",
+    gender: "male", skin: SKIN2.dusky, hair: HAIR2.black, mustache: true, shirt: "#FFF8EA",
     over: "#F28C28", overType: "vest", pants: "#7B5E48", scarf: "#D7263D", prop: "kettle" }) },
   { id: "salon-owner", name: "Sunita", role: "Salon · salwar-kameez", look: () => ({
     gender: "female", skin: SKIN2.wheat, hair: HAIR2.brown, hairStyle: "bun", jhumka: true, bangles: "#E7B53C",
@@ -45,7 +45,7 @@ export const CAST2: CastEntry2[] = [
     gender: "male", skin: SKIN2.deep, hair: HAIR2.black, headwear: "cap", headwearColor: "#E63946",
     shirt: "#FFD23F", over: "#2E86DE", overType: "overalls", pants: "#2E86DE", prop: "hose" }) },
   { id: "furniture", name: "Gupta ji", role: "Furniture showroom · kurta, Nehru jacket", look: () => ({
-    gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", mustache: true, glasses: true, tilak: true,
+    gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", mustache: true, glasses: true,
     shirt: "#FFFDF5", fullSleeves: true, longTop: true, over: "#8E2C48", overType: "vest", lower: "pants", pants: "#FFFDF5", prop: "tape" }) },
   { id: "chef", name: "Imran", role: "Restaurant · chef", look: () => ({
     gender: "male", skin: SKIN2.medium, hair: HAIR2.black, beard: true, headwear: "chef",
