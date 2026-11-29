@@ -1,4 +1,4 @@
-EPISODE 1 — VOICEOVER FOR ELEVENLABS (Sakha) — v3
+EPISODE 1 — VOICEOVER FOR ELEVENLABS (Sakha) — v4
 Paste the DEVANAGARI version into ElevenLabs (Hindi pronunciation is more natural).
 The ROMAN version is what the on-screen captions will show.
 Blank lines = natural pause between parts.
@@ -7,38 +7,38 @@ Blank lines = natural pause between parts.
 
 बारह साल से चाय बेच रहा है रमेश... और मुनाफ़ा? रोज़ का सिर्फ़ तीन सौ रुपया।
 
-सुबह पाँच बजे से रात दस बजे तक भट्टी के सामने। अदरक-इलायची वाली, एकदम बढ़िया चाय। पर दुकान पे बोर्ड बस इतना — "चाय, दस रुपये"। काँच का गिलास। लोग आते, जल्दी से पीते, "ठीक है" बोलते, और चले जाते। दिन के सौ कप — हज़ार रुपये की बिक्री। दूध, पत्ती, चीनी, गैस का ख़र्चा निकाल के हाथ में बचते बस तीन सौ।
+सुबह पाँच से रात दस बजे तक, रमेश भट्टी के सामने खड़ा रहता है। उसकी अदरक-इलायची वाली चाय एकदम बढ़िया है। पर दुकान पे बस एक पुराना बोर्ड — "चाय, दस रुपये"। काँच का गिलास। लोग आते, जल्दी से पीते, और चले जाते। दिन के सौ कप — हज़ार रुपये। दूध, पत्ती, चीनी, गैस का ख़र्चा निकालो, तो बचते सिर्फ़ तीन सौ।
 
-और सामने नया कैफ़े खुला — साठ रुपये की चाय, फिर भी लाइन लगी रहती। रमेश सोचता — "उनकी चाय मेरी चाय से अच्छी तो नहीं... फिर भी क्यों?"
+फिर सामने एक नया कैफ़े खुला। वहाँ चाय साठ रुपये की — फिर भी लंबी लाइन। रमेश परेशान — "मेरी चाय सस्ती भी है, स्वाद में भी कम नहीं। फिर लोग वहाँ क्यों जा रहे हैं?"
 
-एक दिन उस कैफ़े वाली प्रिया ने रमेश की चाय पी, और बोली — "भैया, चाय तो कैफ़े से भी बढ़िया है... बस आप इसे ऐसे बेचते हो जैसे कोई आम चीज़ हो।"
+एक दिन उसकी पुरानी ग्राहक प्रिया, जो मार्केटिंग का काम करती है, बोली — "भैया, आपकी चाय उस कैफ़े से अच्छी है। पर आप इसे आम चाय की तरह बेचते हो। लोग सिर्फ़ चाय के नहीं, ख़ास अनुभव के पैसे देते हैं।"
 
-उस दिन रमेश ने चाय नहीं बदली... बस उसकी पहचान बदली। पहला — चाय को नाम दिया: "रमेश स्पेशल मसाला कुल्हड़ चाय"। दूसरा — काँच की जगह मिट्टी का कुल्हड़, ख़र्चा सिर्फ़ तीन रुपये। तीसरा — बोर्ड पे लिखा: "अदरक, इलायची, दालचीनी, काली मिर्च — घर का ख़ास मसाला"। और दाम रखा बीस रुपये।
+रमेश ने चाय बनाने का तरीक़ा नहीं बदला। सिर्फ़ तीन चीज़ें बदलीं। पहली — चाय को नाम दिया: "रमेश स्पेशल मसाला कुल्हड़ चाय"। दूसरी — गिलास की जगह मिट्टी का कुल्हड़, सिर्फ़ तीन रुपये का। तीसरी — नया बोर्ड: "अदरक, इलायची, दालचीनी, काली मिर्च — घर का ख़ास मसाला"। और दाम किया बीस रुपये।
 
-एक महीने बाद — रोज़ डेढ़ सौ कप, तीन हज़ार की बिक्री... और मुनाफ़ा? तीन सौ से सीधा पंद्रह सौ रुपये रोज़। पाँच गुना!
+एक महीने बाद — रोज़ डेढ़ सौ कप। और मुनाफ़ा? तीन सौ से पंद्रह सौ रुपये रोज़। पाँच गुना!
 
-चाय वही थी। बदला सिर्फ़ ग्राहक का सोचना। इसे कहते हैं एक्सपेक्टेशन इफ़ेक्ट — यानी "उम्मीद का असर"। ग्राहक पहला घूँट लेने से पहले ही मन में तय कर लेता है कि चाय कैसी होगी। नाम, बर्तन, कहानी और दाम — ये सब दिमाग़ को इशारा देते हैं कि "ये चीज़ ख़ास है"। और जब दिमाग़ ख़ास मान लेता है, तो ज़ुबान को भी स्वाद ख़ास लगता है। एक रिसर्च में भी यही मिला — एक ही वाइन को महंगी बता के पिलाया, तो लोगों को ज़्यादा स्वादिष्ट लगी।
+चाय वही थी। बदली सिर्फ़ ग्राहक की सोच। इसे कहते हैं एक्सपेक्टेशन इफ़ेक्ट — यानी "उम्मीद का असर"। ग्राहक जैसा मान लेता है, उसे वैसा ही स्वाद आता है। ख़ास नाम, कुल्हड़, मसाले की कहानी और थोड़ा ज़्यादा दाम — ये सब देख कर ग्राहक पीने से पहले ही मान लेता है कि चाय ख़ास है। रिसर्च में भी यही मिला — एक ही वाइन को महंगी बताया, तो लोगों को ज़्यादा स्वादिष्ट लगी।
 
-तो आप अपनी दुकान में क्या करें? एक — अपनी सबसे अच्छी चीज़ को एक ख़ास नाम दीजिए। दो — उसे पेश करने का तरीक़ा बदलिए: बर्तन, पैकिंग, सजावट। तीन — उसकी कहानी ग्राहक को बताइए: क्या डाला है, क्यों ख़ास है। और हाँ — जो लिखो, वो सच हो। झूठ से ग्राहक एक बार आता है, सच से बार-बार।
+आप अपनी दुकान में ये तीन काम कीजिए। एक — सबसे अच्छी चीज़ को ख़ास नाम दीजिए। दो — पेश करने का तरीक़ा बदलिए: बर्तन, पैकिंग, सजावट। तीन — उसकी कहानी बताइए: क्या डाला है, क्यों ख़ास है। बस — जो बताओ, वो सच हो। झूठ से ग्राहक एक बार आता है, सच से बार-बार।
 
-आपकी दुकान की कौन सी चीज़ को नई पहचान चाहिए? कमेंट में बताइए — अगला सुझाव आपके लिए। फ़ॉलो कीजिए सुझाव सखा।
+आपकी दुकान की कौन सी चीज़ को नई पहचान चाहिए? कमेंट में बताइए। फ़ॉलो कीजिए सुझाव सखा।
 
 ========== ROMAN (captions) ==========
 
 Baarah saal se chai bech raha hai Ramesh... aur munafa? Roz ka sirf teen sau rupaya.
 
-Subah paanch baje se raat das baje tak bhatti ke saamne. Adrak-elaichi wali, ekdum badhiya chai. Par dukaan pe board bas itna — "Chai, das rupaye". Kaanch ka gilaas. Log aate, jaldi se peete, "theek hai" bolte, aur chale jaate. Din ke sau cup — hazaar rupaye ki bikri. Doodh, patti, cheeni, gas ka kharcha nikaal ke haath mein bachte bas teen sau.
+Subah paanch se raat das baje tak, Ramesh bhatti ke saamne khada rehta hai. Uski adrak-elaichi wali chai ekdum badhiya hai. Par dukaan pe bas ek purana board — "Chai, das rupaye". Kaanch ka gilaas. Log aate, jaldi se peete, aur chale jaate. Din ke sau cup — hazaar rupaye. Doodh, patti, cheeni, gas ka kharcha nikaalo, toh bachte sirf teen sau.
 
-Aur saamne naya cafe khula — saath rupaye ki chai, phir bhi line lagi rehti. Ramesh sochta — "Unki chai meri chai se achhi toh nahi... phir bhi kyun?"
+Phir saamne ek naya cafe khula. Wahan chai saath rupaye ki — phir bhi lambi line. Ramesh pareshaan — "Meri chai sasti bhi hai, swaad mein bhi kam nahi. Phir log wahan kyun ja rahe hain?"
 
-Ek din us cafe wali Priya ne Ramesh ki chai pee, aur boli — "Bhaiya, chai toh cafe se bhi badhiya hai... bas aap ise aise bechte ho jaise koi aam cheez ho."
+Ek din uski purani grahak Priya, jo marketing ka kaam karti hai, boli — "Bhaiya, aapki chai us cafe se achhi hai. Par aap ise aam chai ki tarah bechte ho. Log sirf chai ke nahi, khaas anubhav ke paise dete hain."
 
-Us din Ramesh ne chai nahi badli... bas uski pehchaan badli. Pehla — chai ko naam diya: "Ramesh Special Masala Kulhad Chai". Doosra — kaanch ki jagah mitti ka kulhad, kharcha sirf teen rupaye. Teesra — board pe likha: "Adrak, elaichi, dalchini, kali mirch — ghar ka khaas masala". Aur daam rakha bees rupaye.
+Ramesh ne chai banane ka tareeka nahi badla. Sirf teen cheezein badli. Pehli — chai ko naam diya: "Ramesh Special Masala Kulhad Chai". Doosri — gilaas ki jagah mitti ka kulhad, sirf teen rupaye ka. Teesri — naya board: "Adrak, elaichi, dalchini, kali mirch — ghar ka khaas masala". Aur daam kiya bees rupaye.
 
-Ek mahine baad — roz dedh sau cup, teen hazaar ki bikri... aur munafa? Teen sau se seedha pandrah sau rupaye roz. Paanch guna!
+Ek mahine baad — roz dedh sau cup. Aur munafa? Teen sau se pandrah sau rupaye roz. Paanch guna!
 
-Chai wahi thi. Badla sirf grahak ka sochna. Ise kehte hain Expectation Effect — yaani "ummeed ka asar". Grahak pehla ghoont lene se pehle hi man mein tay kar leta hai ki chai kaisi hogi. Naam, bartan, kahaani aur daam — ye sab dimaag ko ishaara dete hain ki "ye cheez khaas hai". Aur jab dimaag khaas maan leta hai, toh zubaan ko bhi swaad khaas lagta hai. Ek research mein bhi yahi mila — ek hi wine ko mehengi bata ke pilaya, toh logon ko zyada swaadisht lagi.
+Chai wahi thi. Badli sirf grahak ki soch. Ise kehte hain Expectation Effect — yaani "ummeed ka asar". Grahak jaisa maan leta hai, use waisa hi swaad aata hai. Khaas naam, kulhad, masale ki kahaani aur thoda zyada daam — ye sab dekh kar grahak peene se pehle hi maan leta hai ki chai khaas hai. Research mein bhi yahi mila — ek hi wine ko mehengi bataya, toh logon ko zyada swaadisht lagi.
 
-Toh aap apni dukaan mein kya karein? Ek — apni sabse achhi cheez ko ek khaas naam dijiye. Do — use pesh karne ka tareeka badliye: bartan, packing, sajavat. Teen — uski kahaani grahak ko bataiye: kya daala hai, kyun khaas hai. Aur haan — jo likho, woh sach ho. Jhooth se grahak ek baar aata hai, sach se baar-baar.
+Aap apni dukaan mein ye teen kaam kijiye. Ek — sabse achhi cheez ko khaas naam dijiye. Do — pesh karne ka tareeka badliye: bartan, packing, sajavat. Teen — uski kahaani bataiye: kya daala hai, kyun khaas hai. Bas — jo batao, woh sach ho. Jhooth se grahak ek baar aata hai, sach se baar-baar.
 
-Aapki dukaan ki kaun si cheez ko nayi pehchaan chahiye? Comment mein bataiye — agla sujhaav aapke liye. Follow kijiye Sujhaav Sakha.
+Aapki dukaan ki kaun si cheez ko nayi pehchaan chahiye? Comment mein bataiye. Follow kijiye Sujhaav Sakha.

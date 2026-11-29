@@ -66,7 +66,7 @@
 - **5 · Solution:** 3 (max 4) steps any small business can do this week, with low cost; always one honesty line (jo bolo/likho, woh sach ho).
 - **6 · CTA:** a question the viewer can answer in comments + follow.
 - Numbers are example figures unless the user gives real ones; mark them "example" in the storyboard. Never invent statistics like "90% dukaandaar".
-- Length 90–110 s (≈250–330 words).
+- Length 90–115 s ≈ 300–370 Roman words (Hindi voice ≈ 3.2 words/s). Count words before sharing a script.
 
 ## Episode workflow
 1. Read LESSONS2.md.
