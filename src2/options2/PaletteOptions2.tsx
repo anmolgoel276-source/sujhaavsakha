@@ -1,6 +1,7 @@
 // Three mock reel frames, one per soft palette. Sakha is voice-only (captions only, no label).
 import { AbsoluteFill } from "remotion";
-import { Person2, CHAIWALA2, SALON_OWNER2 } from "../../characters2/Person2";
+import { Person2 } from "../../characters2/Person2";
+import { CHAIWALA2, SALON_OWNER2 } from "../../characters2/cast2";
 import { PALETTES2, Palette2 } from "../palettes2";
 import { Paper2 } from "./Paper2";
 

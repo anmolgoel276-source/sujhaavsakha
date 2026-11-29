@@ -32,6 +32,10 @@
 ## Characters (files live in /characters2)
 - **Sakha (main guide, male) — VOICE ONLY, never shown on screen.** Explains every episode from start to finish. Voice: warm, natural, human-sounding male Hindi/Hinglish voice, like a friendly elder brother / business dost. Voice is generated with **ElevenLabs** (AI). On screen he appears only through captions — **no "Sakha" label or icon**.
 - **Business owner (new every episode):** Male or female. Clothes, props and personality match their business (e.g. chai wala: vest/gamcha, kettle; salon owner: apron, scissors; furniture showroom: formal shirt; car wash: rubber boots, hose).
+- **Recurring cast** (`characters2/cast2.ts`, preview: `storyboards2/options2/cast-sheet2.png`):
+  - Everyday people: Dadaji (old man), Dadi (old lady), Rohan (office-going man), Priya (smart working woman), Ananya (student), Chintu (kid boy), Pinky (kid girl).
+  - Business owners: Ramesh (chai stall), Sunita (salon), Bunty (car wash), Gupta ji (furniture showroom), Imran (restaurant/chef), Harpal (cycle shop), Meera (book store).
+  - Use as many characters as a reel needs. New owners/customers are added to cast2.ts per reel (mix hair, clothes, props, age: kid/adult/old).
 - All on-screen characters share one simple cartoon style. Code: `characters2/Person2.tsx`. Style: C (`style="vintage"`).
 
 ## Style rules
@@ -45,7 +49,7 @@
   | 2 · Holi Pastel | lifestyle | salon, boutique, gift shop, tailor |
   | 3 · Nimbu Pani | retail | cycle shop, book store, kirana, stationery |
   | 4 · Aasmaan | services | car wash, furniture showroom, mobile repair, gym |
-- Brand stays consistent across palettes: same character style, caption style, font and layout in every episode. Fonts, background style, music/SFX mood: _TBD_.
+- Brand stays consistent across palettes: same character style, caption style, font and layout in every episode. Background style: _pending choice — A Minimal / B Illustrated / C Storybook Depth (see storyboards2/options2/background-options2.png; code: backgrounds2/scenes2.tsx)_. Fonts, music/SFX mood: _TBD_.
 - Captions: word-by-word, timed with Whisper, big and readable on a phone.
 - Safe zones: keep text out of the top ~220 px and bottom ~380 px (Instagram UI covers them).
 

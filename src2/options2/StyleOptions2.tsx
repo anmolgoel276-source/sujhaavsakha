@@ -1,6 +1,7 @@
 // Three variations of the nostalgic, round-face, thin-outline style.
 import { AbsoluteFill } from "remotion";
-import { Person2, Style2, CHAIWALA2, SALON_OWNER2 } from "../../characters2/Person2";
+import { Person2, Style2 } from "../../characters2/Person2";
+import { CHAIWALA2, SALON_OWNER2 } from "../../characters2/cast2";
 import { PALETTES2 } from "../palettes2";
 import { Paper2 } from "./Paper2";
 

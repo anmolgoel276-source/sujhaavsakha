@@ -1,46 +1,67 @@
-// Generic on-screen person for sujhaavsakha (business owners, customers).
+// Generic on-screen person for sujhaavsakha (business owners, customers, family, kids).
 // Sakha is VOICE ONLY and is never drawn.
-// Look: perfectly round face, thin outlines, nostalgic feel.
-// Three candidate variations: "storybook" (A), "retro" (B), "vintage" (C).
+// CHOSEN LOOK: style C "vintage" (90s TV cartoon): round face, thin plum-grey ink,
+// oval shiny eyes, soft side shadows, rosy cheeks. Other styles kept only for the old comparison sheet.
 import React from "react";
 import type { Palette2 } from "../src2/palettes2";
 
 export type Style2 = "storybook" | "retro" | "vintage";
 
+export type HairStyle2 = "short" | "spiky" | "bald" | "bun" | "ponytail" | "long" | "bob" | "pigtails";
+export type Over2 = "vest" | "apron" | "blazer" | "overalls" | "sweater" | "none";
+export type Lower2 = "pants" | "dhoti" | "saree" | "skirt" | "shorts";
+export type Prop2 =
+  | "kettle" | "scissors" | "stick" | "bag" | "phone" | "book" | "hose" | "wrench"
+  | "ladle" | "tape" | "ball" | "schoolbag" | "none";
+
 export type Look2 = {
   gender: "male" | "female";
-  skin: string; hair: string;
+  age?: "kid" | "adult" | "old";
+  skin: string;
+  hair: string;
+  hairStyle?: HairStyle2;
+  headwear?: "cap" | "chef";
+  headwearColor?: string;
   shirt: string;
-  over?: string; overType?: "vest" | "apron";
-  pants: string;
-  beard?: boolean; mustache?: boolean; glasses?: boolean;
-  scarf?: string;
-  prop?: "kettle" | "scissors" | "none";
+  fullSleeves?: boolean;
+  over?: string;
+  overType?: Over2;
+  tie?: string;
+  lower?: Lower2;
+  pants: string;          // colour of pants / dhoti / saree / skirt
+  beard?: boolean;
+  mustache?: boolean;
+  glasses?: boolean;
+  scarf?: string;         // gamcha / dupatta / saree pallu colour
+  prop?: Prop2;
 };
 
-export const CHAIWALA2 = (p: Palette2): Look2 => ({
-  gender: "male", skin: "#D9A47C", hair: "#3B2F2A", shirt: "#FBF5E9", over: p.accent, overType: "vest",
-  pants: "#8A7462", mustache: true, scarf: "#D98C7A", prop: "kettle",
-});
-export const SALON_OWNER2 = (p: Palette2): Look2 => ({
-  gender: "female", skin: "#E0B08C", hair: "#4A3530", shirt: p.primary, over: "#8C8597", overType: "apron",
-  pants: "#7A7486", prop: "scissors",
-});
-
-// Per-style line colour and thickness (all thin).
 const INK: Record<Style2, { color: string; w: number }> = {
-  storybook: { color: "#7A5A44", w: 3 },   // warm brown ink, like old picture books
-  retro: { color: "#3E3532", w: 3.5 },     // soft near-black, old comic print
-  vintage: { color: "#5B4A5E", w: 3 },     // plum-grey ink, 80s/90s TV cartoon
+  storybook: { color: "#7A5A44", w: 3 },
+  retro: { color: "#3E3532", w: 3.5 },
+  vintage: { color: "#5B4A5E", w: 3 },
 };
 
-export const Person2: React.FC<{ style: Style2; palette: Palette2; look: Look2; height?: number }> = ({ style, palette, look, height = 800 }) => {
-  const R = 92; // round head
+export const Person2: React.FC<{ look: Look2; palette: Palette2; style?: Style2; height?: number; flip?: boolean }> = ({
+  look, palette, style = "vintage", height = 800, flip = false,
+}) => {
+  const R = 92;
   const cx = 200, cy = 190;
-  const T = cy + R + 22;
+  const T = cy + R + 22; // torso top (before kid scaling)
   const ink = INK[style].color;
   const sw = INK[style].w;
-  const uid = `${style}-${look.gender}`;
+  const uid = React.useId().replace(/:/g, "");
+  const female = look.gender === "female";
+  const age = look.age ?? "adult";
+  const kid = age === "kid";
+  const old = age === "old";
+  const hairStyle: HairStyle2 = look.hairStyle ?? (female ? "bun" : "short");
+  const lower: Lower2 = look.lower ?? "pants";
+  const overType: Over2 = look.overType ?? (look.over ? "vest" : "none");
+
+  // Kids: same head, shorter body (scaled toward the feet) => big-head kid proportions.
+  const KX = kid ? 0.82 : 1, KY = kid ? 0.66 : 1, FOOT = 770;
+  const headDY = kid ? (FOOT - (FOOT - T) * KY) - T : 0;
 
   const Shape: React.FC<{ d: string; fill: string; shade?: boolean }> = ({ d, fill, shade }) => (
     <>
@@ -60,55 +81,109 @@ export const Person2: React.FC<{ style: Style2; palette: Palette2; look: Look2; 
   const rrect = (x: number, y: number, w: number, h: number, r: number) =>
     `M ${x + r} ${y} h ${w - 2 * r} q ${r} 0 ${r} ${r} v ${h - 2 * r} q 0 ${r} ${-r} ${r} h ${-(w - 2 * r)} q ${-r} 0 ${-r} ${-r} v ${-(h - 2 * r)} q 0 ${-r} ${r} ${-r} Z`;
 
-  const eyeY = cy + R * 0.02, eyeDX = R * 0.34;
-  const female = look.gender === "female";
+  const LH = { x: 132, y: T + 222 }; // left hand (down)
+  const RH = { x: 330, y: T + 8 };   // right hand (raised)
+  const sleeve = (look.fullSleeves || overType === "blazer") ? (overType === "blazer" ? look.over! : look.shirt) : null;
+  const shoe = old ? "#7B6A5E" : "#6A5446";
 
-  return (
-    <svg viewBox="0 0 400 800" height={height} style={{ overflow: "visible" }}>
-      <defs>
-        {/* Retro: halftone dots for shading */}
-        <pattern id={`dots-${uid}`} width="9" height="9" patternUnits="userSpaceOnUse">
-          <circle cx="4.5" cy="4.5" r="1.6" fill={ink} opacity="0.22" />
-        </pattern>
-        {/* Vintage: soft side shading */}
-        <linearGradient id={`shade-${uid}`} x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0.55" stopColor="#000" stopOpacity="0" />
-          <stop offset="1" stopColor="#000" stopOpacity="0.13" />
-        </linearGradient>
-      </defs>
-
-      {female && <Shape d={`M ${cx - R * 1.04} ${cy} Q ${cx - R * 1.2} ${cy + R * 1.35} ${cx - R * 0.55} ${cy + R * 1.45} L ${cx + R * 0.55} ${cy + R * 1.45} Q ${cx + R * 1.2} ${cy + R * 1.35} ${cx + R * 1.04} ${cy} Z`} fill={look.hair} />}
-
-      {/* Legs + shoes */}
-      <Limb pts={`168,${T + 220} 164,745`} color={look.pants} w={50} />
-      <Limb pts={`232,${T + 220} 236,745`} color={look.pants} w={50} />
-      <Shape d={rrect(124, 734, 66, 32, 16)} fill="#6A5446" />
-      <Shape d={rrect(210, 734, 66, 32, 16)} fill="#6A5446" />
-
-      {/* Left arm */}
-      <Limb pts={`127,${T + 40} 110,${T + 150} 132,${T + 222}`} color={look.skin} w={34} />
-      <Limb pts={`127,${T + 40} 114,${T + 108}`} color={look.shirt} w={44} />
-
-      {/* Torso */}
-      <Shape d={rrect(114, T, 172, 255, 56)} fill={look.shirt} shade />
-      {look.over && look.overType === "vest" && (
+  // ---------- BODY (scaled for kids) ----------
+  const body = (
+    <g transform={kid ? `translate(${200 * (1 - KX)} ${FOOT * (1 - KY)}) scale(${KX} ${KY})` : undefined}>
+      {/* Lower body */}
+      {lower === "saree" ? (
         <>
-          <Shape d={`M 114 ${T + 60} Q 114 ${T} 166 ${T} L 185 ${T} L 185 ${T + 255} L 145 ${T + 255} Q 114 ${T + 255} 114 ${T + 215} Z`} fill={look.over} shade />
-          <Shape d={`M 286 ${T + 60} Q 286 ${T} 234 ${T} L 215 ${T} L 215 ${T + 255} L 255 ${T + 255} Q 286 ${T + 255} 286 ${T + 215} Z`} fill={look.over} shade />
+          <Shape d={`M 120 ${T + 200} L 280 ${T + 200} L 300 752 L 100 752 Z`} fill={look.pants} shade />
+          <path d={`M 175 ${T + 215} L 165 752 M 205 ${T + 215} L 205 752 M 235 ${T + 215} L 245 752`} stroke={ink} strokeWidth={1.5} opacity={0.35} />
+          <path d={`M 104 735 L 296 735`} stroke={palette.highlight} strokeWidth={10} />
+          <Shape d={rrect(136, 748, 56, 22, 10)} fill={shoe} />
+          <Shape d={rrect(208, 748, 56, 22, 10)} fill={shoe} />
+        </>
+      ) : lower === "dhoti" ? (
+        <>
+          <Limb pts={`168,${T + 220} 160,742`} color={look.pants} w={64} />
+          <Limb pts={`232,${T + 220} 240,742`} color={look.pants} w={64} />
+          <path d={`M 200 ${T + 225} Q 192 ${T + 330} 200 ${T + 420}`} stroke={ink} strokeWidth={2} fill="none" opacity={0.45} />
+          <Limb pts={`160,742 160,748`} color={look.skin} w={22} />
+          <Limb pts={`240,742 240,748`} color={look.skin} w={22} />
+          <Shape d={rrect(124, 744, 66, 26, 13)} fill={shoe} />
+          <Shape d={rrect(210, 744, 66, 26, 13)} fill={shoe} />
+        </>
+      ) : lower === "skirt" || lower === "shorts" ? (
+        <>
+          <Limb pts={`170,${T + 300} 166,745`} color={look.skin} w={34} />
+          <Limb pts={`230,${T + 300} 234,745`} color={look.skin} w={34} />
+          {lower === "skirt"
+            ? <Shape d={`M 122 ${T + 200} L 278 ${T + 200} L 300 ${T + 360} L 100 ${T + 360} Z`} fill={look.pants} shade />
+            : <><Limb pts={`168,${T + 220} 166,${T + 330}`} color={look.pants} w={56} /><Limb pts={`232,${T + 220} 234,${T + 330}`} color={look.pants} w={56} /></>}
+          <Shape d={rrect(130, 734, 66, 32, 16)} fill={shoe} />
+          <Shape d={rrect(204, 734, 66, 32, 16)} fill={shoe} />
+        </>
+      ) : (
+        <>
+          <Limb pts={`168,${T + 220} 164,745`} color={look.pants} w={50} />
+          <Limb pts={`232,${T + 220} 236,745`} color={look.pants} w={50} />
+          <Shape d={rrect(124, 734, 66, 32, 16)} fill={shoe} />
+          <Shape d={rrect(210, 734, 66, 32, 16)} fill={shoe} />
         </>
       )}
-      {look.over && look.overType === "apron" && (
+
+      {/* Walking stick (left hand) — behind the arm */}
+      {look.prop === "stick" && <Limb pts={`${LH.x - 4},${LH.y - 10} ${LH.x - 14},768`} color="#A0784F" w={10} />}
+
+      {/* Left arm (down) */}
+      <Limb pts={`127,${T + 40} 110,${T + 150} ${LH.x},${LH.y}`} color={sleeve ?? look.skin} w={34} />
+      {!sleeve && <Limb pts={`127,${T + 40} 114,${T + 108}`} color={look.shirt} w={44} />}
+      {sleeve && <Shape d={circle(LH.x, LH.y, 18)} fill={look.skin} />}
+
+      {/* Torso */}
+      <Shape d={rrect(114, T, 172, 255, 56)} fill={overType === "sweater" ? look.over! : look.shirt} shade />
+      {overType === "sweater" && <Shape d={`M 168 ${T} L 200 ${T + 90} L 232 ${T} Z`} fill={look.shirt} />}
+      {overType === "vest" && (
         <>
-          <Shape d={`M 147 ${T + 60} L 253 ${T + 60} L 266 ${T + 270} L 134 ${T + 270} Z`} fill={look.over} shade />
+          <Shape d={`M 114 ${T + 60} Q 114 ${T} 166 ${T} L 185 ${T} L 185 ${T + 255} L 145 ${T + 255} Q 114 ${T + 255} 114 ${T + 215} Z`} fill={look.over!} shade />
+          <Shape d={`M 286 ${T + 60} Q 286 ${T} 234 ${T} L 215 ${T} L 215 ${T + 255} L 255 ${T + 255} Q 286 ${T + 255} 286 ${T + 215} Z`} fill={look.over!} shade />
+        </>
+      )}
+      {overType === "blazer" && (
+        <>
+          <Shape d={`M 114 ${T + 60} Q 114 ${T} 166 ${T} L 182 ${T} L 200 ${T + 150} L 200 ${T + 255} L 145 ${T + 255} Q 114 ${T + 255} 114 ${T + 215} Z`} fill={look.over!} shade />
+          <Shape d={`M 286 ${T + 60} Q 286 ${T} 234 ${T} L 218 ${T} L 200 ${T + 150} L 200 ${T + 255} L 255 ${T + 255} Q 286 ${T + 255} 286 ${T + 215} Z`} fill={look.over!} shade />
+          <circle cx={210} cy={T + 185} r={5} fill={ink} />
+        </>
+      )}
+      {overType === "apron" && (
+        <>
+          <Shape d={`M 147 ${T + 60} L 253 ${T + 60} L 266 ${T + 270} L 134 ${T + 270} Z`} fill={look.over!} shade />
           <Shape d={rrect(172, T + 150, 56, 42, 10)} fill={palette.highlight} />
         </>
       )}
+      {overType === "overalls" && (
+        <>
+          <Shape d={rrect(148, T + 70, 104, 190, 14)} fill={look.over!} shade />
+          <path d={`M 150 ${T + 80} L 140 ${T + 6} M 250 ${T + 80} L 260 ${T + 6}`} stroke={look.over} strokeWidth={14} />
+          <path d={`M 150 ${T + 80} L 140 ${T + 6} M 250 ${T + 80} L 260 ${T + 6}`} stroke={ink} strokeWidth={2} opacity={0.5} />
+          <Shape d={rrect(176, T + 100, 48, 36, 6)} fill={look.over!} />
+        </>
+      )}
+      {lower === "saree" && look.scarf && (
+        <Shape d={`M 130 ${T + 10} L 175 ${T + 5} L 286 ${T + 200} L 286 ${T + 250} Z`} fill={look.scarf} shade />
+      )}
       <Shape d={`M 179 ${T} L 200 ${T + 32} L 221 ${T} Z`} fill={look.skin} />
-      {look.scarf && <Shape d={`M 122 ${T + 20} Q 200 ${T + 68} 278 ${T + 20} L 283 ${T + 44} Q 200 ${T + 96} 117 ${T + 44} Z`} fill={look.scarf} />}
+      {look.tie && <Shape d={`M 194 ${T + 30} L 206 ${T + 30} L 212 ${T + 140} L 200 ${T + 156} L 188 ${T + 140} Z`} fill={look.tie} />}
+      {look.scarf && lower !== "saree" && (
+        <Shape d={`M 122 ${T + 20} Q 200 ${T + 68} 278 ${T + 20} L 283 ${T + 44} Q 200 ${T + 96} 117 ${T + 44} Z`} fill={look.scarf} />
+      )}
 
-      {/* Right arm + prop */}
-      <Limb pts={`273,${T + 40} 336,${T + 110} 328,${T + 12}`} color={look.skin} w={34} />
-      <Limb pts={`273,${T + 40} 318,${T + 90}`} color={look.shirt} w={44} />
+      {/* Left-hand props (in front of torso) */}
+      {look.prop === "bag" && <><Shape d={rrect(LH.x - 50, LH.y + 4, 96, 70, 10)} fill="#7A5C48" shade /><path d={`M ${LH.x - 20} ${LH.y + 6} q 18 -22 36 0`} stroke={ink} strokeWidth={4} fill="none" /></>}
+      {look.prop === "schoolbag" && <Shape d={rrect(118, T + 30, 40, 150, 14)} fill={palette.accent} shade />}
+      {look.prop === "tape" && <><Shape d={circle(LH.x, LH.y + 20, 26)} fill={palette.highlight} /><Shape d={circle(LH.x, LH.y + 20, 9)} fill="#FFF" /></>}
+
+      {/* Right arm (raised) */}
+      <Limb pts={`273,${T + 40} 336,${T + 110} ${RH.x},${RH.y + 4}`} color={sleeve ?? look.skin} w={34} />
+      {!sleeve && <Limb pts={`273,${T + 40} 318,${T + 90}`} color={look.shirt} w={44} />}
+
+      {/* Right-hand props */}
       {look.prop === "kettle" && (
         <>
           <Shape d={`M 298 ${T - 68} L 366 ${T - 68} L 376 ${T + 10} Q 332 ${T + 28} 288 ${T + 10} Z`} fill="#D5D3CF" shade />
@@ -125,63 +200,131 @@ export const Person2: React.FC<{ style: Style2; palette: Palette2; look: Look2; 
           <Shape d={circle(344, T + 4, 12)} fill={palette.accent} />
         </>
       )}
-      <Shape d={circle(330, T + 8, 20)} fill={look.skin} />
+      {look.prop === "phone" && <><Shape d={rrect(312, T - 66, 40, 72, 8)} fill="#4A4552" /><path d={rrect(317, T - 60, 30, 56, 4)} fill="#BFE3F2" /></>}
+      {look.prop === "book" && <><Shape d={rrect(300, T - 70, 66, 84, 6)} fill={palette.primary} shade /><path d={`M 310 ${T - 70} v 84`} stroke={ink} strokeWidth={2} /></>}
+      {look.prop === "wrench" && <><Limb pts={`330,${T + 4} 352,${T - 72}`} color="#B9BEC4" w={12} /><Shape d={`M 340 ${T - 92} a 18 18 0 1 0 28 10 l -10 -2 l -2 -12 Z`} fill="#B9BEC4" /></>}
+      {look.prop === "ladle" && <><Limb pts={`330,${T + 4} 346,${T - 70}`} color="#C9A06A" w={9} /><Shape d={`M 326 ${T - 82} a 22 16 0 0 0 44 6 Z`} fill="#B9BEC4" /></>}
+      {look.prop === "hose" && (
+        <>
+          <path d={`M 330 ${T + 10} q 60 80 0 160 q -50 70 20 140`} stroke={ink} strokeWidth={18} fill="none" strokeLinecap="round" />
+          <path d={`M 330 ${T + 10} q 60 80 0 160 q -50 70 20 140`} stroke={palette.primary} strokeWidth={12} fill="none" strokeLinecap="round" />
+          <Shape d={rrect(318, T - 50, 22, 54, 6)} fill="#E0B44A" />
+          {[0, 1, 2, 3].map((i) => <circle key={i} cx={322 + i * 9} cy={T - 70 - i * 10} r={4} fill="#9FD3F0" />)}
+        </>
+      )}
+      {look.prop === "ball" && <Shape d={circle(338, T - 30, 30)} fill={palette.accent} shade />}
+      <Shape d={circle(RH.x, RH.y + 8, 20)} fill={look.skin} />
+    </g>
+  );
 
-      {/* Neck, ears, head */}
+  // ---------- HEAD ----------
+  const eyeY = cy + R * 0.02, eyeDX = R * 0.34;
+  const hairBack =
+    female && (hairStyle === "long" || hairStyle === "bun") ? (
+      <Shape d={`M ${cx - R * 1.04} ${cy} Q ${cx - R * 1.2} ${cy + R * 1.35} ${cx - R * 0.55} ${cy + R * 1.45} L ${cx + R * 0.55} ${cy + R * 1.45} Q ${cx + R * 1.2} ${cy + R * 1.35} ${cx + R * 1.04} ${cy} Z`} fill={look.hair} />
+    ) : hairStyle === "bob" ? (
+      <Shape d={`M ${cx - R * 1.1} ${cy - R * 0.2} Q ${cx - R * 1.2} ${cy + R * 0.85} ${cx - R * 0.7} ${cy + R * 0.85} L ${cx + R * 0.7} ${cy + R * 0.85} Q ${cx + R * 1.2} ${cy + R * 0.85} ${cx + R * 1.1} ${cy - R * 0.2} Z`} fill={look.hair} />
+    ) : hairStyle === "ponytail" ? (
+      <Shape d={`M ${cx + R * 0.7} ${cy - R * 0.7} Q ${cx + R * 1.7} ${cy - R * 0.4} ${cx + R * 1.25} ${cy + R * 1.0} Q ${cx + R * 1.05} ${cy + R * 0.2} ${cx + R * 0.6} ${cy - R * 0.3} Z`} fill={look.hair} />
+    ) : hairStyle === "pigtails" ? (
+      <>
+        <Shape d={circle(cx - R * 1.08, cy + R * 0.05, R * 0.3)} fill={look.hair} />
+        <Shape d={circle(cx + R * 1.08, cy + R * 0.05, R * 0.3)} fill={look.hair} />
+      </>
+    ) : null;
+
+  const capTop = `M ${cx - R * 1.02} ${cy + R * 0.12} Q ${cx - R * 1.08} ${cy - R * 1.22} ${cx} ${cy - R * 1.1} Q ${cx + R * 1.08} ${cy - R * 1.22} ${cx + R * 1.02} ${cy + R * 0.12} Q ${cx + R * 0.8} ${cy - R * 0.58} ${cx + R * 0.05} ${cy - R * 0.7} Q ${cx - R * 0.8} ${cy - R * 0.58} ${cx - R * 1.02} ${cy + R * 0.12} Z`;
+  const hairFront =
+    hairStyle === "short" ? (
+      <Shape d={`M ${cx - R * 1.0} ${cy - R * 0.08} Q ${cx - R * 1.06} ${cy - R * 1.2} ${cx - R * 0.1} ${cy - R * 1.16} Q ${cx + R * 1.1} ${cy - R * 1.24} ${cx + R * 1.0} ${cy - R * 0.08} Q ${cx + R * 0.84} ${cy - R * 0.6} ${cx + R * 0.3} ${cy - R * 0.6} Q ${cx - R * 0.2} ${cy - R * 0.54} ${cx - R * 0.44} ${cy - R * 0.76} Q ${cx - R * 0.74} ${cy - R * 0.5} ${cx - R * 1.0} ${cy - R * 0.08} Z`} fill={look.hair} />
+    ) : hairStyle === "spiky" ? (
+      <Shape d={`M ${cx - R * 1.0} ${cy - R * 0.1} L ${cx - R * 0.95} ${cy - R * 0.9} L ${cx - R * 0.6} ${cy - R * 0.85} L ${cx - R * 0.45} ${cy - R * 1.3} L ${cx - R * 0.1} ${cy - R * 0.98} L ${cx + R * 0.15} ${cy - R * 1.35} L ${cx + R * 0.4} ${cy - R * 0.98} L ${cx + R * 0.8} ${cy - R * 1.15} L ${cx + R * 0.85} ${cy - R * 0.7} L ${cx + R * 1.0} ${cy - R * 0.1} Q ${cx + R * 0.7} ${cy - R * 0.55} ${cx} ${cy - R * 0.6} Q ${cx - R * 0.7} ${cy - R * 0.55} ${cx - R * 1.0} ${cy - R * 0.1} Z`} fill={look.hair} />
+    ) : hairStyle === "bald" ? (
+      <>
+        <Shape d={`M ${cx - R * 1.0} ${cy + R * 0.05} Q ${cx - R * 1.08} ${cy - R * 0.55} ${cx - R * 0.7} ${cy - R * 0.62} Q ${cx - R * 0.8} ${cy - R * 0.2} ${cx - R * 0.82} ${cy + R * 0.05} Z`} fill={look.hair} />
+        <Shape d={`M ${cx + R * 1.0} ${cy + R * 0.05} Q ${cx + R * 1.08} ${cy - R * 0.55} ${cx + R * 0.7} ${cy - R * 0.62} Q ${cx + R * 0.8} ${cy - R * 0.2} ${cx + R * 0.82} ${cy + R * 0.05} Z`} fill={look.hair} />
+        <path d={`M ${cx - R * 0.35} ${cy - R * 0.75} q ${R * 0.2} ${-R * 0.12} ${R * 0.4} 0`} stroke="#FFF" strokeWidth={5} opacity={0.5} fill="none" strokeLinecap="round" />
+      </>
+    ) : hairStyle === "bob" ? (
+      <Shape d={`M ${cx - R * 1.06} ${cy - R * 0.05} Q ${cx - R * 1.1} ${cy - R * 1.25} ${cx} ${cy - R * 1.12} Q ${cx + R * 1.1} ${cy - R * 1.25} ${cx + R * 1.06} ${cy - R * 0.05} Q ${cx + R * 0.6} ${cy - R * 0.85} ${cx - R * 0.25} ${cy - R * 0.55} Q ${cx - R * 0.75} ${cy - R * 0.45} ${cx - R * 1.06} ${cy - R * 0.05} Z`} fill={look.hair} />
+    ) : (
+      <>
+        <Shape d={capTop} fill={look.hair} />
+        {hairStyle === "bun" && <Shape d={circle(cx, cy - R * 1.17, R * 0.3)} fill={look.hair} />}
+        {hairStyle === "ponytail" && <Shape d={circle(cx + R * 0.72, cy - R * 0.72, R * 0.12)} fill={palette.accent} />}
+        {hairStyle === "pigtails" && [-1, 1].map((s) => <Shape key={s} d={circle(cx + s * R * 0.86, cy - R * 0.2, R * 0.09)} fill={palette.accent} />)}
+      </>
+    );
+
+  const head = (
+    <g transform={headDY ? `translate(0 ${headDY})` : undefined}>
       <Shape d={rrect(cx - R * 0.24, cy + R * 0.72, R * 0.48, 46, 10)} fill={look.skin} />
       <path d={rrect(cx - R * 0.24 + 2, cy + R * 0.72, R * 0.48 - 4, 20, 8)} fill="#000" opacity={0.1} />
       <Shape d={circle(cx - R * 0.98, cy + 10, R * 0.17)} fill={look.skin} />
       <Shape d={circle(cx + R * 0.98, cy + 10, R * 0.17)} fill={look.skin} />
-      {female && [-1, 1].map((s) => <circle key={s} cx={cx + s * R * 0.98} cy={cy + R * 0.3} r={R * 0.06} fill={palette.highlight} stroke={ink} strokeWidth={1.5} />)}
+      {female && !kid && [-1, 1].map((s) => <circle key={s} cx={cx + s * R * 0.98} cy={cy + R * 0.3} r={R * 0.06} fill={palette.highlight} stroke={ink} strokeWidth={1.5} />)}
       <Shape d={circle(cx, cy, R)} fill={look.skin} />
       {style === "vintage" && <path d={`M ${cx + R * 0.55} ${cy - R * 0.75} A ${R} ${R} 0 0 1 ${cx + R * 0.4} ${cy + R * 0.92} A ${R * 1.1} ${R * 1.1} 0 0 0 ${cx + R * 0.55} ${cy - R * 0.75} Z`} fill="#000" opacity={0.08} />}
+      {[-1, 1].map((s) => <ellipse key={s} cx={cx + s * R * 0.55} cy={cy + R * 0.32} rx={R * 0.16} ry={R * 0.1} fill="#E88B7A" opacity={kid ? 0.6 : 0.45} />)}
 
-      {/* Rosy cheeks (nostalgic touch) */}
-      {[-1, 1].map((s) => <ellipse key={s} cx={cx + s * R * 0.55} cy={cy + R * 0.32} rx={R * 0.16} ry={R * 0.1} fill="#E88B7A" opacity={style === "retro" ? 0.35 : 0.45} />)}
-
-      {look.beard && <Shape d={`M ${cx - R * 0.9} ${cy + R * 0.15} Q ${cx - R * 0.85} ${cy + R * 1.05} ${cx} ${cy + R * 1.05} Q ${cx + R * 0.85} ${cy + R * 1.05} ${cx + R * 0.9} ${cy + R * 0.15} Q ${cx + R * 0.55} ${cy + R * 0.5} ${cx} ${cy + R * 0.5} Q ${cx - R * 0.55} ${cy + R * 0.5} ${cx - R * 0.9} ${cy + R * 0.15} Z`} fill={look.hair} />}
-
-      {/* Gentle smile (line, not teeth) */}
-      <path d={`M ${cx - R * 0.2} ${cy + R * 0.5} Q ${cx} ${cy + R * 0.66} ${cx + R * 0.2} ${cy + R * 0.5}`} stroke={ink} strokeWidth={sw + 0.5} fill="none" strokeLinecap="round" />
-      {look.mustache && <Shape d={`M ${cx - R * 0.36} ${cy + R * 0.46} Q ${cx - R * 0.18} ${cy + R * 0.26} ${cx} ${cy + R * 0.37} Q ${cx + R * 0.18} ${cy + R * 0.26} ${cx + R * 0.36} ${cy + R * 0.46} Q ${cx} ${cy + R * 0.42} ${cx - R * 0.36} ${cy + R * 0.46} Z`} fill={look.hair} />}
-      {/* tiny nose */}
-      <path d={`M ${cx - 3} ${cy + R * 0.2} q 5 6 9 0`} stroke={ink} strokeWidth={2.2} fill="none" strokeLinecap="round" opacity={0.7} />
-
-      {/* Hair */}
-      {female ? (
+      {old && (
         <>
-          <Shape d={`M ${cx - R * 1.04} ${cy + R * 0.12} Q ${cx - R * 1.08} ${cy - R * 1.22} ${cx} ${cy - R * 1.1} Q ${cx + R * 1.08} ${cy - R * 1.22} ${cx + R * 1.04} ${cy + R * 0.12} Q ${cx + R * 0.8} ${cy - R * 0.58} ${cx + R * 0.05} ${cy - R * 0.7} Q ${cx - R * 0.8} ${cy - R * 0.58} ${cx - R * 1.04} ${cy + R * 0.12} Z`} fill={look.hair} />
-          <Shape d={circle(cx, cy - R * 1.17, R * 0.3)} fill={look.hair} />
-          <circle cx={cx} cy={cy - R * 0.36} r={R * 0.05} fill="#C8574A" />
+          <path d={`M ${cx - R * 0.3} ${cy - R * 0.42} q ${R * 0.3} ${-R * 0.08} ${R * 0.6} 0 M ${cx - R * 0.22} ${cy - R * 0.32} q ${R * 0.22} ${-R * 0.06} ${R * 0.44} 0`} stroke={ink} strokeWidth={1.8} fill="none" opacity={0.45} strokeLinecap="round" />
+          {[-1, 1].map((s) => <path key={s} d={`M ${cx + s * R * 0.42} ${cy + R * 0.42} q ${s * R * 0.06} ${R * 0.1} 0 ${R * 0.2}`} stroke={ink} strokeWidth={1.8} fill="none" opacity={0.4} />)}
         </>
-      ) : (
-        <Shape d={`M ${cx - R * 1.0} ${cy - R * 0.08} Q ${cx - R * 1.06} ${cy - R * 1.2} ${cx - R * 0.1} ${cy - R * 1.16} Q ${cx + R * 1.1} ${cy - R * 1.24} ${cx + R * 1.0} ${cy - R * 0.08} Q ${cx + R * 0.84} ${cy - R * 0.6} ${cx + R * 0.3} ${cy - R * 0.6} Q ${cx - R * 0.2} ${cy - R * 0.54} ${cx - R * 0.44} ${cy - R * 0.76} Q ${cx - R * 0.74} ${cy - R * 0.5} ${cx - R * 1.0} ${cy - R * 0.08} Z`} fill={look.hair} />
       )}
 
-      {/* Eyebrows (thin arcs) */}
-      <path d={`M ${cx - eyeDX - R * 0.14} ${eyeY - R * 0.25} q ${R * 0.14} ${-R * 0.08} ${R * 0.28} 0 M ${cx + eyeDX - R * 0.14} ${eyeY - R * 0.25} q ${R * 0.14} ${-R * 0.08} ${R * 0.28} 0`} stroke={look.hair} strokeWidth={female ? 3 : 4.5} strokeLinecap="round" fill="none" />
+      {look.beard && <Shape d={`M ${cx - R * 0.9} ${cy + R * 0.15} Q ${cx - R * 0.85} ${cy + R * 1.05} ${cx} ${cy + R * 1.05} Q ${cx + R * 0.85} ${cy + R * 1.05} ${cx + R * 0.9} ${cy + R * 0.15} Q ${cx + R * 0.55} ${cy + R * 0.5} ${cx} ${cy + R * 0.5} Q ${cx - R * 0.55} ${cy + R * 0.5} ${cx - R * 0.9} ${cy + R * 0.15} Z`} fill={look.hair} />}
+      <path d={`M ${cx - R * 0.2} ${cy + R * 0.5} Q ${cx} ${cy + R * 0.66} ${cx + R * 0.2} ${cy + R * 0.5}`} stroke={ink} strokeWidth={sw + 0.5} fill="none" strokeLinecap="round" />
+      {look.mustache && <Shape d={`M ${cx - R * 0.36} ${cy + R * 0.46} Q ${cx - R * 0.18} ${cy + R * 0.26} ${cx} ${cy + R * 0.37} Q ${cx + R * 0.18} ${cy + R * 0.26} ${cx + R * 0.36} ${cy + R * 0.46} Q ${cx} ${cy + R * 0.42} ${cx - R * 0.36} ${cy + R * 0.46} Z`} fill={look.hair} />}
+      <path d={`M ${cx - 3} ${cy + R * 0.2} q 5 6 9 0`} stroke={ink} strokeWidth={2.2} fill="none" strokeLinecap="round" opacity={0.7} />
 
-      {/* Eyes */}
+      {hairFront}
+      {female && !kid && hairStyle !== "bob" && <circle cx={cx} cy={cy - R * 0.36} r={R * 0.05} fill="#C8574A" />}
+
+      {look.headwear === "cap" && (
+        <>
+          <Shape d={`M ${cx - R * 1.0} ${cy - R * 0.25} Q ${cx - R * 1.0} ${cy - R * 1.2} ${cx} ${cy - R * 1.15} Q ${cx + R * 1.0} ${cy - R * 1.2} ${cx + R * 1.0} ${cy - R * 0.25} Z`} fill={look.headwearColor ?? palette.primary} shade />
+          <Shape d={`M ${cx - R * 0.2} ${cy - R * 0.3} L ${cx + R * 1.5} ${cy - R * 0.3} Q ${cx + R * 1.5} ${cy - R * 0.12} ${cx + R * 0.9} ${cy - R * 0.12} L ${cx - R * 0.2} ${cy - R * 0.15} Z`} fill={look.headwearColor ?? palette.primary} />
+        </>
+      )}
+      {look.headwear === "chef" && (
+        <>
+          <Shape d={rrect(cx - R * 0.8, cy - R * 0.95, R * 1.6, R * 0.45, 8)} fill="#FFFFFF" />
+          <Shape d={`M ${cx - R * 0.8} ${cy - R * 0.9} Q ${cx - R * 1.2} ${cy - R * 1.6} ${cx - R * 0.45} ${cy - R * 1.65} Q ${cx} ${cy - R * 2.15} ${cx + R * 0.45} ${cy - R * 1.65} Q ${cx + R * 1.2} ${cy - R * 1.6} ${cx + R * 0.8} ${cy - R * 0.9} Z`} fill="#FFFFFF" />
+        </>
+      )}
+
+      <path d={`M ${cx - eyeDX - R * 0.14} ${eyeY - R * 0.25} q ${R * 0.14} ${-R * 0.08} ${R * 0.28} 0 M ${cx + eyeDX - R * 0.14} ${eyeY - R * 0.25} q ${R * 0.14} ${-R * 0.08} ${R * 0.28} 0`} stroke={look.hair} strokeWidth={female ? 3 : 4.5} strokeLinecap="round" fill="none" />
       {[-1, 1].map((s) => {
         const ex = cx + s * eyeDX;
         if (style === "storybook") return <circle key={s} cx={ex} cy={eyeY} r={R * 0.065} fill={ink} />;
-        if (style === "retro")
-          return (
-            <g key={s}>
-              <circle cx={ex} cy={eyeY} r={R * 0.08} fill={ink} />
-              <circle cx={ex + 2.5} cy={eyeY - 2.5} r={R * 0.025} fill="#FFF" />
-            </g>
-          );
-        return (
-          <g key={s}>
-            <ellipse cx={ex} cy={eyeY} rx={R * 0.075} ry={R * 0.11} fill={ink} />
-            <circle cx={ex + 2.5} cy={eyeY - 4} r={R * 0.028} fill="#FFF" />
-          </g>
-        );
+        if (style === "retro") return <g key={s}><circle cx={ex} cy={eyeY} r={R * 0.08} fill={ink} /><circle cx={ex + 2.5} cy={eyeY - 2.5} r={R * 0.025} fill="#FFF" /></g>;
+        const k = kid ? 1.2 : 1;
+        return <g key={s}><ellipse cx={ex} cy={eyeY} rx={R * 0.075 * k} ry={R * 0.11 * k} fill={ink} /><circle cx={ex + 2.5} cy={eyeY - 4} r={R * 0.028 * k} fill="#FFF" /></g>;
       })}
       {female && [-1, 1].map((s) => <path key={s} d={`M ${cx + s * (eyeDX + R * 0.07)} ${eyeY - R * 0.04} l ${s * R * 0.07} ${-R * 0.05}`} stroke={ink} strokeWidth={2.2} strokeLinecap="round" />)}
+      {look.glasses && (
+        <>
+          {[-1, 1].map((s) => <circle key={s} cx={cx + s * eyeDX} cy={eyeY} r={R * 0.24} fill="#FFFFFF" fillOpacity={0.15} stroke={ink} strokeWidth={sw} />)}
+          <path d={`M ${cx - eyeDX + R * 0.24} ${eyeY} q ${eyeDX - R * 0.24} ${-R * 0.08} ${(eyeDX - R * 0.24) * 2} 0`} stroke={ink} strokeWidth={sw} fill="none" />
+        </>
+      )}
+    </g>
+  );
 
-      {look.glasses && [-1, 1].map((s) => <circle key={s} cx={cx + s * eyeDX} cy={eyeY} r={R * 0.24} fill="none" stroke={ink} strokeWidth={sw} />)}
+  return (
+    <svg viewBox="0 0 400 800" height={height} style={{ overflow: "visible", transform: flip ? "scaleX(-1)" : undefined }}>
+      <defs>
+        <pattern id={`dots-${uid}`} width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.6" fill={ink} opacity="0.22" /></pattern>
+        <linearGradient id={`shade-${uid}`} x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0.55" stopColor="#000" stopOpacity="0" />
+          <stop offset="1" stopColor="#000" stopOpacity="0.13" />
+        </linearGradient>
+      </defs>
+      <g transform={headDY ? `translate(0 ${headDY})` : undefined}>{hairBack}</g>
+      {body}
+      {head}
     </svg>
   );
 };
