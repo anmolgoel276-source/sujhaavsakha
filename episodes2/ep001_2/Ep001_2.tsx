@@ -245,7 +245,7 @@ const S6Priya: React.FC<{ from: number }> = ({ from }) => {
 const S7Change: React.FC<{ from: number }> = ({ from }) => {
   const f = useCurrentFrame();
   const L = (t: number) => t - from;
-  const tNahi = L(find(4, "nahi")), t1 = L(find(4, "pehli")), t2 = L(find(4, "doosri")), t3 = L(find(4, "teesri")), tDaam = L(find(4, "daam")), tBees = L(find(4, "bees"));
+  const tNahi = L(find(4, "nahi")), t1 = L(find(4, "pehli")), t2 = L(find(4, "doosri")), t3 = L(find(4, "teesri")), tDaam = L(find(4, "daam")), tBees = L(find(4, "bees")) - 10; // ₹20 lands at the start of the pause before "bees"
   const signNew = f >= t1 + 6;
   const flip = interpolate(f, [t1, t1 + 6, t1 + 12], [1, 0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const morph = ease(f, t2, t2 + 12);
@@ -278,7 +278,7 @@ const S7Change: React.FC<{ from: number }> = ({ from }) => {
           <div style={{ position: "absolute", left: -10, top: "48%", height: 12, borderRadius: 6, background: "#D7263D", width: `${ease(f, tDaam, tDaam + 8) * 115}%`, transform: "rotate(-12deg)" }} />
         </div>
       </At>
-      <At x={590} y={1160} style={{ transform: `scale(${pop(f, tBees - 4, 8)}) rotate(5deg)`, opacity: f >= tBees - 4 ? 1 : 0 }}>
+      <At x={590} y={1160} style={{ transform: `scale(${pop(f, tBees, 8)}) rotate(5deg)`, opacity: f >= tBees ? 1 : 0 }}>
         <Stamp2 text="₹20 ✨" color={P.primary} size={96} rotate={0} />
       </At>
       {badge("1", "Naam", t1, 1235)}
@@ -288,7 +288,7 @@ const S7Change: React.FC<{ from: number }> = ({ from }) => {
       <Sfx at={t1} name="whoosh2" vol={0.6} />
       <Sfx at={t2} name="whoosh2" vol={0.6} />
       <Sfx at={t3} name="whoosh2" vol={0.6} />
-      <Sfx at={tBees - 4} name="ching2" vol={0.5} />
+      <Sfx at={tBees} name="ching2" vol={0.5} />
     </Scene>
   );
 };
@@ -494,7 +494,7 @@ export const Ep001_2: React.FC = () => {
     paraStart(3),
     paraStart(4),
     paraStart(5) + 26, // hold the price scene so "₹20" is seen before the result scene
-    paraStart(6) + 16,
+    paraStart(6),
     find(6, "grahak", 1),
     find(6, "research"),
     paraStart(7),
