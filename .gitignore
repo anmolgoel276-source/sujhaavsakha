@@ -1,0 +1,4 @@
+node_modules/
+renders2/*
+!renders2/.gitkeep
+whisper2/

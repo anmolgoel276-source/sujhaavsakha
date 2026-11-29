@@ -1,0 +1,7 @@
+# LESSONS2 — sujhaavsakha
+
+Read this file before starting any new episode. Add one line each time we fix a mistake.
+Format: `- YYYY-MM-DD — what went wrong → what to do instead`
+
+- 2026-11-29 — Whisper model download failed (blocked server us.gcp.cdn.hf.co) → download it with curl from huggingface.co into whisper2/, then re-run `npm run whisper:install`.
+- 2026-11-29 — Remotion couldn't find a browser in the cloud container → remotion.config.ts uses /opt/pw-browsers/chromium when it exists.
