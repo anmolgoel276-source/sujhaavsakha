@@ -56,6 +56,18 @@
 - Captions: word-by-word, timed with Whisper, big and readable on a phone.
 - Safe zones: keep text out of the top ~220 px and bottom ~380 px (Instagram UI covers them).
 
+## Script rules (every episode)
+- **Language:** Hinglish that is mostly Hindi (~80% Hindi words: grahak, dukaan, saamaan, kamai, daam). English only where people really say it (cafe, photo, Instagram, packing). Concept names may stay in English but always get a Hindi meaning (e.g. Expectation Effect — "ummeed ka asar").
+- **Voiceover file:** Devanagari version for ElevenLabs + Roman version for captions, in `audio2/epNNN_2_vo.txt`.
+- **1 · Hook = the real problem (first 5–12 s):** a pain the viewer actually feels, said to them directly ("Aapka saamaan achha hai… phir bhi grahak…?"), then name the real cause + promise the answer. No gimmicks or random stats.
+- **2 · Story — pehle:** who the owner is, what's good about the business, what's going wrong, real numbers (₹/din, cups, customers), and a moment of tension (competitor, loss, a question in the owner's mind).
+- **3 · Story — badlaav:** what exactly changed (numbered), what did NOT change, cost of the change, and the result with numbers.
+- **4 · Concept:** name → simple Hindi meaning → *why* it works (how the customer's mind thinks) → one real piece of evidence (cite the study in the storyboard).
+- **5 · Solution:** 3 (max 4) steps any small business can do this week, with low cost; always one honesty line (jo bolo/likho, woh sach ho).
+- **6 · CTA:** a question the viewer can answer in comments + follow.
+- Numbers are example figures unless the user gives real ones; mark them "example" in the storyboard. Never invent statistics like "90% dukaandaar".
+- Length 90–110 s (≈250–330 words).
+
 ## Episode workflow
 1. Read LESSONS2.md.
 2. Script + storyboard → /storyboards2/epNNN2.md
