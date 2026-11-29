@@ -38,7 +38,14 @@
 - **Character look:** perfectly round faces, THIN outlines (never thick/bold), nostalgic feel (rosy cheeks, gentle smiles, soft ink colour instead of pure black, light paper grain). Rejected: flat no-outline, bold thick-outline, doodle-offset styles.
 - **Colours:** light backgrounds + a bit vibrant/cheerful accents, still eye-soothing. No dark backgrounds, no pure black text. Rejected: dark teal/indigo/deep green sets, and the too-muted pastel sets (Sandal & Sage, Powder Blue Chai, Rose Mitti).
 - **Chosen character style: C · "90s TV Cartoon"** — `Person2 style="vintage"`: plum-grey thin ink, oval shiny eyes, soft side shadows, rosy cheeks.
-- Final palette: _pending choice (see storyboards2/options2/colour-options2.png)_. Fonts, background style, music/SFX mood: _TBD_.
+- **Palettes: all 4 kept, chosen by business category** (code: `paletteFor2(category)` in `src2/palettes2.ts`):
+  | Palette | Category | Examples |
+  |---|---|---|
+  | 1 · Mango Lassi | food | chai stall, restaurant, sweet shop, juice centre |
+  | 2 · Holi Pastel | lifestyle | salon, boutique, gift shop, tailor |
+  | 3 · Nimbu Pani | retail | cycle shop, book store, kirana, stationery |
+  | 4 · Aasmaan | services | car wash, furniture showroom, mobile repair, gym |
+- Brand stays consistent across palettes: same character style, caption style, font and layout in every episode. Fonts, background style, music/SFX mood: _TBD_.
 - Captions: word-by-word, timed with Whisper, big and readable on a phone.
 - Safe zones: keep text out of the top ~220 px and bottom ~380 px (Instagram UI covers them).
 
