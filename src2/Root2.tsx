@@ -13,7 +13,7 @@ const Test2: React.FC = () => (
 export const Root2: React.FC = () => (
   <>
     <Composition id="Test2" component={Test2} durationInFrames={FPS2 * 2} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
-    <Still id="StyleOptions2" component={StyleOptions2} width={1800} height={1380} />
+    <Still id="StyleOptions2" component={StyleOptions2} width={1800} height={1110} />
     <Still id="PaletteOptions2" component={PaletteOptions2} width={2160} height={1500} />
   </>
 );

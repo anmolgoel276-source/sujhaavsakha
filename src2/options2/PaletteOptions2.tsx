@@ -1,6 +1,6 @@
 // Three mock reel frames, one per candidate palette.
 import { AbsoluteFill } from "remotion";
-import { Sakha2 } from "../../characters2/Sakha2";
+import { Person2, CHAIWALA2 } from "../../characters2/Person2";
 import { PALETTES2, Palette2 } from "../palettes2";
 
 const ReelMock: React.FC<{ p: Palette2 }> = ({ p }) => (
@@ -11,7 +11,9 @@ const ReelMock: React.FC<{ p: Palette2 }> = ({ p }) => (
       Ye chai wala roz <span style={{ color: p.bg, background: p.highlight, padding: "0 18px", borderRadius: 18 }}>₹800</span> gawa raha hai!
     </div>
     <div style={{ position: "absolute", top: 620, right: 90, background: p.accent, color: "#FFFFFF", fontSize: 54, fontWeight: 800, padding: "22px 34px", borderRadius: 999 }}>Kyun? 🤔</div>
-    <div style={{ position: "absolute", bottom: 330, left: 120 }}><Sakha2 style="flat" palette={p} height={1000} /></div>
+    {/* Sakha speaks only as a voice: shown as a small label on captions */}
+    <div style={{ position: "absolute", top: 150, left: 70, color: p.highlight, fontSize: 40, fontWeight: 700 }}>🎙️ Sakha</div>
+    <div style={{ position: "absolute", bottom: 330, left: 120 }}><Person2 style="flat" palette={p} look={CHAIWALA2(p)} height={1000} /></div>
   </div>
 );
 

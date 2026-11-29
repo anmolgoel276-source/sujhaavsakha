@@ -30,9 +30,9 @@
 - _TBD (owner's name, contact for collaborations, product ideas)._
 
 ## Characters (files live in /characters2)
-- **Sakha (main guide, male):** Explains every episode from start to finish. Voice: warm, natural, human-sounding male Hindi/Hinglish voice. Look (draft): round glasses, short black hair, neat beard, kurta-shirt + Nehru jacket, carries a notebook, points while explaining. Code: `characters2/Sakha2.tsx`. Final style + colours: _pending choice (see storyboards2/options2/)_.
+- **Sakha (main guide, male) — VOICE ONLY, never shown on screen.** Explains every episode from start to finish. Voice: warm, natural, human-sounding male Hindi/Hinglish voice, like a friendly elder brother / business dost. On screen he appears only through captions (optional small "🎙️ Sakha" label).
 - **Business owner (new every episode):** Male or female. Clothes, props and personality match their business (e.g. chai wala: vest/gamcha, kettle; salon owner: apron, scissors; furniture showroom: formal shirt; car wash: rubber boots, hose).
-- All characters use the same simple cartoon style as Sakha.
+- All on-screen characters share one simple cartoon style. Code: `characters2/Person2.tsx`. Final style + colours: _pending choice (see storyboards2/options2/)_.
 
 ## Style rules
 - _TBD — colours, fonts, caption style, background style, music/SFX mood._
