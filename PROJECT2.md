@@ -36,7 +36,7 @@
 - **Use in every reel:**
   1. Watermark: small pill (icon + name) top-left at y≈230, whole reel (`Watermark2` in `brand2/Outro2.tsx`). Keep scene titles clear of it.
   2. End card: 3-second animated outro (`Outro2`, 96 frames) after the CTA — icon pops, name slides in, tagline, "Follow karo".
-  3. Reel cover: lockup at top + 1-line hook + "Ep N · title" pill over the episode's scene (`Cover2` in `brand2/BrandUsage2.tsx`), keep text inside the middle 1080×1440 so the profile grid crop shows it.
+  3. Reel cover (`brand2/CoverTemplate2.tsx`, one `COVER_EPNNN` entry per episode → `brand2/cover-epNNN_2.png`): cream background with soft mango sun-rays → logo lockup at top → 3-line hook from the episode's first 3 seconds (last line = the hard number, big coral with plum outline) → main character in a teal circle with the matching mood → plum episode pill "EP NN · title". All key content inside the middle 1080×1440 (profile-grid crop). Same layout idea as hisaabdidi, but sujhaavsakha colours only (never hisaabdidi's dark green/yellow).
 - Rejected options (kept for reference): A · Kulhad Bulb, C · Vintage Stamp.
 
 ## Characters (files live in /characters2)
