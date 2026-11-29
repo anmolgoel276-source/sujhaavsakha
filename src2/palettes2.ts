@@ -1,11 +1,18 @@
-// Candidate colour palettes for sujhaavsakha (pick one, then delete the others).
+// Candidate colour palettes for sujhaavsakha: light, soft, eye-soothing.
+// (Pick one, then delete the others.)
 export type Palette2 = {
-  name: string; bg: string; bgSoft: string; primary: string; accent: string;
-  highlight: string; text: string; dark: string;
+  name: string;
+  bg: string;        // main background (light)
+  bgSoft: string;    // floor / cards
+  primary: string;   // main clothing / shapes
+  accent: string;    // secondary clothing / bubbles
+  highlight: string; // caption highlight / small details
+  text: string;      // caption text (soft dark, never pure black)
+  dark: string;      // deepest tone
 };
 
 export const PALETTES2: Record<"P1" | "P2" | "P3", Palette2> = {
-  P1: { name: "Chai Teal", bg: "#0F3D3E", bgSoft: "#FFF6E5", primary: "#1F7A7A", accent: "#D9653B", highlight: "#F2C14E", text: "#FFF6E5", dark: "#1A1A1A" },
-  P2: { name: "Indigo Bazaar", bg: "#25275F", bgSoft: "#F4F1FF", primary: "#3D5AFE", accent: "#FF9F1C", highlight: "#2EC4B6", text: "#FDFFFC", dark: "#15162E" },
-  P3: { name: "Hara Paisa", bg: "#1B4332", bgSoft: "#F8F1E5", primary: "#2D6A4F", accent: "#FF6B6B", highlight: "#B7E4C7", text: "#F8F1E5", dark: "#102A1F" },
+  P1: { name: "Sandal & Sage", bg: "#F4EDE1", bgSoft: "#E6DCC8", primary: "#A8C3A0", accent: "#E8B4A0", highlight: "#F3D88E", text: "#4A4036", dark: "#3A322A" },
+  P2: { name: "Powder Blue Chai", bg: "#E9F1F2", bgSoft: "#D3E2E6", primary: "#9DBAD5", accent: "#F2C6A0", highlight: "#F6E3A1", text: "#3E4A57", dark: "#2F3945" },
+  P3: { name: "Rose Mitti", bg: "#F7ECE8", bgSoft: "#EBD8D0", primary: "#D9A5A0", accent: "#9FB8AD", highlight: "#EED9A4", text: "#5A4540", dark: "#45332F" },
 };
