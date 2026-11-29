@@ -29,6 +29,10 @@
 ## Owner / business details
 - _TBD (owner's name, contact for collaborations, product ideas)._
 
+## Brand logo (files in /brand2)
+- Options A · Kulhad Bulb, B · Advice Bubble, C · Vintage Stamp (`brand2/Logo2.tsx`, sheet `brand2/logo-options2.png`, profile pictures `brand2/logo-dp-*.png`). Chosen: _pending_.
+- Wordmark: "sujhaav" (plum) + "sakha" (coral) in Baloo 2, Hindi "सुझाव सखा" + tagline "BUSINESS KA DOST" (`brand2/logo-wordmark2.png`).
+
 ## Characters (files live in /characters2)
 - **Sakha (main guide, male) — VOICE ONLY, never shown on screen.** Explains every episode from start to finish. Voice: warm, natural, human-sounding male Hindi/Hinglish voice, like a friendly elder brother / business dost. Voice is generated with **ElevenLabs** (AI). On screen he appears only through captions — **no "Sakha" label or icon**.
 - **Business owner (new every episode):** Male or female. Clothes, props and personality match their business (e.g. chai wala: vest/gamcha, kettle; salon owner: apron, scissors; furniture showroom: formal shirt; car wash: rubber boots, hose).
