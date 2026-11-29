@@ -1,17 +1,17 @@
-EPISODE 1 — VOICEOVER FOR ELEVENLABS (Sakha) — v4
+EPISODE 1 — VOICEOVER FOR ELEVENLABS (Sakha) — v5
 Paste the DEVANAGARI version into ElevenLabs (Hindi pronunciation is more natural).
 The ROMAN version is what the on-screen captions will show.
 Blank lines = natural pause between parts.
 
 ========== DEVANAGARI (paste this) ==========
 
-बारह साल से चाय बेच रहा है रमेश... और मुनाफ़ा? रोज़ का सिर्फ़ तीन सौ रुपया।
+बारह साल से चाय बेच रहा है रमेश... और मुनाफ़ा? सिर्फ़ तीन सौ रुपये रोज़! वजह — एक छोटी सी ग़लती... जो शायद आप भी कर रहे हो।
 
 सुबह पाँच से रात दस बजे तक, रमेश भट्टी के सामने खड़ा रहता है। उसकी अदरक-इलायची वाली चाय एकदम बढ़िया है। पर दुकान पे बस एक पुराना बोर्ड — "चाय, दस रुपये"। काँच का गिलास। लोग आते, जल्दी से पीते, और चले जाते। दिन के सौ कप — हज़ार रुपये। दूध, पत्ती, चीनी, गैस का ख़र्चा निकालो, तो बचते सिर्फ़ तीन सौ।
 
 फिर सामने एक नया कैफ़े खुला। वहाँ चाय साठ रुपये की — फिर भी लंबी लाइन। रमेश परेशान — "मेरी चाय सस्ती भी है, स्वाद में भी कम नहीं। फिर लोग वहाँ क्यों जा रहे हैं?"
 
-एक दिन उसकी पुरानी ग्राहक प्रिया, जो मार्केटिंग का काम करती है, बोली — "भैया, आपकी चाय उस कैफ़े से अच्छी है। पर आप इसे आम चाय की तरह बेचते हो। लोग सिर्फ़ चाय के नहीं, ख़ास अनुभव के पैसे देते हैं।"
+एक दिन उसकी पुरानी ग्राहक प्रिया, जो मार्केटिंग का काम करती है, बोली — "भैया, आपकी चाय उस कैफ़े से अच्छी है। पर आप इसे आम चाय की तरह बेचते हो। लोग सिर्फ़ चाय के नहीं, ख़ास अनुभव के पैसे देते हैं।" यही थी रमेश की ग़लती।
 
 रमेश ने चाय बनाने का तरीक़ा नहीं बदला। सिर्फ़ तीन चीज़ें बदलीं। पहली — चाय को नाम दिया: "रमेश स्पेशल मसाला कुल्हड़ चाय"। दूसरी — गिलास की जगह मिट्टी का कुल्हड़, सिर्फ़ तीन रुपये का। तीसरी — नया बोर्ड: "अदरक, इलायची, दालचीनी, काली मिर्च — घर का ख़ास मसाला"। और दाम किया बीस रुपये।
 
@@ -25,13 +25,13 @@ Blank lines = natural pause between parts.
 
 ========== ROMAN (captions) ==========
 
-Baarah saal se chai bech raha hai Ramesh... aur munafa? Roz ka sirf teen sau rupaya.
+Baarah saal se chai bech raha hai Ramesh... aur munafa? Sirf teen sau rupaye roz! Wajah — ek chhoti si galti... jo shayad aap bhi kar rahe ho.
 
 Subah paanch se raat das baje tak, Ramesh bhatti ke saamne khada rehta hai. Uski adrak-elaichi wali chai ekdum badhiya hai. Par dukaan pe bas ek purana board — "Chai, das rupaye". Kaanch ka gilaas. Log aate, jaldi se peete, aur chale jaate. Din ke sau cup — hazaar rupaye. Doodh, patti, cheeni, gas ka kharcha nikaalo, toh bachte sirf teen sau.
 
 Phir saamne ek naya cafe khula. Wahan chai saath rupaye ki — phir bhi lambi line. Ramesh pareshaan — "Meri chai sasti bhi hai, swaad mein bhi kam nahi. Phir log wahan kyun ja rahe hain?"
 
-Ek din uski purani grahak Priya, jo marketing ka kaam karti hai, boli — "Bhaiya, aapki chai us cafe se achhi hai. Par aap ise aam chai ki tarah bechte ho. Log sirf chai ke nahi, khaas anubhav ke paise dete hain."
+Ek din uski purani grahak Priya, jo marketing ka kaam karti hai, boli — "Bhaiya, aapki chai us cafe se achhi hai. Par aap ise aam chai ki tarah bechte ho. Log sirf chai ke nahi, khaas anubhav ke paise dete hain." Yahi thi Ramesh ki galti.
 
 Ramesh ne chai banane ka tareeka nahi badla. Sirf teen cheezein badli. Pehli — chai ko naam diya: "Ramesh Special Masala Kulhad Chai". Doosri — gilaas ki jagah mitti ka kulhad, sirf teen rupaye ka. Teesri — naya board: "Adrak, elaichi, dalchini, kali mirch — ghar ka khaas masala". Aur daam kiya bees rupaye.
 
