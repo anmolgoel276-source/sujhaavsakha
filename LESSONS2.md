@@ -7,3 +7,4 @@ Format: `- YYYY-MM-DD — what went wrong → what to do instead`
 - 2026-11-29 — Remotion couldn't find a browser in the cloud container → remotion.config.ts uses /opt/pw-browsers/chromium when it exists.
 - 2026-11-29 — Tilak was added to several characters by default → tilak is NOT a default; use it only when the user asks or the story needs it.
 - 2026-11-29 — Ep1 script v1 rejected: gimmicky hook, problem not explained at the start, story/concept unclear, too much English → follow "Script rules" in PROJECT2.md (real problem first, clear pehle → badlaav story, concept with Hindi meaning + why, 3 steps, mostly Hindi).
+- 2026-11-29 — Ep1 script v2 rejected: opened with a general question to the viewer, not the character's pain → first 3 s = main character + specific pain + hard number (e.g. "12 saal se chai bech raha hai Ramesh… munafa sirf ₹300 roz"), then straight into the story.

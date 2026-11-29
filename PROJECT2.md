@@ -59,8 +59,8 @@
 ## Script rules (every episode)
 - **Language:** Hinglish that is mostly Hindi (~80% Hindi words: grahak, dukaan, saamaan, kamai, daam). English only where people really say it (cafe, photo, Instagram, packing). Concept names may stay in English but always get a Hindi meaning (e.g. Expectation Effect — "ummeed ka asar").
 - **Voiceover file:** Devanagari version for ElevenLabs + Roman version for captions, in `audio2/epNNN_2_vo.txt`.
-- **1 · Hook = the real problem (first 5–12 s):** a pain the viewer actually feels, said to them directly ("Aapka saamaan achha hai… phir bhi grahak…?"), then name the real cause + promise the answer. No gimmicks or random stats.
-- **2 · Story — pehle:** who the owner is, what's good about the business, what's going wrong, real numbers (₹/din, cups, customers), and a moment of tension (competitor, loss, a question in the owner's mind).
+- **1 · Hook (first 3 seconds):** open on the main character's specific pain with a hard number, so scrollers stop. Pattern: *"[X saal] se [kaam] kar raha hai [Naam]... aur munafa? Roz ka sirf ₹[Y]."* Big number on screen + strong sound hit. No intro, no general questions to the viewer, no gimmicks.
+- **2 · Story — pehle:** the owner's daily struggle, what's good about the business, what's going wrong, the maths behind the low profit (bikri − kharcha = munafa), then tension (competitor, loss, a question in the owner's mind) and a turning point (a customer/character gives the insight).
 - **3 · Story — badlaav:** what exactly changed (numbered), what did NOT change, cost of the change, and the result with numbers.
 - **4 · Concept:** name → simple Hindi meaning → *why* it works (how the customer's mind thinks) → one real piece of evidence (cite the study in the storyboard).
 - **5 · Solution:** 3 (max 4) steps any small business can do this week, with low cost; always one honesty line (jo bolo/likho, woh sach ho).
