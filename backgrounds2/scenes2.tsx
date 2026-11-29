@@ -127,16 +127,10 @@ export const SignBoard2: React.FC<{ text: string; fill: string; x?: number; y?: 
 };
 
 // ---------- 1. CHAI STALL (food) ----------
-export const ChaiStall2: React.FC<SceneProps> = ({ p, sign = "Ramesh Chai" }) => (
-  <Storybook2 id="chai" bg={p.bg} light={p.highlight}
-    far={<><circle cx={860} cy={280} r={110} fill={p.highlight} opacity={0.8} /><Buildings p={p} /><StringLights p={p} /></>}
-    near={<>
-      <rect y={1380} width={W} height={540} fill="#EBDCC4" /><rect y={1380} width={W} height={18} fill="#D6C3A5" />
-      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={40 + i * 220} y={1700} width={140} height={14} rx={7} fill="#FFFFFF" opacity={0.7} />)}
-      <Box x={150} y={720} w={26} h={700} fill="#9C6B45" /><Box x={904} y={720} w={26} h={700} fill="#9C6B45" />
-      {Array.from({ length: 9 }).map((_, i) => <path key={i} d={`M ${100 + i * 98} 700 h 98 v 70 q -49 56 -98 0 Z`} fill={i % 2 ? "#FFFDF6" : p.accent} stroke={INK2} strokeWidth={3} />)}
-      <Box x={96} y={680} w={888} h={30} rx={8} fill={p.accent} />
-      <SignBoard2 text={sign} fill={p.primary} />
+// layer: "all" = full scene; "back" = everything behind the owner; "front" = counter only (transparent), drawn over the owner.
+export const ChaiStall2: React.FC<SceneProps & { layer?: "all" | "back" | "front" }> = ({ p, sign = "Ramesh Chai", layer = "all" }) => {
+  const counter = (
+    <>
       <Box x={170} y={1080} w={740} h={40} rx={10} fill="#B07A4F" /><Box x={190} y={1120} w={700} h={290} fill="#C98F5E" />
       {[1, 2, 3, 4].map((i) => <path key={i} d={`M ${190 + i * 140} 1120 v 290`} stroke={INK2} strokeWidth={2} opacity={0.35} />)}
       {[0, 1, 2].map((i) => (
@@ -150,10 +144,28 @@ export const ChaiStall2: React.FC<SceneProps> = ({ p, sign = "Ramesh Chai" }) =>
       <path d="M 640 1030 L 650 950 L 750 950 L 760 1030 Z" fill="#D5D3CF" stroke={INK2} strokeWidth={3} />
       {[0, 1, 2].map((i) => <path key={i} d={`M ${670 + i * 30} 930 q 12 -24 0 -48`} stroke={INK2} strokeWidth={3} opacity={0.4} fill="none" />)}
       {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${805 + (i % 2) * 40} ${1080 - Math.floor(i / 2) * 46} l 6 -40 h 26 l 6 40 Z`} fill="#FFFDF6" stroke={INK2} strokeWidth={2} />)}
-      <Box x={40} y={1500} w={300} h={34} rx={10} fill="#B07A4F" /><Box x={60} y={1534} w={20} h={90} fill="#9C6B45" /><Box x={300} y={1534} w={20} h={90} fill="#9C6B45" />
-    </>}
-  />
-);
+      {/* soft shade on the counter front so it reads as "in front" */}
+      <rect x={190} y={1120} width={700} height={290} fill="#000" opacity={0.06} />
+    </>
+  );
+  if (layer === "front") {
+    return <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ display: "block" }}>{counter}</svg>;
+  }
+  return (
+    <Storybook2 id={`chai-${layer}`} bg={p.bg} light={p.highlight}
+      far={<><circle cx={860} cy={280} r={110} fill={p.highlight} opacity={0.8} /><Buildings p={p} /><StringLights p={p} /></>}
+      near={<>
+        <rect y={1380} width={W} height={540} fill="#EBDCC4" /><rect y={1380} width={W} height={18} fill="#D6C3A5" />
+        {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={40 + i * 220} y={1760} width={140} height={14} rx={7} fill="#FFFFFF" opacity={0.7} />)}
+        <Box x={150} y={720} w={26} h={700} fill="#9C6B45" /><Box x={904} y={720} w={26} h={700} fill="#9C6B45" />
+        {Array.from({ length: 9 }).map((_, i) => <path key={i} d={`M ${100 + i * 98} 700 h 98 v 70 q -49 56 -98 0 Z`} fill={i % 2 ? "#FFFDF6" : p.accent} stroke={INK2} strokeWidth={3} />)}
+        <Box x={96} y={680} w={888} h={30} rx={8} fill={p.accent} />
+        <SignBoard2 text={sign} fill={p.primary} />
+        {layer === "all" && counter}
+      </>}
+    />
+  );
+};
 
 // ---------- 2. SALON (lifestyle) ----------
 export const Salon2: React.FC<SceneProps> = ({ p }) => (
