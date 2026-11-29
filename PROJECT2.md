@@ -32,12 +32,13 @@
 ## Characters (files live in /characters2)
 - **Sakha (main guide, male) — VOICE ONLY, never shown on screen.** Explains every episode from start to finish. Voice: warm, natural, human-sounding male Hindi/Hinglish voice, like a friendly elder brother / business dost. Voice is generated with **ElevenLabs** (AI). On screen he appears only through captions — **no "Sakha" label or icon**.
 - **Business owner (new every episode):** Male or female. Clothes, props and personality match their business (e.g. chai wala: vest/gamcha, kettle; salon owner: apron, scissors; furniture showroom: formal shirt; car wash: rubber boots, hose).
-- All on-screen characters share one simple cartoon style. Code: `characters2/Person2.tsx`. Final style + colours: _pending choice (see storyboards2/options2/)_.
+- All on-screen characters share one simple cartoon style. Code: `characters2/Person2.tsx`. Style: C (`style="vintage"`).
 
 ## Style rules
 - **Character look:** perfectly round faces, THIN outlines (never thick/bold), nostalgic feel (rosy cheeks, gentle smiles, soft ink colour instead of pure black, light paper grain). Rejected: flat no-outline, bold thick-outline, doodle-offset styles.
-- **Colours:** light, soft, eye-soothing shades only. No dark/saturated backgrounds, no pure black text. Rejected: dark teal, indigo, deep green palettes.
-- Final variation + palette: _pending choice (see storyboards2/options2/)_. Fonts, background style, music/SFX mood: _TBD_.
+- **Colours:** light backgrounds + a bit vibrant/cheerful accents, still eye-soothing. No dark backgrounds, no pure black text. Rejected: dark teal/indigo/deep green sets, and the too-muted pastel sets (Sandal & Sage, Powder Blue Chai, Rose Mitti).
+- **Chosen character style: C · "90s TV Cartoon"** — `Person2 style="vintage"`: plum-grey thin ink, oval shiny eyes, soft side shadows, rosy cheeks.
+- Final palette: _pending choice (see storyboards2/options2/colour-options2.png)_. Fonts, background style, music/SFX mood: _TBD_.
 - Captions: word-by-word, timed with Whisper, big and readable on a phone.
 - Safe zones: keep text out of the top ~220 px and bottom ~380 px (Instagram UI covers them).
 
