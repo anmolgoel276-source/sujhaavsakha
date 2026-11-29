@@ -100,10 +100,10 @@ const S1Hook: React.FC = () => {
   const tSaal = find(0, "baarah"), tTeen = find(0, "teen");
   return (
     <Scene>
-      <AbsoluteFill style={{ transform: `scale(${zoom})`, transformOrigin: "50% 60%" }}>
-        <ChaiStall2 p={P} sign={OLD_SIGN} />
+      <ChaiStall2 p={P} sign={OLD_SIGN} />
+      <div style={{ position: "absolute", inset: 0, transform: `scale(${zoom})`, transformOrigin: "50% 75%" }}>
         <Who id="chaiwala" x={300} mood="sad" seed={1} />
-      </AbsoluteFill>
+      </div>
       <AbsoluteFill style={{ background: "rgba(40,30,50,0.25)", opacity: fade(f, tTeen - 4, 6) }} />
       <Title at={tSaal} y={170} size={92}>12 saal se chai…</Title>
       <Center y={300} scale={pop(f, tTeen, 9) * 1.0} opacity={pop(f, tTeen, 9)}>
@@ -164,8 +164,8 @@ const S4Maths: React.FC<{ from: number }> = ({ from }) => {
   const items: [string, number][] = [["🥛 Doodh", tDoodh], ["🍃 Patti", tPatti], ["🍬 Cheeni", tCheeni], ["🔥 Gas", tGas]];
   return (
     <Scene>
-      <div style={{ position: "absolute", inset: 0, filter: "blur(6px)", transform: "scale(1.05)" }}><ChaiStall2 p={P} sign={OLD_SIGN} /></div>
-      <AbsoluteFill style={{ background: "rgba(255,248,230,0.35)" }} />
+      <ChaiStall2 p={P} sign={OLD_SIGN} />
+      <AbsoluteFill style={{ background: "rgba(255,248,230,0.55)" }} />
       <Who id="chaiwala" x={560} bottom={520} h={620} mood="sad" seed={1} />
       <At x={90} y={200} style={{ width: 900 }}>
         <Card2 palette={P} style={{ transform: `translateY(${(1 - pop(f, 0)) * 80}px)` }}>
@@ -265,11 +265,8 @@ const S7Change: React.FC<{ from: number }> = ({ from }) => {
   );
   return (
     <Scene>
-      <div style={{ position: "absolute", inset: 0 }}>
-        <div style={{ position: "absolute", inset: 0, transformOrigin: "540px 590px", transform: `scaleY(${f >= t1 && f < t1 + 12 ? flip : 1})` }}>
-          <ChaiStall2 p={P} sign={signNew ? NEW_SIGN : OLD_SIGN} />
-        </div>
-      </div>
+      <ChaiStall2 p={P} sign={signNew ? NEW_SIGN : OLD_SIGN} />
+      <div style={{ position: "absolute", left: 230, top: 470, width: 620, height: 250, borderRadius: 30, background: "#FFFDF6", opacity: 1 - flip }} />
       <Who id="chaiwala" x={110} mood={f >= t1 ? "excited" : "happy"} seed={1} />
       {/* recipe unchanged */}
       {f < t1 && <At x={560} y={760} style={{ transform: `scale(${pop(f, tNahi)}) rotate(4deg)` }}><Card2 palette={P} style={{ fontSize: 52, fontWeight: 800, padding: "18px 30px" }}>📜 Recipe: <span style={{ color: P.primary }}>WAHI ✔</span></Card2></At>}
@@ -484,8 +481,8 @@ const S14CTA: React.FC<{ from: number }> = ({ from }) => {
       <At x={120} y={250} style={{ transform: `scale(${pop(f, 0)})` }}>
         <Bubble2 palette={P} tail="left" style={{ maxWidth: 840 }}>Aapki dukaan ki kaun si cheez ko <span style={{ color: P.accent }}>nayi pehchaan</span> chahiye?</Bubble2>
       </At>
-      <At x={60} y={1150} style={{ transform: `scale(${pop(f, tComment)}) translateY(${bob(f, 8, 0.25)}px)` }}><Pill2 bg={P.highlight} color={P.text} size={56}>💬 Comment karo</Pill2></At>
-      <At x={430} y={1240} style={{ transform: `scale(${pop(f, tFollow)})`, opacity: pop(f, tFollow) }}><Pill2 bg={P.primary} color="#FFFFFF" size={56}>➕ Follow · Sujhaav Sakha</Pill2></At>
+      <At x={60} y={1135} style={{ transform: `scale(${pop(f, tComment)}) translateY(${bob(f, 8, 0.25)}px)` }}><Pill2 bg={P.highlight} color={P.text} size={56}>💬 Comment karo</Pill2></At>
+      <Center y={1245} scale={pop(f, tFollow)} opacity={pop(f, tFollow)}><Pill2 bg={P.primary} color="#FFFFFF" size={56}>➕ Follow · Sujhaav Sakha</Pill2></Center>
       <Sfx at={tComment} name="pop2" vol={0.5} />
       <Sfx at={tFollow} name="ching2" vol={0.5} />
     </Scene>
