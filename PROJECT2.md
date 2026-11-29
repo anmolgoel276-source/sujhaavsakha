@@ -6,18 +6,35 @@
 - **Name:** sujhaavsakha (Instagram)
 - **Topic:** Short animated reels about what businesses get wrong, and what they can change to get more revenue, more customers walking in, and lower costs.
 - **Format:** Vertical reel, 1080 × 1920, 30 fps. Composition IDs end in `2` (e.g. `Ep001_2`).
-- **Language:** _TBD (Hindi / Hinglish / English?)_
-- **Target viewer:** _TBD (e.g. small shop owners, restaurants, salons, D2C brands)_
-- **Typical length:** _TBD (e.g. 30–60 s)_
+- **Language:** Mostly Hindi / Hinglish. On-screen text in simple Hinglish (Roman script) so it reads fast; key numbers in digits (₹, %).
+- **Target viewer:** Small business owners in India and people planning to start one. Age 20–45 (core 25–40).
+- **Typical length:** 60–120 s. Aim for ~75–90 s unless the story needs more.
+- **Businesses we cover:** Chai stall, car wash, furniture showroom, restaurant, salon, cycle shop, book store, and more local small businesses.
+
+## Goals (in order)
+1. Build followers.
+2. Get collaborations with businesses/brands.
+3. Get paid advertisements.
+4. Later: launch our own product and sell it through the channel.
+
+## Episode structure (every reel)
+1. **Hook (0–3 s):** A shocking line or visible loss, e.g. "Ye chai wala roz ₹800 gawa raha hai…"
+2. **Problem (≈10–20 s):** What the business is doing wrong, shown in action.
+3. **Story (≈20–40 s):** Mini story of the owner + customers and the impact (lost money, fewer customers, higher cost).
+4. **Concept (≈15–25 s):** The simple business idea behind the fix (e.g. upselling, queue time, display).
+5. **Solution (≈15–25 s):** Step-by-step fix + before/after numbers.
+6. **CTA (last 3–5 s):** Follow / comment your business type / share with a shop owner.
+- Show a small re-hook every ~20 s (new visual, number pop, or question) so people don't swipe away.
 
 ## Owner / business details
-- _TBD — to be filled from your prompts._
+- _TBD (owner's name, contact for collaborations, product ideas)._
 
 ## Characters (files live in /characters2)
 - _TBD — no characters designed yet._
 
 ## Style rules
 - _TBD — colours, fonts, caption style, background style, music/SFX mood._
+- Captions: word-by-word, timed with Whisper, big and readable on a phone.
 - Safe zones: keep text out of the top ~220 px and bottom ~380 px (Instagram UI covers them).
 
 ## Episode workflow
