@@ -61,6 +61,28 @@ export const CAST2: CastEntry2[] = [
   { id: "bookstore", name: "Meera", role: "Book store · cotton saree", look: () => ({
     gender: "female", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "long", glasses: true, bangles: "#2E9E6E",
     shirt: "#FFC93C", lower: "saree", pants: "#2E9E6E", scarf: "#2E9E6E", border: "#FFC93C", prop: "book" }) },
+  // ---------- Episode 3 (home tuition) ----------
+  { id: "sangeeta", name: "Sangeeta ma'am", role: "Home tutor · cotton saree, glasses on a chain", look: () => ({
+    gender: "female", age: "adult", skin: SKIN2.wheat, hair: "#3A2E2A", hairStyle: "bun", greyStreak: true, glasses: true, glassesChain: true, jhumka: true,
+    shirt: "#E2A93B", lower: "saree", pants: "#2E7D5B", scarf: "#2E7D5B", border: "#E2A93B", prop: "chalk" }) },
+  { id: "aarav", name: "Aarav", role: "Sangeeta ma'am's son (15) · coaching student", look: () => ({
+    gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", glasses: true,
+    shirt: "#3FA7F5", pants: "#2F3945", prop: "schoolbag" }) },
+  { id: "riya", name: "Riya", role: "Student (12) · school uniform", look: () => ({
+    gender: "female", age: "kid", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "pigtails",
+    shirt: "#FFFFFF", lower: "skirt", pants: "#2F4A7A", prop: "book" }) },
+  { id: "student-boy", name: "Chintu (uniform)", role: "Student · school uniform", look: () => ({
+    gender: "male", age: "kid", skin: SKIN2.dusky, hair: HAIR2.black, hairStyle: "spiky",
+    shirt: "#FFFFFF", lower: "shorts", pants: "#2F4A7A", prop: "none" }) },
+  { id: "student-boy2", name: "Monu", role: "Student · uniform, specs", look: () => ({
+    gender: "male", age: "kid", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", glasses: true,
+    shirt: "#FFFFFF", lower: "shorts", pants: "#2F4A7A", prop: "none" }) },
+  { id: "student-girl2", name: "Tanu", role: "Student · uniform, ponytail", look: () => ({
+    gender: "female", age: "kid", skin: SKIN2.dusky, hair: HAIR2.black, hairStyle: "ponytail",
+    shirt: "#FFFFFF", lower: "skirt", pants: "#2F4A7A", prop: "none" }) },
+  { id: "locksmith", name: "Chaabi wala", role: "Locksmith · street stall", look: () => ({
+    gender: "male", age: "old", skin: SKIN2.dusky, hair: HAIR2.grey, hairStyle: "short", mustache: true,
+    shirt: "#C9B8A0", fullSleeves: true, over: "#6B4F3A", overType: "vest", pants: "#5B5148", prop: "key" }) },
 ];
 
 export const castLook2 = (id: string, p: Palette2): Look2 => {
