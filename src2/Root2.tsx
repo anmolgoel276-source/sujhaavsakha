@@ -12,6 +12,9 @@ import { Outro2, OUTRO2_FRAMES } from "../brand2/Outro2";
 import { BrandUsage2, Cover2 } from "../brand2/BrandUsage2";
 import { CoverTemplate2, COVER_EP001 } from "../brand2/CoverTemplate2";
 import { CoverOptions2 } from "../brand2/CoverOptions2";
+import { CastCheck2 } from "../episodes2/ep002_2/CastCheck2";
+import { EP002_BGS } from "../episodes2/ep002_2/backgrounds";
+import { EP002_FRAMES, FrameWithMark, StoryboardSheet2 } from "../episodes2/ep002_2/StoryboardFrames2";
 
 // Placeholder test reel. Real episodes from /episodes2 get registered here.
 const Test2: React.FC = () => (
@@ -35,8 +38,13 @@ export const Root2: React.FC = () => (
     <Composition id="Outro2" component={Outro2} durationInFrames={OUTRO2_FRAMES} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
     <Still id="Cover-ep001" component={() => <CoverTemplate2 {...COVER_EP001} />} width={WIDTH2} height={HEIGHT2} />
     <Still id="CoverOptions-ep001" component={CoverOptions2} width={1290} height={1580} />
+    <Still id="Ep002-castcheck" component={CastCheck2} width={2200} height={640} />
     <Still id="BrandUsage2" component={BrandUsage2} width={1620} height={1220} />
     <Still id="LogoSheet2" component={LogoSheet2} width={2400} height={1500} />
+    {Object.entries(EP002_BGS).map(([id, C]) => <Still key={id} id={`Bg-${id}`} component={C} width={WIDTH2} height={HEIGHT2} />)}
+    {EP002_FRAMES.map(({ id, C }) => <Still key={id} id={`Ep002-sb-${id}`} component={() => <FrameWithMark C={C} />} width={WIDTH2} height={HEIGHT2} />)}
+    <Still id="Ep002-storyboard-1" component={() => <StoryboardSheet2 part={1} />} width={1500} height={1500} />
+    <Still id="Ep002-storyboard-2" component={() => <StoryboardSheet2 part={2} />} width={1500} height={1500} />
     <Still id="BackgroundSet2" component={BackgroundSet2} width={1600} height={1500} />
     <Still id="CastSheet2" component={CastSheet2} width={2400} height={1520} />
     <Still id="PaletteOptions2" component={PaletteOptions2} width={2400} height={1300} />

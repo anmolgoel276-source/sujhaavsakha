@@ -12,7 +12,8 @@ export type Over2 = "vest" | "apron" | "blazer" | "overalls" | "sweater" | "none
 export type Lower2 = "pants" | "dhoti" | "saree" | "skirt" | "shorts";
 export type Prop2 =
   | "kettle" | "scissors" | "stick" | "bag" | "phone" | "book" | "hose" | "wrench"
-  | "ladle" | "tape" | "ball" | "schoolbag" | "newspaper" | "jhola" | "none";
+  | "ladle" | "tape" | "ball" | "schoolbag" | "newspaper" | "jhola"
+  | "spray" | "sponge" | "key" | "tray" | "marker" | "vacuum" | "none";
 
 export type Look2 = {
   gender: "male" | "female";
@@ -25,7 +26,7 @@ export type Look2 = {
   shirt: string;
   fullSleeves?: boolean;
   longTop?: boolean;      // kurta / kameez / kurti that reaches the knees
-  print?: "dots" | "stripes" | "buti"; // fabric print on the top
+  print?: "dots" | "stripes" | "buti" | "checks"; // fabric print on the top
   printColor?: string;
   dupatta?: string;       // dupatta over both shoulders
   border?: string;        // saree border colour
@@ -33,6 +34,12 @@ export type Look2 = {
   jhumka?: boolean;       // dangling earrings
   tilak?: boolean;
   watch?: boolean;
+  capBack?: boolean;      // cap worn backwards
+  boots?: string;         // gumboot colour (tall boots)
+  patch?: string;         // name patch text on overalls / apron
+  stubble?: boolean;      // light beard shadow
+  shoulderCloth?: string; // cloth/towel over the left shoulder
+  leftProp?: "pad" | "cloth" | "none"; // small item in the lowered left hand
   over?: string;
   overType?: Over2;
   tie?: string;
@@ -99,7 +106,7 @@ export const Person2: React.FC<{
   const LH = { x: 132, y: T + 222 }; // left hand (down)
   const RH = { x: 330, y: T + 8 };   // right hand (raised)
   const sleeve = (look.fullSleeves || overType === "blazer") ? (overType === "blazer" ? look.over! : look.shirt) : null;
-  const shoe = old ? "#7B6A5E" : "#6A5446";
+  const shoe = look.boots ?? (old ? "#7B6A5E" : "#6A5446");
 
   // ---------- BODY (scaled for kids) ----------
   const body = (
@@ -137,6 +144,7 @@ export const Person2: React.FC<{
         <>
           <Limb pts={`168,${T + 220} 164,745`} color={look.pants} w={50} />
           <Limb pts={`232,${T + 220} 236,745`} color={look.pants} w={50} />
+          {look.boots && <><Shape d={rrect(136, 660, 58, 90, 12)} fill={shoe} shade /><Shape d={rrect(208, 660, 58, 90, 12)} fill={shoe} shade /><path d="M 140 676 h 50 M 212 676 h 50" stroke="#FFFFFF" strokeWidth={4} opacity={0.25} /></>}
           <Shape d={rrect(124, 734, 66, 32, 16)} fill={shoe} />
           <Shape d={rrect(210, 734, 66, 32, 16)} fill={shoe} />
         </>
@@ -185,6 +193,7 @@ export const Person2: React.FC<{
           <path d={`M 150 ${T + 80} L 140 ${T + 6} M 250 ${T + 80} L 260 ${T + 6}`} stroke={look.over} strokeWidth={14} />
           <path d={`M 150 ${T + 80} L 140 ${T + 6} M 250 ${T + 80} L 260 ${T + 6}`} stroke={ink} strokeWidth={2} opacity={0.5} />
           <Shape d={rrect(176, T + 100, 48, 36, 6)} fill={look.over!} />
+          {look.patch && <><Shape d={rrect(162, T + 150, 76, 26, 6)} fill="#FFFDF6" /><text x={200} y={T + 169} textAnchor="middle" fontSize={17} fontWeight={800} fill={ink} fontFamily="'Baloo 2', sans-serif">{look.patch}</text></>}
         </>
       )}
       {lower === "saree" && look.scarf && (
@@ -207,6 +216,15 @@ export const Person2: React.FC<{
           {look.border && <path d={`M 110 ${T + 38} Q 200 ${T + 156} 290 ${T + 38}`} stroke={look.border} strokeWidth={6} fill="none" />}
         </>
       )}
+
+      {look.shoulderCloth && (
+        <>
+          <Shape d={`M 118 ${T + 8} Q 140 ${T - 6} 160 ${T + 6} L 158 ${T + 120} Q 146 ${T + 128} 134 ${T + 120} Z`} fill={look.shoulderCloth} shade />
+          <path d={`M 140 ${T + 30} v 80 M 150 ${T + 20} v 90`} stroke="#FFFFFF" strokeWidth={3} opacity={0.35} />
+        </>
+      )}
+      {look.leftProp === "pad" && <><Shape d={rrect(LH.x - 34, LH.y - 6, 56, 70, 6)} fill="#FFFDF6" /><path d={`M ${LH.x - 26} ${LH.y + 12} h 40 M ${LH.x - 26} ${LH.y + 26} h 40 M ${LH.x - 26} ${LH.y + 40} h 26`} stroke={ink} strokeWidth={2.5} opacity={0.5} /></>}
+      {look.leftProp === "cloth" && <Shape d={`M ${LH.x - 30} ${LH.y} q 30 -10 50 6 l -6 70 q -26 8 -46 -4 Z`} fill="#F6A623" shade />}
 
       {/* Left-hand props (in front of torso) */}
       {look.prop === "bag" && <><Shape d={rrect(LH.x - 50, LH.y + 4, 96, 70, 10)} fill="#7A5C48" shade /><path d={`M ${LH.x - 20} ${LH.y + 6} q 18 -22 36 0`} stroke={ink} strokeWidth={4} fill="none" /></>}
@@ -260,6 +278,19 @@ export const Person2: React.FC<{
           {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${300} ${T - 55 + i * 18} l 56 6`} stroke={ink} strokeWidth={2.5} opacity={0.45} />)}
         </>
       )}
+      {look.prop === "spray" && (
+        <>
+          <path d={`M ${RH.x - 6} ${RH.y + 20} q -40 120 -150 210`} stroke={ink} strokeWidth={16} fill="none" strokeLinecap="round" />
+          <path d={`M ${RH.x - 6} ${RH.y + 20} q -40 120 -150 210`} stroke="#3FA7F5" strokeWidth={10} fill="none" strokeLinecap="round" />
+          <Shape d={rrect(RH.x - 14, RH.y - 60, 28, 64, 8)} fill="#FFD84D" />
+          <Shape d={rrect(RH.x - 6, RH.y - 118, 12, 62, 4)} fill="#8E959C" />
+        </>
+      )}
+      {look.prop === "sponge" && <><Shape d={rrect(RH.x - 34, RH.y - 60, 68, 44, 12)} fill="#FFD84D" shade />{[0, 1, 2].map((i) => <circle key={i} cx={RH.x - 20 + i * 22} cy={RH.y - 72 - (i % 2) * 10} r={9} fill="#FFFFFF" stroke="#9FD3F0" strokeWidth={2} />)}</>}
+      {look.prop === "key" && <><Shape d={rrect(RH.x - 12, RH.y - 58, 26, 40, 8)} fill="#2F3945" /><circle cx={RH.x + 1} cy={RH.y - 46} r={5} fill="#FF7A59" /><Shape d={`M ${RH.x - 4} ${RH.y - 20} l 0 22 l 10 0 l 0 -22 Z`} fill="#C9CED4" /><circle cx={RH.x + 1} cy={RH.y - 64} r={8} fill="none" stroke="#C9CED4" strokeWidth={4} /></>}
+      {look.prop === "tray" && <><Shape d={`M ${RH.x - 110} ${RH.y - 6} L ${RH.x + 50} ${RH.y - 6} L ${RH.x + 40} ${RH.y + 10} L ${RH.x - 100} ${RH.y + 10} Z`} fill="#C9CED4" shade />{[0, 1].map((i) => <Shape key={i} d={rrect(RH.x - 80 + i * 60, RH.y - 50, 34, 44, 6)} fill="#DDF1F7" />)}</>}
+      {look.prop === "marker" && <><Shape d={rrect(RH.x - 8, RH.y - 80, 16, 64, 6)} fill="#2F3945" /><Shape d={rrect(RH.x - 8, RH.y - 96, 16, 20, 4)} fill="#FF7A59" /></>}
+      {look.prop === "vacuum" && <><path d={`M ${RH.x} ${RH.y + 10} L ${RH.x + 40} ${RH.y + 300}`} stroke={ink} strokeWidth={18} strokeLinecap="round" /><path d={`M ${RH.x} ${RH.y + 10} L ${RH.x + 40} ${RH.y + 300}`} stroke="#8E959C" strokeWidth={12} strokeLinecap="round" /><Shape d={rrect(RH.x + 4, RH.y + 292, 90, 26, 8)} fill="#FF7A59" /></>}
       {look.prop === "ball" && <Shape d={circle(338, T - 30, 30)} fill={palette.accent} shade />}
       <Shape d={circle(RH.x, RH.y + 8, 20)} fill={look.skin} />
       {look.bangles && [0, 1, 2].map((i) => (
@@ -335,6 +366,7 @@ export const Person2: React.FC<{
         </>
       )}
 
+      {look.stubble && <path d={`M ${cx - R * 0.85} ${cy + R * 0.25} Q ${cx - R * 0.8} ${cy + R * 1.0} ${cx} ${cy + R} Q ${cx + R * 0.8} ${cy + R * 1.0} ${cx + R * 0.85} ${cy + R * 0.25} Q ${cx + R * 0.5} ${cy + R * 0.62} ${cx} ${cy + R * 0.66} Q ${cx - R * 0.5} ${cy + R * 0.62} ${cx - R * 0.85} ${cy + R * 0.25} Z`} fill={look.hair} opacity={0.16} />}
       {look.beard && <Shape d={`M ${cx - R * 0.9} ${cy + R * 0.15} Q ${cx - R * 0.85} ${cy + R * 1.05} ${cx} ${cy + R * 1.05} Q ${cx + R * 0.85} ${cy + R * 1.05} ${cx + R * 0.9} ${cy + R * 0.15} Q ${cx + R * 0.55} ${cy + R * 0.5} ${cx} ${cy + R * 0.5} Q ${cx - R * 0.55} ${cy + R * 0.5} ${cx - R * 0.9} ${cy + R * 0.15} Z`} fill={look.hair} />}
       {mood === "surprised" ? (
         <ellipse cx={cx} cy={cy + R * 0.58} rx={R * 0.1} ry={R * 0.13} fill="#7A3B3B" stroke={ink} strokeWidth={sw} />
@@ -362,7 +394,10 @@ export const Person2: React.FC<{
       {look.headwear === "cap" && (
         <>
           <Shape d={`M ${cx - R * 1.0} ${cy - R * 0.25} Q ${cx - R * 1.0} ${cy - R * 1.2} ${cx} ${cy - R * 1.15} Q ${cx + R * 1.0} ${cy - R * 1.2} ${cx + R * 1.0} ${cy - R * 0.25} Z`} fill={look.headwearColor ?? palette.primary} shade />
-          <Shape d={`M ${cx - R * 0.2} ${cy - R * 0.3} L ${cx + R * 1.5} ${cy - R * 0.3} Q ${cx + R * 1.5} ${cy - R * 0.12} ${cx + R * 0.9} ${cy - R * 0.12} L ${cx - R * 0.2} ${cy - R * 0.15} Z`} fill={look.headwearColor ?? palette.primary} />
+          {look.capBack
+            ? <Shape d={`M ${cx + R * 0.2} ${cy - R * 0.55} L ${cx - R * 1.35} ${cy - R * 0.45} Q ${cx - R * 1.4} ${cy - R * 0.28} ${cx - R * 0.85} ${cy - R * 0.3} L ${cx + R * 0.2} ${cy - R * 0.4} Z`} fill={look.headwearColor ?? palette.primary} />
+            : <Shape d={`M ${cx - R * 0.2} ${cy - R * 0.3} L ${cx + R * 1.5} ${cy - R * 0.3} Q ${cx + R * 1.5} ${cy - R * 0.12} ${cx + R * 0.9} ${cy - R * 0.12} L ${cx - R * 0.2} ${cy - R * 0.15} Z`} fill={look.headwearColor ?? palette.primary} />}
+          <circle cx={cx} cy={cy - R * 1.12} r={R * 0.07} fill={look.headwearColor ?? palette.primary} stroke={ink} strokeWidth={2} />
         </>
       )}
       {look.headwear === "turban" && (
@@ -414,6 +449,7 @@ export const Person2: React.FC<{
         <pattern id={`print-${uid}`} width={look.print === "stripes" ? 22 : 30} height={look.print === "stripes" ? 400 : 30} patternUnits="userSpaceOnUse">
           {look.print === "dots" && <circle cx="15" cy="15" r="4" fill={look.printColor ?? "#FFFFFF"} opacity="0.85" />}
           {look.print === "stripes" && <rect x="0" y="0" width="8" height="400" fill={look.printColor ?? "#FFFFFF"} opacity="0.7" />}
+          {look.print === "checks" && <g opacity="0.55"><rect x="0" y="0" width="30" height="8" fill={look.printColor ?? "#FFFFFF"} /><rect x="0" y="0" width="8" height="30" fill={look.printColor ?? "#FFFFFF"} /></g>}
           {look.print === "buti" && <g fill={look.printColor ?? "#FFFFFF"} opacity="0.9">{[[15, 10], [10, 15], [20, 15], [15, 20]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="2.6" />)}</g>}
         </pattern>
         <linearGradient id={`shade-${uid}`} x1="0" x2="1" y1="0" y2="0">

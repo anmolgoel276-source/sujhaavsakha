@@ -41,9 +41,14 @@ export const CAST2: CastEntry2[] = [
     gender: "female", skin: SKIN2.wheat, hair: HAIR2.brown, hairStyle: "bun", jhumka: true, bangles: "#E7B53C",
     shirt: "#E83E8C", longTop: true, print: "buti", printColor: "#FFD166", dupatta: "#FFD166",
     over: "#5B4E6E", overType: "apron", pants: "#FFE3EE", prop: "scissors" }) },
-  { id: "carwash", name: "Bunty", role: "Car wash · cap, overalls", look: () => ({
-    gender: "male", skin: SKIN2.deep, hair: HAIR2.black, headwear: "cap", headwearColor: "#E63946",
-    shirt: "#FFD23F", over: "#2E86DE", overType: "overalls", pants: "#2E86DE", prop: "hose" }) },
+  { id: "carwash", name: "Bunty", role: "Car wash · cap, overalls, gumboots", look: () => ({
+    gender: "male", skin: SKIN2.deep, hair: HAIR2.black, headwear: "cap", headwearColor: "#E63946", stubble: true,
+    shirt: "#FFD23F", over: "#2E86DE", overType: "overalls", pants: "#2E86DE", boots: "#2A2A33", patch: "BUNTY",
+    shoulderCloth: "#F6A623", watch: true, prop: "hose" }) },
+  { id: "chhotu", name: "Chhotu", role: "Dhaaba boy · checked shirt, tray", look: () => ({
+    gender: "male", age: "kid", skin: SKIN2.dusky, hair: HAIR2.black, hairStyle: "spiky",
+    shirt: "#3FA7F5", print: "checks", printColor: "#FFFFFF", over: "#F3E9D2", overType: "apron", lower: "shorts", pants: "#5B4A3E",
+    prop: "tray", leftProp: "pad" }) },
   { id: "furniture", name: "Gupta ji", role: "Furniture showroom · kurta, Nehru jacket", look: () => ({
     gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", mustache: true, glasses: true,
     shirt: "#FFFDF5", fullSleeves: true, longTop: true, over: "#8E2C48", overType: "vest", lower: "pants", pants: "#FFFDF5", prop: "tape" }) },
