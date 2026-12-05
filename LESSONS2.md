@@ -29,3 +29,5 @@ Format: `- YYYY-MM-DD — what went wrong → what to do instead`
 - 2026-11-29 — Ep1 review: "Chai wahi thi" screen changed late (an extra delay was left on the scene cut) → scene cuts sit exactly on the first word of their line; only add a hold when a reveal would otherwise be cut off.
 - 2026-11-29 — Cover hook text: CSS -webkit-text-stroke drew stray lines inside Baloo 2 letters (r, k, y, s) → outline big text with 8 text-shadows instead.
 - 2026-12-05 — Words-per-second estimate was too high (3.2) → Ep1 measured ≈ 2.9 Roman words/s after the usual speed-up; 1:30 reel ≈ 260–280 words.
+- 2026-12-05 — Ep2 script v1: user does not want the "Aap bhi ye teen kaam kijiye" step-cards section in reels → NO solution/steps section; the story shows the fix, honesty goes inside the story, end with a warm takeaway line + comment question + follow.
+- 2026-12-05 — Ep2 script v1 felt flat → make scripts emotional: human stake for the owner (loan, EMI, sleepless nights, family), a relatable aha-moment the viewer has lived, and a warm emotional payoff (smile, relief), not just numbers.

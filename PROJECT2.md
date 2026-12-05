@@ -70,11 +70,12 @@
 - **Language:** Hinglish that is mostly Hindi (~80% Hindi words: grahak, dukaan, saamaan, kamai, daam). English only where people really say it (cafe, photo, Instagram, packing). Concept names may stay in English but always get a Hindi meaning (e.g. Expectation Effect — "ummeed ka asar").
 - **Voiceover file:** Devanagari version for ElevenLabs + Roman version for captions, in `audio2/epNNN_2_vo.txt`.
 - **1 · Hook (first 3 seconds):** open on the main character's specific pain with a hard number, so scrollers stop. Pattern: *"[X saal] se [kaam] kar raha hai [Naam]... aur munafa? Roz ka sirf ₹[Y]."* Big number on screen + strong sound hit. No intro, no general questions to the viewer, no gimmicks.
+- **Make it touchy:** give the owner a human stake (loan/EMI, family, sleepless nights) and a relatable "aha" moment the viewer has lived themselves (e.g. picking the middle thaali).
 - **2 · Story — pehle:** the owner's daily struggle, what's good about the business, what's going wrong, the maths behind the low profit (bikri − kharcha = munafa), then tension (competitor, loss, a question in the owner's mind) and a turning point (a customer/character gives the insight).
 - **3 · Story — badlaav:** what exactly changed (numbered), what did NOT change, cost of the change, and the result with numbers.
 - **4 · Concept:** name → simple Hindi meaning → *why* it works (how the customer's mind thinks) → one real piece of evidence (cite the study in the storyboard).
-- **5 · Solution:** 3 (max 4) steps any small business can do this week, with low cost; always one honesty line (jo bolo/likho, woh sach ho).
-- **6 · CTA:** a question the viewer can answer in comments + follow.
+- **5 · No step-by-step solution section** (no "Aap bhi ye teen kaam kijiye" cards) — user rule from Ep2. The story itself shows the fix; put the honesty point inside the story; end with one warm, emotional takeaway line.
+- **6 · Closing line + CTA:** one heartfelt takeaway (e.g. "Grahak ko sasta nahi… sahi option chahiye hota hai") → a question the viewer can answer in comments → follow.
 - Numbers are example figures unless the user gives real ones; mark them "example" in the storyboard. Never invent statistics like "90% dukaandaar".
 - Length: measured on Ep1 (Eleven v3 + 1.2× speed-up + natural pauses) ≈ 2.9 Roman words per second → 1:30 ≈ 260–280 words, 2:00 ≈ 350 words. Count words before sharing a script.
 
