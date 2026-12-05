@@ -48,6 +48,7 @@
   - Use as many characters as a reel needs. New owners/customers are added to cast2.ts per reel (mix hair, clothes, props, age: kid/adult/old).
 - **Character colour rules:** bright, vibrant clothes; every person has their own skin tone (fair / wheatish / medium / dusky / deep) and own colours — clothes are NOT tied to the episode palette.
 - **Indian look:** dress and props match Indian life — kurta, kurti, salwar-kameez with dupatta, saree with border, dhoti, Nehru jacket, gamcha, turban, frock; bangles, jhumkas, bindi, jhola, newspaper, walking stick.
+- No wristwatches on any character (user rule).
 - Tilak is not a default accessory — only when asked or the story needs it.
 - All on-screen characters share one simple cartoon style. Code: `characters2/Person2.tsx`. Style: C (`style="vintage"`).
 

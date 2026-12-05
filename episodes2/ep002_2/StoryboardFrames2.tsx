@@ -205,8 +205,8 @@ export const F14: React.FC = () => (
     <BG id="ep002-wash-front" />
     <At x={60} y={280} style={{ width: 960 }}>
       <Card style={{ textAlign: "center", padding: "14px 20px" }}>
-        <div style={{ fontSize: 42, fontWeight: 800 }}>₹300 = 12 · <span style={{ color: P2.accent }}>₹700 = 15</span> · ₹1500 = 3</div>
-        <div style={{ fontSize: 66, fontWeight: 800 }}><s style={{ color: "#B33A3A" }}>₹12,600</s> → <span style={{ color: "#2E9E6E" }}>₹18,600</span> /din</div>
+        <div style={{ fontSize: 46, fontWeight: 800 }}>30 mein se <span style={{ color: P2.accent }}>15</span> → <span style={{ color: P2.accent }}>₹700</span> (aadhe grahak)</div>
+        <div style={{ fontSize: 66, fontWeight: 800 }}><s style={{ color: "#B33A3A" }}>₹12,500</s> → <span style={{ color: "#2E9E6E" }}>₹18,500</span> /din</div>
       </Card>
     </At>
     <At x={640} y={580}><Stamp text="+₹6,000 roz" color="#2E9E6E" size={64} rot={5} /></At>
@@ -251,7 +251,7 @@ export const EP002_FRAMES: { id: string; C: React.FC; title: string; time: strin
   { id: "11", C: F11, title: "Naya board · ₹700", time: "60–68 s" },
   { id: "12", C: F12, title: "Seat · carpet · dashboard", time: "68–72 s" },
   { id: "13", C: F13, title: "⭐ Sabse popular · dil se", time: "72–75 s" },
-  { id: "14", C: F14, title: "Result · ₹18,600/din", time: "75–82 s" },
+  { id: "14", C: F14, title: "Result · ₹18,500/din", time: "75–82 s" },
   { id: "15", C: F15, title: "Kisht paid · muskaan", time: "82–87 s" },
   { id: "16", C: F16, title: "Closing + CTA", time: "87–96 s" },
 ];

@@ -313,8 +313,8 @@ const S14: React.FC<{ from: number }> = ({ from }) => {
       <BG id="ep002-wash-front" />
       <At x={60} y={280} style={{ width: 960, opacity: f >= tA - 2 ? 1 : 0, transform: `scale(${pop(f, tA - 2)})` }}>
         <Card style={{ textAlign: "center", padding: "14px 20px" }}>
-          <div style={{ fontSize: 42, fontWeight: 800 }}>₹300 = 12 · <span style={{ color: P2.accent }}>₹700 = {countUp(f, tA, tA + 18, 0, 15)}</span> · ₹1500 = 3</div>
-          {f >= tK && <div style={{ fontSize: 66, fontWeight: 800 }}><s style={{ color: "#B33A3A" }}>₹12,600</s> → <span style={{ color: "#2E9E6E" }}>₹{countUp(f, tAth - 6, tAth + 18, 12600, 18600).toLocaleString("en-IN")}</span> /din</div>}
+          <div style={{ fontSize: 46, fontWeight: 800 }}>30 mein se <span style={{ color: P2.accent }}>{countUp(f, tA, tA + 18, 0, 15)}</span> → <span style={{ color: P2.accent }}>₹700</span> (aadhe grahak)</div>
+          {f >= tK && <div style={{ fontSize: 66, fontWeight: 800 }}><s style={{ color: "#B33A3A" }}>₹12,500</s> → <span style={{ color: "#2E9E6E" }}>₹{countUp(f, tAth - 6, tAth + 18, 12500, 18500).toLocaleString("en-IN")}</span> /din</div>}
         </Card>
       </At>
       <At x={640} y={580} style={{ opacity: f >= tRoz ? 1 : 0, transform: `scale(${pop(f, tRoz, 8)})` }}><Stamp text="+₹6,000 roz" color="#2E9E6E" size={64} rot={5} /></At>

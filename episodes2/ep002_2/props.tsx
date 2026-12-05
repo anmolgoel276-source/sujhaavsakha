@@ -203,7 +203,8 @@ export const Balance2: React.FC<{ stage: "two" | "three"; width?: number }> = ({
     <g>
       <line x1={x} y1={y} x2={x - 70} y2={y + 120} stroke={INK} strokeWidth={3} /><line x1={x} y1={y} x2={x + 70} y2={y + 120} stroke={INK} strokeWidth={3} />
       <path d={`M ${x - 90} ${y + 120} Q ${x} ${y + 170} ${x + 90} ${y + 120} Z`} fill={glow ? "#FFE680" : "#E2B44E"} stroke={INK} strokeWidth={4} />
-      <text x={x} y={y + 148} textAnchor="middle" fontSize={40} fontWeight={800} fill={INK} fontFamily={FONT}>{label}</text>
+      <rect x={x - 70} y={y + 62} width={140} height={62} rx={14} fill="#FFFDF6" stroke={INK} strokeWidth={4} />
+      <text x={x} y={y + 108} textAnchor="middle" fontSize={44} fontWeight={800} fill={INK} fontFamily={FONT}>{label}</text>
       <g transform={`translate(${x} ${y + 200})`}><rect x={-120} y={0} width={240} height={56} rx={28} fill={tagColor} stroke={INK} strokeWidth={3} /><text x={0} y={38} textAnchor="middle" fontSize={30} fontWeight={800} fill="#FFFFFF" fontFamily={FONT}>{tag}</text></g>
     </g>
   );

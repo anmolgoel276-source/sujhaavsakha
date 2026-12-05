@@ -19,9 +19,9 @@ export const CAST2: CastEntry2[] = [
     shirt: "#F2B33D", lower: "saree", pants: "#D6336C", scarf: "#D6336C", border: "#F2B33D", bangles: "#E7B53C", prop: "jhola" }) },
   { id: "office-man", name: "Rohan", role: "Office-going man", look: () => ({
     gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short",
-    shirt: "#8EC5F0", fullSleeves: true, tie: "#C2185B", pants: "#2F4A7A", watch: true, prop: "bag" }) },
+    shirt: "#8EC5F0", fullSleeves: true, tie: "#C2185B", pants: "#2F4A7A", prop: "bag" }) },
   { id: "smart-woman", name: "Priya", role: "Smart working woman · kurti", look: () => ({
-    gender: "female", skin: SKIN2.fair, hair: HAIR2.brown, hairStyle: "bob", jhumka: true, watch: true,
+    gender: "female", skin: SKIN2.fair, hair: HAIR2.brown, hairStyle: "bob", jhumka: true,
     shirt: "#14A79D", fullSleeves: true, longTop: true, print: "buti", printColor: "#F7D774", pants: "#FFF6E8", prop: "none" }) },
   { id: "college-girl", name: "Ananya", role: "Student · kurti, dupatta", look: () => ({
     gender: "female", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "ponytail", jhumka: true, bangles: "#E64A7B",
@@ -44,7 +44,7 @@ export const CAST2: CastEntry2[] = [
   { id: "carwash", name: "Bunty", role: "Car wash · cap, overalls, gumboots", look: () => ({
     gender: "male", skin: SKIN2.deep, hair: HAIR2.black, headwear: "cap", headwearColor: "#E63946", stubble: true,
     shirt: "#FFD23F", over: "#2E86DE", overType: "overalls", pants: "#2E86DE", boots: "#2A2A33", patch: "BUNTY",
-    shoulderCloth: "#F6A623", watch: true, prop: "hose" }) },
+    shoulderCloth: "#F6A623", prop: "hose" }) },
   { id: "chhotu", name: "Chhotu", role: "Dhaaba boy · checked shirt, tray", look: () => ({
     gender: "male", age: "kid", skin: SKIN2.dusky, hair: HAIR2.black, hairStyle: "spiky",
     shirt: "#3FA7F5", print: "checks", printColor: "#FFFFFF", over: "#F3E9D2", overType: "apron", lower: "shorts", pants: "#5B4A3E",
@@ -57,7 +57,7 @@ export const CAST2: CastEntry2[] = [
     shirt: "#FFFFFF", fullSleeves: true, over: "#E4572E", overType: "apron", pants: "#3E3A4F", prop: "ladle" }) },
   { id: "cycle-shop", name: "Harpal", role: "Cycle shop · turban", look: () => ({
     gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, beard: true, headwear: "turban", headwearColor: "#F08A24",
-    shirt: "#4FC3F7", over: "#56677D", overType: "overalls", pants: "#56677D", watch: true, prop: "wrench" }) },
+    shirt: "#4FC3F7", over: "#56677D", overType: "overalls", pants: "#56677D", prop: "wrench" }) },
   { id: "bookstore", name: "Meera", role: "Book store · cotton saree", look: () => ({
     gender: "female", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "long", glasses: true, bangles: "#2E9E6E",
     shirt: "#FFC93C", lower: "saree", pants: "#2E9E6E", scarf: "#2E9E6E", border: "#FFC93C", prop: "book" }) },
