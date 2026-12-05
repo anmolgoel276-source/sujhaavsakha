@@ -1,0 +1,40 @@
+EPISODE 2 — VOICEOVER (Sakha) — v1 — Compromise Effect (car wash)
+Paste the ElevenLabs version from audio2/ep002_2_elevenlabs.txt (same words + emotion tags).
+The ROMAN version is what the on-screen captions will show.
+Blank lines = new part of the story. Word count per paragraph is the same in both versions.
+
+========== DEVANAGARI (paste this) ==========
+
+बंटी के कार वॉश पे रोज़ तीस गाड़ियाँ आती हैं... पर सत्ताईस लोग लेते हैं सिर्फ़ तीन सौ वाला वॉश!
+
+बोर्ड पे बस दो ऑप्शन थे। वॉश — तीन सौ रुपये। फ़ुल डिटेलिंग — पंद्रह सौ रुपये। ग्राहक बोर्ड देखता, सोचता — "पंद्रह सौ? बहुत महंगा!" — और तीन सौ वाला ले लेता। रोज़ की कमाई — साढ़े बारह हज़ार। और डिटेलिंग मशीन... बंद पड़ी रहती।
+
+एक दिन बंटी ढाबे पे खाना खाने गया। मेन्यू में तीन थाली थीं — निन्यानवे, एक सौ निन्यानवे, और तीन सौ निन्यानवे। बंटी ने बिना सोचे बीच वाली ले ली... और तभी उसके दिमाग़ की घंटी बजी!
+
+अगले दिन बोर्ड पे एक नया ऑप्शन आया — वॉश प्लस इंटीरियर, सात सौ रुपये। सीट, कारपेट, डैशबोर्ड — सब चमक जाएगा। और उस पे लिखा — "सबसे पॉपुलर"।
+
+एक महीने बाद — तीस में से पंद्रह ग्राहक सात सौ वाला लेने लगे। रोज़ की कमाई साढ़े बारह हज़ार से सीधा साढ़े अठारह हज़ार!
+
+इसे कहते हैं कॉम्प्रोमाइज़ इफ़ेक्ट — यानी "बीच का रास्ता"। जब दो ही ऑप्शन हों, ग्राहक सस्ता चुन लेता है। पर तीन हों, तो ज़्यादातर लोग बीच वाला चुनते हैं। क्योंकि सबसे सस्ता लेने में कंजूस न लगे, और सबसे महंगा लेने में फ़िज़ूल-ख़र्च न लगे। रिसर्च में भी यही मिला — दो की जगह तीन कैमरे रखे, तो बीच वाले की बिक्री बढ़ गई।
+
+आप भी ये तीन काम कीजिए। एक — दो ऑप्शन के बीच एक तीसरा ऑप्शन बनाइए, जो थोड़ी ज़्यादा वैल्यू दे। दो — उसे "सबसे पॉपुलर" लिख कर चमकाइए। तीन — बोर्ड पे महंगा ऑप्शन सबसे ऊपर रखिए, ताकि बीच वाला सस्ता लगे। बस — बीच वाले ऑप्शन में वैल्यू सच्ची होनी चाहिए।
+
+आपकी दुकान में कौन से दो ऑप्शन हैं? कमेंट कीजिए — तीसरा हम बताएँगे! फ़ॉलो कीजिए सुझाव सखा।
+
+========== ROMAN (captions) ==========
+
+Bunty ke car wash pe roz tees gaadiyan aati hain... par sattaees log lete hain sirf teen sau wala wash!
+
+Board pe bas do option the. Wash — teen sau rupaye. Full detailing — pandrah sau rupaye. Grahak board dekhta, sochta — "Pandrah sau? Bahut mehenga!" — aur teen sau wala le leta. Roz ki kamai — saadhe baarah hazaar. Aur detailing machine... band padi rehti.
+
+Ek din Bunty dhaabe pe khaana khaane gaya. Menu mein teen thaali thi — ninyaanve, ek sau ninyaanve, aur teen sau ninyaanve. Bunty ne bina soche beech wali le li... aur tabhi uske dimaag ki ghanti baji!
+
+Agle din board pe ek naya option aaya — Wash plus Interior, saat sau rupaye. Seat, carpet, dashboard — sab chamak jaayega. Aur us pe likha — "Sabse popular".
+
+Ek mahine baad — tees mein se pandrah grahak saat sau wala lene lage. Roz ki kamai saadhe baarah hazaar se seedha saadhe athaarah hazaar!
+
+Ise kehte hain Compromise Effect — yaani "beech ka raasta". Jab do hi option hon, grahak sasta chun leta hai. Par teen hon, toh zyaadatar log beech wala chunte hain. Kyunki sabse sasta lene mein kanjoos na lage, aur sabse mehenga lene mein fizool-kharch na lage. Research mein bhi yahi mila — do ki jagah teen camera rakhe, toh beech wale ki bikri badh gayi.
+
+Aap bhi ye teen kaam kijiye. Ek — do option ke beech ek teesra option banaiye, jo thodi zyaada value de. Do — use "Sabse popular" likh kar chamkaaiye. Teen — board pe mehenga option sabse upar rakhiye, taaki beech wala sasta lage. Bas — beech wale option mein value sachchi honi chahiye.
+
+Aapki dukaan mein kaun se do option hain? Comment kijiye — teesra hum batayenge! Follow kijiye Sujhaav Sakha.

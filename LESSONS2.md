@@ -28,3 +28,4 @@ Format: `- YYYY-MM-DD — what went wrong → what to do instead`
 - 2026-11-29 — Ep1 review: "₹20" felt late because Sakha pauses before "bees" ("daam kiya… bees") → reveals should land at the START of a dramatic pause, not after it.
 - 2026-11-29 — Ep1 review: "Chai wahi thi" screen changed late (an extra delay was left on the scene cut) → scene cuts sit exactly on the first word of their line; only add a hold when a reveal would otherwise be cut off.
 - 2026-11-29 — Cover hook text: CSS -webkit-text-stroke drew stray lines inside Baloo 2 letters (r, k, y, s) → outline big text with 8 text-shadows instead.
+- 2026-12-05 — Words-per-second estimate was too high (3.2) → Ep1 measured ≈ 2.9 Roman words/s after the usual speed-up; 1:30 reel ≈ 260–280 words.

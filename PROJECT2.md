@@ -76,7 +76,7 @@
 - **5 · Solution:** 3 (max 4) steps any small business can do this week, with low cost; always one honesty line (jo bolo/likho, woh sach ho).
 - **6 · CTA:** a question the viewer can answer in comments + follow.
 - Numbers are example figures unless the user gives real ones; mark them "example" in the storyboard. Never invent statistics like "90% dukaandaar".
-- Length 90–115 s ≈ 300–370 Roman words (Hindi voice ≈ 3.2 words/s). Count words before sharing a script.
+- Length: measured on Ep1 (Eleven v3 + 1.2× speed-up + natural pauses) ≈ 2.9 Roman words per second → 1:30 ≈ 260–280 words, 2:00 ≈ 350 words. Count words before sharing a script.
 
 ## Episode workflow
 1. Read LESSONS2.md.
