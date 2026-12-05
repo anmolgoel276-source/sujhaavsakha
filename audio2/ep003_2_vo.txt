@@ -5,7 +5,7 @@ Blank lines = new part of the story. Word count per paragraph is the same in bot
 
 ========== DEVANAGARI (paste this) ==========
 
-संगीता मैम के पास हर साल लगभग दस नए बच्चे आते हैं... और तीन महीने में आठ छोड़ के चले जाते हैं। हैरानी की बात? मार्क्स सबके अच्छे आते हैं... फिर भी छोड़ जाते हैं!
+संगीता मैम के पास हर साल लगभग दस नए बच्चे आते हैं... और तीन महीने में आठ छोड़ के चले जाते हैं। हैरानी की बात? मार्क्स सबके अच्छे आते हैं... फिर भी छोड़ के चले जाते हैं!
 
 संगीता मैम पंद्रह साल से ट्यूशन पढ़ा रही हैं। रात के बारह बजे तक लाल पेन से कॉपियाँ जाँचती। हर सवाल दो बार समझाती। फिर भी गेट पे एक पापा बोले — "मैम, आप पढ़ाती तो अच्छा हो... पर पता ही नहीं चलता, क्या पढ़ाया।" और बच्चा चला गया बड़ी कोचिंग। चार हज़ार फ़ीस... फिर भी पेरेंट्स ख़ुश।
 
@@ -21,7 +21,7 @@ Blank lines = new part of the story. Word count per paragraph is the same in bot
 
 ========== ROMAN (captions) ==========
 
-Sangeeta ma'am ke paas har saal lagbhag das naye bachche aate hain... aur teen mahine mein aath chhod ke chale jaate hain. Hairaani ki baat? Marks sabke achhe aate hain... phir bhi chhod jaate hain!
+Sangeeta ma'am ke paas har saal lagbhag das naye bachche aate hain... aur teen mahine mein aath chhod ke chale jaate hain. Hairaani ki baat? Marks sabke achhe aate hain... phir bhi chhod ke chale jaate hain!
 
 Sangeeta ma'am pandrah saal se tuition padha rahi hain. Raat ke baarah baje tak laal pen se copiyan jaanchti. Har sawaal do baar samjhaati. Phir bhi gate pe ek papa bole — "Ma'am, aap padhati toh achha ho... par pata hi nahi chalta, kya padhaya." Aur bachcha chala gaya badi coaching. Chaar hazaar fees... phir bhi parents khush.
 
