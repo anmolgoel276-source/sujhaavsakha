@@ -38,3 +38,4 @@ Format: `- YYYY-MM-DD — what went wrong → what to do instead`
 - 2026-12-05 — Reel length rule: 90–100 seconds max (≈ 260–285 Roman words at ~2.9 words/s); check the word count after every script change.
 - 2026-12-05 — Workflow order (user rule): FIRST share only the script (captions + ElevenLabs text) for review; make the storyboard ONLY after the user finalises the script. Don't generate storyboards alongside script drafts.
 - 2026-12-05 — Visual detail (user rule): characters and backgrounds must be detail-oriented — every scene lists the props on/around characters (tools, cups, bills, phones only if needed, signboards, machines, vehicles) and background details (shop items, boards with prices, lights, plants, street life) in the storyboard.
+- 2026-12-05 — Ep2: ElevenLabs Devanagari had "किस्त" (read as "kist") → write "किश्त" for installment; check Devanagari spellings of key words so the voice pronounces them the way the user says them.
