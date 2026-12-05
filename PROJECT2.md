@@ -72,6 +72,7 @@
 - **1 · Hook (first 3 seconds):** open on the main character's specific pain with a hard number, so scrollers stop. Pattern: *"[X saal] se [kaam] kar raha hai [Naam]... aur munafa? Roz ka sirf ₹[Y]."* Big number on screen + strong sound hit. No intro, no general questions to the viewer, no gimmicks.
 - **Make it touchy:** give the owner a human stake (loan/EMI, family, sleepless nights) and a relatable "aha" moment the viewer has lived themselves (e.g. picking the middle thaali).
 - **2 · Story — pehle:** the owner's daily struggle, what's good about the business, what's going wrong, the maths behind the low profit (bikri − kharcha = munafa), then tension (competitor, loss, a question in the owner's mind) and a turning point (a customer/character gives the insight).
+- **Order (user rule from Ep2):** Hook → Pehle → Turning point (aha) → **Concept right here** (it answers the aha question) → Badlaav (owner applies it) → Result → Closing line + CTA.
 - **3 · Story — badlaav:** what exactly changed (numbered), what did NOT change, cost of the change, and the result with numbers.
 - **4 · Concept:** name → simple Hindi meaning → *why* it works (how the customer's mind thinks) → one real piece of evidence (cite the study in the storyboard).
 - **5 · No step-by-step solution section** (no "Aap bhi ye teen kaam kijiye" cards) — user rule from Ep2. The story itself shows the fix; put the honesty point inside the story; end with one warm, emotional takeaway line.
