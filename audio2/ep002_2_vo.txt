@@ -1,4 +1,4 @@
-EPISODE 2 — VOICEOVER (Sakha) — v4 — Compromise Effect (car wash)
+EPISODE 2 — VOICEOVER (Sakha) — v5 — Compromise Effect (car wash)
 Paste the ElevenLabs version from audio2/ep002_2_elevenlabs.txt (same words + emotion tags).
 The ROMAN version is what the on-screen captions will show.
 Blank lines = new part of the story. Word count per paragraph is the same in both versions.
@@ -11,7 +11,7 @@ Blank lines = new part of the story. Word count per paragraph is the same in bot
 
 एक रात थका-हारा बंटी ढाबे पे बैठा। मेन्यू में तीन थाली — निन्यानवे, एक सौ निन्यानवे, तीन सौ निन्यानवे। उसने बिना सोचे बीच वाली मँगवा ली... फिर अचानक रुक गया। "मैंने बीच वाली ही क्यों ली?"
 
-इसका जवाब है कॉम्प्रोमाइज़ इफ़ेक्ट — यानी "बीच का रास्ता"। दो ऑप्शन में महंगा वाला फ़ालतू ख़र्चा लगता है... पर तीन में, बीच वाला समझदारी। क्योंकि लोग महंगा नहीं — समझदार दिखना चाहते हैं। एक रिसर्च में दुकान पे दो कैमरे रखे गए — लोग आधे-आधे बँट गए। फिर एक तीसरा, बहुत महंगा कैमरा रखा... और ज़्यादातर लोग बीच वाला लेने लगे!
+इसका जवाब है कॉम्प्रोमाइज़ इफ़ेक्ट — यानी "बीच का रास्ता"। इसे नाम दिया था स्टैनफ़र्ड के प्रोफ़ेसर इतामार साइमनसन ने। दो ऑप्शन में महंगा वाला फ़ालतू ख़र्चा लगता है... पर तीन में, बीच वाला समझदारी। क्योंकि लोग महंगा नहीं — समझदार दिखना चाहते हैं। उनकी रिसर्च में दुकान पे दो कैमरे रखे गए — लोग आधे-आधे बँट गए। फिर एक तीसरा, बहुत महंगा कैमरा रखा... और ज़्यादातर लोग बीच वाला लेने लगे!
 
 अगली सुबह बंटी ने यही अपने बोर्ड पे किया। बीच में एक नया ऑप्शन — वॉश प्लस इंटीरियर, सात सौ रुपये। सीट, कारपेट, डैशबोर्ड — सब नए जैसा। ऊपर एक छोटा सा सितारा — "सबसे पॉपुलर"। और सात सौ में काम भी उतना ही दिल से किया।
 
@@ -27,7 +27,7 @@ Uske car wash ke board pe bas do option the — wash, teen sau rupaye. Full deta
 
 Ek raat thaka-haara Bunty dhaabe pe baitha. Menu mein teen thaali — ninyaanve, ek sau ninyaanve, teen sau ninyaanve. Usne bina soche beech wali mangwa li... phir achanak ruk gaya. "Maine beech wali hi kyun li?"
 
-Iska jawaab hai Compromise Effect — yaani "beech ka raasta". Do option mein mehenga wala faltu kharcha lagta hai... par teen mein, beech wala samajhdaari. Kyunki log mehenga nahi — samajhdaar dikhna chahte hain. Ek research mein dukaan pe do camera rakhe gaye — log aadhe-aadhe bant gaye. Phir ek teesra, bahut mehenga camera rakha... aur zyaadatar log beech wala lene lage!
+Iska jawaab hai Compromise Effect — yaani "beech ka raasta". Ise naam diya tha Stanford ke professor Itamar Simonson ne. Do option mein mehenga wala faltu kharcha lagta hai... par teen mein, beech wala samajhdaari. Kyunki log mehenga nahi — samajhdaar dikhna chahte hain. Unki research mein dukaan pe do camera rakhe gaye — log aadhe-aadhe bant gaye. Phir ek teesra, bahut mehenga camera rakha... aur zyaadatar log beech wala lene lage!
 
 Agli subah Bunty ne yahi apne board pe kiya. Beech mein ek naya option — Wash plus Interior, saat sau rupaye. Seat, carpet, dashboard — sab naye jaisa. Upar ek chhota sa sitaara — "Sabse popular". Aur saat sau mein kaam bhi utna hi dil se kiya.
 

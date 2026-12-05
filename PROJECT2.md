@@ -74,11 +74,11 @@
 - **2 · Story — pehle:** the owner's daily struggle, what's good about the business, what's going wrong, the maths behind the low profit (bikri − kharcha = munafa), then tension (competitor, loss, a question in the owner's mind) and a turning point (a customer/character gives the insight).
 - **Order (user rule from Ep2):** Hook → Pehle → Turning point (aha) → **Concept right here** (it answers the aha question) → Badlaav (owner applies it) → Result → Closing line + CTA.
 - **3 · Story — badlaav:** what exactly changed (numbered), what did NOT change, cost of the change, and the result with numbers.
-- **4 · Concept:** name → simple Hindi meaning → *why* it works (how the customer's mind thinks) → one real piece of evidence (cite the study in the storyboard).
+- **4 · Concept:** name → simple Hindi meaning → **who coined/discovered it** (name + institution, e.g. "Stanford ke professor Itamar Simonson") → one punchy line on the customer's psychology (e.g. "Log mehenga nahi — samajhdaar dikhna chahte hain") → the real study told as a 2–3 beat mini-story (before → change → result). Cite the paper + year in the storyboard.
 - **5 · No step-by-step solution section** (no "Aap bhi ye teen kaam kijiye" cards) — user rule from Ep2. The story itself shows the fix; put the honesty point inside the story; end with one warm, emotional takeaway line.
 - **6 · Closing line + CTA:** one heartfelt takeaway (e.g. "Grahak ko sasta nahi… sahi option chahiye hota hai") → a question the viewer can answer in comments → follow.
 - Numbers are example figures unless the user gives real ones; mark them "example" in the storyboard. Never invent statistics like "90% dukaandaar".
-- Length: measured on Ep1 (Eleven v3 + 1.2× speed-up + natural pauses) ≈ 2.9 Roman words per second → 1:30 ≈ 260–280 words, 2:00 ≈ 350 words. Count words before sharing a script.
+- Length: **90–100 s max** (user rule from Ep2). Measured ≈ 2.9 Roman words per second after the usual speed-up → aim for 260–285 words. Count words before sharing a script.
 
 ## Episode workflow
 1. Read LESSONS2.md.
