@@ -5,7 +5,7 @@ Blank lines = new part of the story. Word count per paragraph is the same in bot
 
 ========== DEVANAGARI (paste this) ==========
 
-बंटी ने लोन लेकर ढाई लाख की मशीन ख़रीदी थी... आज उस पे सिर्फ़ धूल जम रही है।
+बंटी ने लोन लेकर ढाई लाख की कार डिटेलिंग मशीन ख़रीद दी... आज उस पे सिर्फ़ धूल जम रही है।
 
 उसके कार वॉश के बोर्ड पे बस दो ऑप्शन थे — वॉश, तीन सौ रुपये। फ़ुल डिटेलिंग, पंद्रह सौ रुपये। हर ग्राहक बोर्ड देखता — "पंद्रह सौ? बहुत महंगा!" — और तीन सौ वाला ले लेता। रोज़ तीस गाड़ियाँ... और सत्ताईस सिर्फ़ वॉश। मशीन की किश्त हर महीने आती रही... और बंटी की नींद उड़ती रही।
 
@@ -21,7 +21,7 @@ Blank lines = new part of the story. Word count per paragraph is the same in bot
 
 ========== ROMAN (captions) ==========
 
-Bunty ne loan lekar dhaai lakh ki machine khareedi thi... aaj us pe sirf dhool jam rahi hai.
+Bunty ne loan lekar dhaai lakh ki car detailing machine khareed di... aaj us pe sirf dhool jam rahi hai.
 
 Uske car wash ke board pe bas do option the — wash, teen sau rupaye. Full detailing, pandrah sau rupaye. Har grahak board dekhta — "Pandrah sau? Bahut mehenga!" — aur teen sau wala le leta. Roz tees gaadiyan... aur sattaees sirf wash. Machine ki kisht har mahine aati rahi... aur Bunty ki neend udti rahi.
 

@@ -1,0 +1,1962 @@
+[
+ {
+  "text": "Bunty",
+  "dev": "बंटी",
+  "para": 0,
+  "startMs": 0,
+  "endMs": 490
+ },
+ {
+  "text": "ne",
+  "dev": "ने",
+  "para": 0,
+  "startMs": 490,
+  "endMs": 680
+ },
+ {
+  "text": "loan",
+  "dev": "लोन",
+  "para": 0,
+  "startMs": 680,
+  "endMs": 970
+ },
+ {
+  "text": "lekar",
+  "dev": "लेकर",
+  "para": 0,
+  "startMs": 970,
+  "endMs": 1460
+ },
+ {
+  "text": "dhaai",
+  "dev": "ढाई",
+  "para": 0,
+  "startMs": 1460,
+  "endMs": 1640
+ },
+ {
+  "text": "lakh",
+  "dev": "लाख",
+  "para": 0,
+  "startMs": 1640,
+  "endMs": 1850
+ },
+ {
+  "text": "ki",
+  "dev": "की",
+  "para": 0,
+  "startMs": 1850,
+  "endMs": 2030
+ },
+ {
+  "text": "car",
+  "dev": "कार",
+  "para": 0,
+  "startMs": 2030,
+  "endMs": 2180
+ },
+ {
+  "text": "detailing",
+  "dev": "डिटेलिंग",
+  "para": 0,
+  "startMs": 2180,
+  "endMs": 2660
+ },
+ {
+  "text": "machine",
+  "dev": "मशीन",
+  "para": 0,
+  "startMs": 2660,
+  "endMs": 2960
+ },
+ {
+  "text": "khareed",
+  "dev": "ख़रीद",
+  "para": 0,
+  "startMs": 2960,
+  "endMs": 3140
+ },
+ {
+  "text": "di…",
+  "dev": "दी…",
+  "para": 0,
+  "startMs": 3260,
+  "endMs": 3560
+ },
+ {
+  "text": "aaj",
+  "dev": "आज",
+  "para": 0,
+  "startMs": 3900,
+  "endMs": 4080
+ },
+ {
+  "text": "us",
+  "dev": "उस",
+  "para": 0,
+  "startMs": 4090,
+  "endMs": 4250
+ },
+ {
+  "text": "pe",
+  "dev": "पे",
+  "para": 0,
+  "startMs": 4250,
+  "endMs": 4420
+ },
+ {
+  "text": "sirf",
+  "dev": "सिर्फ़",
+  "para": 0,
+  "startMs": 4420,
+  "endMs": 4930
+ },
+ {
+  "text": "dhool",
+  "dev": "धूल",
+  "para": 0,
+  "startMs": 4950,
+  "endMs": 5370
+ },
+ {
+  "text": "jam",
+  "dev": "जम",
+  "para": 0,
+  "startMs": 5380,
+  "endMs": 5700
+ },
+ {
+  "text": "rahi",
+  "dev": "रही",
+  "para": 0,
+  "startMs": 5700,
+  "endMs": 6300
+ },
+ {
+  "text": "hai.",
+  "dev": "है।",
+  "para": 0,
+  "startMs": 6330,
+  "endMs": 6750
+ },
+ {
+  "text": "Uske",
+  "dev": "उसके",
+  "para": 1,
+  "startMs": 6910,
+  "endMs": 7270
+ },
+ {
+  "text": "car",
+  "dev": "कार",
+  "para": 1,
+  "startMs": 7280,
+  "endMs": 7520
+ },
+ {
+  "text": "wash",
+  "dev": "वॉश",
+  "para": 1,
+  "startMs": 7520,
+  "endMs": 7780
+ },
+ {
+  "text": "ke",
+  "dev": "के",
+  "para": 1,
+  "startMs": 7780,
+  "endMs": 7990
+ },
+ {
+  "text": "board",
+  "dev": "बोर्ड",
+  "para": 1,
+  "startMs": 7990,
+  "endMs": 8300
+ },
+ {
+  "text": "pe",
+  "dev": "पे",
+  "para": 1,
+  "startMs": 8300,
+  "endMs": 8520
+ },
+ {
+  "text": "bas",
+  "dev": "बस",
+  "para": 1,
+  "startMs": 8530,
+  "endMs": 8700
+ },
+ {
+  "text": "do",
+  "dev": "दो",
+  "para": 1,
+  "startMs": 8710,
+  "endMs": 8890
+ },
+ {
+  "text": "option",
+  "dev": "ऑप्शन",
+  "para": 1,
+  "startMs": 8890,
+  "endMs": 9340
+ },
+ {
+  "text": "the",
+  "dev": "थे",
+  "para": 1,
+  "startMs": 9467,
+  "endMs": 9717
+ },
+ {
+  "text": "wash,",
+  "dev": "वॉश,",
+  "para": 1,
+  "startMs": 9595,
+  "endMs": 10185
+ },
+ {
+  "text": "teen",
+  "dev": "तीन",
+  "para": 1,
+  "startMs": 10245,
+  "endMs": 10730
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 1,
+  "startMs": 10730,
+  "endMs": 11095
+ },
+ {
+  "text": "rupaye.",
+  "dev": "रुपये।",
+  "para": 1,
+  "startMs": 11095,
+  "endMs": 11565
+ },
+ {
+  "text": "Full",
+  "dev": "फ़ुल",
+  "para": 1,
+  "startMs": 11565,
+  "endMs": 11715
+ },
+ {
+  "text": "detailing,",
+  "dev": "डिटेलिंग,",
+  "para": 1,
+  "startMs": 11715,
+  "endMs": 11965
+ },
+ {
+  "text": "pandrah",
+  "dev": "पंद्रह",
+  "para": 1,
+  "startMs": 11965,
+  "endMs": 12345
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 1,
+  "startMs": 12405,
+  "endMs": 12508
+ },
+ {
+  "text": "rupaye.",
+  "dev": "रुपये।",
+  "para": 1,
+  "startMs": 12508,
+  "endMs": 12751
+ },
+ {
+  "text": "Har",
+  "dev": "हर",
+  "para": 1,
+  "startMs": 12751,
+  "endMs": 12855
+ },
+ {
+  "text": "grahak",
+  "dev": "ग्राहक",
+  "para": 1,
+  "startMs": 12895,
+  "endMs": 13385
+ },
+ {
+  "text": "board",
+  "dev": "बोर्ड",
+  "para": 1,
+  "startMs": 13495,
+  "endMs": 13745
+ },
+ {
+  "text": "dekhta",
+  "dev": "देखता",
+  "para": 1,
+  "startMs": 13605,
+  "endMs": 14155
+ },
+ {
+  "text": "\"Pandrah",
+  "dev": "\"पंद्रह",
+  "para": 1,
+  "startMs": 14155,
+  "endMs": 14975
+ },
+ {
+  "text": "sau?",
+  "dev": "सौ?",
+  "para": 1,
+  "startMs": 15035,
+  "endMs": 15335
+ },
+ {
+  "text": "Bahut",
+  "dev": "बहुत",
+  "para": 1,
+  "startMs": 15335,
+  "endMs": 15710
+ },
+ {
+  "text": "mehenga!\"",
+  "dev": "महंगा!\"",
+  "para": 1,
+  "startMs": 15710,
+  "endMs": 16385
+ },
+ {
+  "text": "aur",
+  "dev": "और",
+  "para": 1,
+  "startMs": 16385,
+  "endMs": 16610
+ },
+ {
+  "text": "teen",
+  "dev": "तीन",
+  "para": 1,
+  "startMs": 16610,
+  "endMs": 16910
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 1,
+  "startMs": 16950,
+  "endMs": 17510
+ },
+ {
+  "text": "wala",
+  "dev": "वाला",
+  "para": 1,
+  "startMs": 17570,
+  "endMs": 18147
+ },
+ {
+  "text": "le",
+  "dev": "ले",
+  "para": 1,
+  "startMs": 18147,
+  "endMs": 18435
+ },
+ {
+  "text": "leta.",
+  "dev": "लेता।",
+  "para": 1,
+  "startMs": 18435,
+  "endMs": 19157
+ },
+ {
+  "text": "Roz",
+  "dev": "रोज़",
+  "para": 1,
+  "startMs": 19157,
+  "endMs": 19590
+ },
+ {
+  "text": "tees",
+  "dev": "तीस",
+  "para": 1,
+  "startMs": 19650,
+  "endMs": 19771
+ },
+ {
+  "text": "gaadiyan…",
+  "dev": "गाड़ियाँ…",
+  "para": 1,
+  "startMs": 19771,
+  "endMs": 20045
+ },
+ {
+  "text": "aur",
+  "dev": "और",
+  "para": 1,
+  "startMs": 20045,
+  "endMs": 20136
+ },
+ {
+  "text": "sattaees",
+  "dev": "सत्ताईस",
+  "para": 1,
+  "startMs": 20136,
+  "endMs": 20380
+ },
+ {
+  "text": "sirf",
+  "dev": "सिर्फ़",
+  "para": 1,
+  "startMs": 20380,
+  "endMs": 20870
+ },
+ {
+  "text": "wash.",
+  "dev": "वॉश।",
+  "para": 1,
+  "startMs": 20870,
+  "endMs": 21360
+ },
+ {
+  "text": "Machine",
+  "dev": "मशीन",
+  "para": 1,
+  "startMs": 21420,
+  "endMs": 21913
+ },
+ {
+  "text": "ki",
+  "dev": "की",
+  "para": 1,
+  "startMs": 21913,
+  "endMs": 22053
+ },
+ {
+  "text": "kisht",
+  "dev": "किश्त",
+  "para": 1,
+  "startMs": 22053,
+  "endMs": 22406
+ },
+ {
+  "text": "har",
+  "dev": "हर",
+  "para": 1,
+  "startMs": 22406,
+  "endMs": 22617
+ },
+ {
+  "text": "mahine",
+  "dev": "महीने",
+  "para": 1,
+  "startMs": 22617,
+  "endMs": 23040
+ },
+ {
+  "text": "aati",
+  "dev": "आती",
+  "para": 1,
+  "startMs": 23040,
+  "endMs": 23310
+ },
+ {
+  "text": "rahi…",
+  "dev": "रही…",
+  "para": 1,
+  "startMs": 23310,
+  "endMs": 23740
+ },
+ {
+  "text": "aur",
+  "dev": "और",
+  "para": 1,
+  "startMs": 23815,
+  "endMs": 24015
+ },
+ {
+  "text": "Bunty",
+  "dev": "बंटी",
+  "para": 1,
+  "startMs": 24015,
+  "endMs": 24415
+ },
+ {
+  "text": "ki",
+  "dev": "की",
+  "para": 1,
+  "startMs": 24415,
+  "endMs": 24615
+ },
+ {
+  "text": "neend",
+  "dev": "नींद",
+  "para": 1,
+  "startMs": 24615,
+  "endMs": 24985
+ },
+ {
+  "text": "udti",
+  "dev": "उड़ती",
+  "para": 1,
+  "startMs": 24985,
+  "endMs": 25415
+ },
+ {
+  "text": "rahi.",
+  "dev": "रही।",
+  "para": 1,
+  "startMs": 25415,
+  "endMs": 25815
+ },
+ {
+  "text": "Ek",
+  "dev": "एक",
+  "para": 2,
+  "startMs": 25860,
+  "endMs": 26060
+ },
+ {
+  "text": "raat",
+  "dev": "रात",
+  "para": 2,
+  "startMs": 26060,
+  "endMs": 26330
+ },
+ {
+  "text": "thaka-haara",
+  "dev": "थका-हारा",
+  "para": 2,
+  "startMs": 26720,
+  "endMs": 27020
+ },
+ {
+  "text": "Bunty",
+  "dev": "बंटी",
+  "para": 2,
+  "startMs": 27080,
+  "endMs": 27380
+ },
+ {
+  "text": "dhaabe",
+  "dev": "ढाबे",
+  "para": 2,
+  "startMs": 27380,
+  "endMs": 27740
+ },
+ {
+  "text": "pe",
+  "dev": "पे",
+  "para": 2,
+  "startMs": 27780,
+  "endMs": 27970
+ },
+ {
+  "text": "baitha.",
+  "dev": "बैठा।",
+  "para": 2,
+  "startMs": 27970,
+  "endMs": 28520
+ },
+ {
+  "text": "Menu",
+  "dev": "मेन्यू",
+  "para": 2,
+  "startMs": 28580,
+  "endMs": 28880
+ },
+ {
+  "text": "mein",
+  "dev": "में",
+  "para": 2,
+  "startMs": 28880,
+  "endMs": 29180
+ },
+ {
+  "text": "teen",
+  "dev": "तीन",
+  "para": 2,
+  "startMs": 29240,
+  "endMs": 29472
+ },
+ {
+  "text": "thaali",
+  "dev": "थाली",
+  "para": 2,
+  "startMs": 29472,
+  "endMs": 29820
+ },
+ {
+  "text": "ninyaanve,",
+  "dev": "निन्यानवे,",
+  "para": 2,
+  "startMs": 29820,
+  "endMs": 30520
+ },
+ {
+  "text": "ek",
+  "dev": "एक",
+  "para": 2,
+  "startMs": 30560,
+  "endMs": 30810
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 2,
+  "startMs": 30600,
+  "endMs": 30680
+ },
+ {
+  "text": "ninyaanve,",
+  "dev": "निन्यानवे,",
+  "para": 2,
+  "startMs": 30680,
+  "endMs": 31140
+ },
+ {
+  "text": "teen",
+  "dev": "तीन",
+  "para": 2,
+  "startMs": 31140,
+  "endMs": 31450
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 2,
+  "startMs": 31450,
+  "endMs": 31530
+ },
+ {
+  "text": "ninyaanve.",
+  "dev": "निन्यानवे।",
+  "para": 2,
+  "startMs": 31530,
+  "endMs": 32320
+ },
+ {
+  "text": "Usne",
+  "dev": "उसने",
+  "para": 2,
+  "startMs": 32425,
+  "endMs": 32655
+ },
+ {
+  "text": "bina",
+  "dev": "बिना",
+  "para": 2,
+  "startMs": 32655,
+  "endMs": 32935
+ },
+ {
+  "text": "soche",
+  "dev": "सोचे",
+  "para": 2,
+  "startMs": 32935,
+  "endMs": 33215
+ },
+ {
+  "text": "beech",
+  "dev": "बीच",
+  "para": 2,
+  "startMs": 33215,
+  "endMs": 33775
+ },
+ {
+  "text": "wali",
+  "dev": "वाली",
+  "para": 2,
+  "startMs": 33835,
+  "endMs": 34050
+ },
+ {
+  "text": "mangwa",
+  "dev": "मँगवा",
+  "para": 2,
+  "startMs": 34050,
+  "endMs": 34373
+ },
+ {
+  "text": "li…",
+  "dev": "ली…",
+  "para": 2,
+  "startMs": 34373,
+  "endMs": 34535
+ },
+ {
+  "text": "phir",
+  "dev": "फिर",
+  "para": 2,
+  "startMs": 34575,
+  "endMs": 34805
+ },
+ {
+  "text": "achanak",
+  "dev": "अचानक",
+  "para": 2,
+  "startMs": 34805,
+  "endMs": 35265
+ },
+ {
+  "text": "ruk",
+  "dev": "रुक",
+  "para": 2,
+  "startMs": 35265,
+  "endMs": 35485
+ },
+ {
+  "text": "gaya.",
+  "dev": "गया।",
+  "para": 2,
+  "startMs": 35485,
+  "endMs": 35815
+ },
+ {
+  "text": "\"Maine",
+  "dev": "\"मैंने",
+  "para": 2,
+  "startMs": 35815,
+  "endMs": 36275
+ },
+ {
+  "text": "beech",
+  "dev": "बीच",
+  "para": 2,
+  "startMs": 36335,
+  "endMs": 36696
+ },
+ {
+  "text": "wali",
+  "dev": "वाली",
+  "para": 2,
+  "startMs": 36696,
+  "endMs": 36985
+ },
+ {
+  "text": "hi",
+  "dev": "ही",
+  "para": 2,
+  "startMs": 36985,
+  "endMs": 37165
+ },
+ {
+  "text": "kyun",
+  "dev": "क्यों",
+  "para": 2,
+  "startMs": 37165,
+  "endMs": 37515
+ },
+ {
+  "text": "li?\"",
+  "dev": "ली?\"",
+  "para": 2,
+  "startMs": 37515,
+  "endMs": 37815
+ },
+ {
+  "text": "Iska",
+  "dev": "इसका",
+  "para": 3,
+  "startMs": 37815,
+  "endMs": 38095
+ },
+ {
+  "text": "jawaab",
+  "dev": "जवाब",
+  "para": 3,
+  "startMs": 38095,
+  "endMs": 38375
+ },
+ {
+  "text": "hai",
+  "dev": "है",
+  "para": 3,
+  "startMs": 38375,
+  "endMs": 38515
+ },
+ {
+  "text": "Compromise",
+  "dev": "कॉम्प्रोमाइज़",
+  "para": 3,
+  "startMs": 38515,
+  "endMs": 39285
+ },
+ {
+  "text": "Effect",
+  "dev": "इफ़ेक्ट",
+  "para": 3,
+  "startMs": 39285,
+  "endMs": 39875
+ },
+ {
+  "text": "yaani",
+  "dev": "यानी",
+  "para": 3,
+  "startMs": 39875,
+  "endMs": 40175
+ },
+ {
+  "text": "\"beech",
+  "dev": "\"बीच",
+  "para": 3,
+  "startMs": 40310,
+  "endMs": 40560
+ },
+ {
+  "text": "ka",
+  "dev": "का",
+  "para": 3,
+  "startMs": 40445,
+  "endMs": 40665
+ },
+ {
+  "text": "raasta\".",
+  "dev": "रास्ता\"।",
+  "para": 3,
+  "startMs": 40665,
+  "endMs": 41175
+ },
+ {
+  "text": "Ise",
+  "dev": "इसे",
+  "para": 3,
+  "startMs": 41295,
+  "endMs": 41435
+ },
+ {
+  "text": "naam",
+  "dev": "नाम",
+  "para": 3,
+  "startMs": 41435,
+  "endMs": 41615
+ },
+ {
+  "text": "diya",
+  "dev": "दिया",
+  "para": 3,
+  "startMs": 41615,
+  "endMs": 41975
+ },
+ {
+  "text": "tha",
+  "dev": "था",
+  "para": 3,
+  "startMs": 42035,
+  "endMs": 42182
+ },
+ {
+  "text": "Stanford",
+  "dev": "स्टैनफ़र्ड",
+  "para": 3,
+  "startMs": 42182,
+  "endMs": 42575
+ },
+ {
+  "text": "ke",
+  "dev": "के",
+  "para": 3,
+  "startMs": 42575,
+  "endMs": 42725
+ },
+ {
+  "text": "professor",
+  "dev": "प्रोफ़ेसर",
+  "para": 3,
+  "startMs": 42725,
+  "endMs": 43175
+ },
+ {
+  "text": "Itamar",
+  "dev": "इतामार",
+  "para": 3,
+  "startMs": 43175,
+  "endMs": 43535
+ },
+ {
+  "text": "Simonson",
+  "dev": "साइमनसन",
+  "para": 3,
+  "startMs": 43535,
+  "endMs": 44415
+ },
+ {
+  "text": "ne.",
+  "dev": "ने।",
+  "para": 3,
+  "startMs": 44482,
+  "endMs": 44732
+ },
+ {
+  "text": "Do",
+  "dev": "दो",
+  "para": 3,
+  "startMs": 44550,
+  "endMs": 44640
+ },
+ {
+  "text": "option",
+  "dev": "ऑप्शन",
+  "para": 3,
+  "startMs": 44640,
+  "endMs": 44990
+ },
+ {
+  "text": "mein",
+  "dev": "में",
+  "para": 3,
+  "startMs": 44990,
+  "endMs": 45210
+ },
+ {
+  "text": "mehenga",
+  "dev": "महंगा",
+  "para": 3,
+  "startMs": 45270,
+  "endMs": 45747
+ },
+ {
+  "text": "wala",
+  "dev": "वाला",
+  "para": 3,
+  "startMs": 45747,
+  "endMs": 46020
+ },
+ {
+  "text": "faltu",
+  "dev": "फ़ालतू",
+  "para": 3,
+  "startMs": 46020,
+  "endMs": 46350
+ },
+ {
+  "text": "kharcha",
+  "dev": "ख़र्चा",
+  "para": 3,
+  "startMs": 46350,
+  "endMs": 46680
+ },
+ {
+  "text": "lagta",
+  "dev": "लगता",
+  "para": 3,
+  "startMs": 46680,
+  "endMs": 46950
+ },
+ {
+  "text": "hai…",
+  "dev": "है…",
+  "para": 3,
+  "startMs": 46950,
+  "endMs": 47160
+ },
+ {
+  "text": "par",
+  "dev": "पर",
+  "para": 3,
+  "startMs": 47380,
+  "endMs": 47500
+ },
+ {
+  "text": "teen",
+  "dev": "तीन",
+  "para": 3,
+  "startMs": 47500,
+  "endMs": 47770
+ },
+ {
+  "text": "mein,",
+  "dev": "में,",
+  "para": 3,
+  "startMs": 47770,
+  "endMs": 48040
+ },
+ {
+  "text": "beech",
+  "dev": "बीच",
+  "para": 3,
+  "startMs": 48100,
+  "endMs": 48466
+ },
+ {
+  "text": "wala",
+  "dev": "वाला",
+  "para": 3,
+  "startMs": 48466,
+  "endMs": 48760
+ },
+ {
+  "text": "samajhdaari.",
+  "dev": "समझदारी।",
+  "para": 3,
+  "startMs": 48760,
+  "endMs": 49580
+ },
+ {
+  "text": "Kyunki",
+  "dev": "क्योंकि",
+  "para": 3,
+  "startMs": 49580,
+  "endMs": 49980
+ },
+ {
+  "text": "log",
+  "dev": "लोग",
+  "para": 3,
+  "startMs": 49980,
+  "endMs": 50200
+ },
+ {
+  "text": "mehenga",
+  "dev": "महंगा",
+  "para": 3,
+  "startMs": 50200,
+  "endMs": 50590
+ },
+ {
+  "text": "nahi",
+  "dev": "नहीं",
+  "para": 3,
+  "startMs": 50590,
+  "endMs": 51090
+ },
+ {
+  "text": "samajhdaar",
+  "dev": "समझदार",
+  "para": 3,
+  "startMs": 51090,
+  "endMs": 51520
+ },
+ {
+  "text": "dikhna",
+  "dev": "दिखना",
+  "para": 3,
+  "startMs": 51520,
+  "endMs": 51820
+ },
+ {
+  "text": "chahte",
+  "dev": "चाहते",
+  "para": 3,
+  "startMs": 51820,
+  "endMs": 52130
+ },
+ {
+  "text": "hain.",
+  "dev": "हैं।",
+  "para": 3,
+  "startMs": 52130,
+  "endMs": 52460
+ },
+ {
+  "text": "Unki",
+  "dev": "उनकी",
+  "para": 3,
+  "startMs": 52530,
+  "endMs": 52800
+ },
+ {
+  "text": "research",
+  "dev": "रिसर्च",
+  "para": 3,
+  "startMs": 52800,
+  "endMs": 53090
+ },
+ {
+  "text": "mein",
+  "dev": "में",
+  "para": 3,
+  "startMs": 53090,
+  "endMs": 53300
+ },
+ {
+  "text": "dukaan",
+  "dev": "दुकान",
+  "para": 3,
+  "startMs": 53300,
+  "endMs": 53630
+ },
+ {
+  "text": "pe",
+  "dev": "पे",
+  "para": 3,
+  "startMs": 53630,
+  "endMs": 53760
+ },
+ {
+  "text": "do",
+  "dev": "दो",
+  "para": 3,
+  "startMs": 53760,
+  "endMs": 53890
+ },
+ {
+  "text": "camera",
+  "dev": "कैमरे",
+  "para": 3,
+  "startMs": 53890,
+  "endMs": 54240
+ },
+ {
+  "text": "rakhe",
+  "dev": "रखे",
+  "para": 3,
+  "startMs": 54240,
+  "endMs": 54910
+ },
+ {
+  "text": "gaye",
+  "dev": "गए",
+  "para": 3,
+  "startMs": 54970,
+  "endMs": 55161
+ },
+ {
+  "text": "log",
+  "dev": "लोग",
+  "para": 3,
+  "startMs": 55161,
+  "endMs": 55305
+ },
+ {
+  "text": "aadhe-aadhe",
+  "dev": "आधे-आधे",
+  "para": 3,
+  "startMs": 55365,
+  "endMs": 56058
+ },
+ {
+  "text": "bant",
+  "dev": "बँट",
+  "para": 3,
+  "startMs": 56058,
+  "endMs": 56310
+ },
+ {
+  "text": "gaye.",
+  "dev": "गए।",
+  "para": 3,
+  "startMs": 56310,
+  "endMs": 56625
+ },
+ {
+  "text": "Phir",
+  "dev": "फिर",
+  "para": 3,
+  "startMs": 56665,
+  "endMs": 57095
+ },
+ {
+  "text": "ek",
+  "dev": "एक",
+  "para": 3,
+  "startMs": 57155,
+  "endMs": 57268
+ },
+ {
+  "text": "teesra,",
+  "dev": "तीसरा,",
+  "para": 3,
+  "startMs": 57268,
+  "endMs": 57665
+ },
+ {
+  "text": "bahut",
+  "dev": "बहुत",
+  "para": 3,
+  "startMs": 57665,
+  "endMs": 57965
+ },
+ {
+  "text": "mehenga",
+  "dev": "महंगा",
+  "para": 3,
+  "startMs": 57965,
+  "endMs": 58355
+ },
+ {
+  "text": "camera",
+  "dev": "कैमरा",
+  "para": 3,
+  "startMs": 58355,
+  "endMs": 58755
+ },
+ {
+  "text": "rakha…",
+  "dev": "रखा…",
+  "para": 3,
+  "startMs": 58755,
+  "endMs": 59165
+ },
+ {
+  "text": "aur",
+  "dev": "और",
+  "para": 3,
+  "startMs": 59240,
+  "endMs": 59360
+ },
+ {
+  "text": "zyaadatar",
+  "dev": "ज़्यादातर",
+  "para": 3,
+  "startMs": 59360,
+  "endMs": 59750
+ },
+ {
+  "text": "log",
+  "dev": "लोग",
+  "para": 3,
+  "startMs": 59750,
+  "endMs": 59960
+ },
+ {
+  "text": "beech",
+  "dev": "बीच",
+  "para": 3,
+  "startMs": 60020,
+  "endMs": 60297
+ },
+ {
+  "text": "wala",
+  "dev": "वाला",
+  "para": 3,
+  "startMs": 60297,
+  "endMs": 60520
+ },
+ {
+  "text": "lene",
+  "dev": "लेने",
+  "para": 3,
+  "startMs": 60520,
+  "endMs": 60800
+ },
+ {
+  "text": "lage!",
+  "dev": "लगे!",
+  "para": 3,
+  "startMs": 60800,
+  "endMs": 61190
+ },
+ {
+  "text": "Agli",
+  "dev": "अगली",
+  "para": 4,
+  "startMs": 61455,
+  "endMs": 61685
+ },
+ {
+  "text": "subah",
+  "dev": "सुबह",
+  "para": 4,
+  "startMs": 61685,
+  "endMs": 62035
+ },
+ {
+  "text": "Bunty",
+  "dev": "बंटी",
+  "para": 4,
+  "startMs": 62035,
+  "endMs": 62315
+ },
+ {
+  "text": "ne",
+  "dev": "ने",
+  "para": 4,
+  "startMs": 62315,
+  "endMs": 62455
+ },
+ {
+  "text": "yahi",
+  "dev": "यही",
+  "para": 4,
+  "startMs": 62455,
+  "endMs": 62665
+ },
+ {
+  "text": "apne",
+  "dev": "अपने",
+  "para": 4,
+  "startMs": 62665,
+  "endMs": 62945
+ },
+ {
+  "text": "board",
+  "dev": "बोर्ड",
+  "para": 4,
+  "startMs": 62945,
+  "endMs": 63225
+ },
+ {
+  "text": "pe",
+  "dev": "पे",
+  "para": 4,
+  "startMs": 63225,
+  "endMs": 63395
+ },
+ {
+  "text": "kiya.",
+  "dev": "किया।",
+  "para": 4,
+  "startMs": 63395,
+  "endMs": 63865
+ },
+ {
+  "text": "Beech",
+  "dev": "बीच",
+  "para": 4,
+  "startMs": 63865,
+  "endMs": 64085
+ },
+ {
+  "text": "mein",
+  "dev": "में",
+  "para": 4,
+  "startMs": 64085,
+  "endMs": 64325
+ },
+ {
+  "text": "ek",
+  "dev": "एक",
+  "para": 4,
+  "startMs": 64325,
+  "endMs": 64475
+ },
+ {
+  "text": "naya",
+  "dev": "नया",
+  "para": 4,
+  "startMs": 64475,
+  "endMs": 64705
+ },
+ {
+  "text": "option",
+  "dev": "ऑप्शन",
+  "para": 4,
+  "startMs": 65055,
+  "endMs": 65305
+ },
+ {
+  "text": "Wash",
+  "dev": "वॉश",
+  "para": 4,
+  "startMs": 65365,
+  "endMs": 65700
+ },
+ {
+  "text": "plus",
+  "dev": "प्लस",
+  "para": 4,
+  "startMs": 65700,
+  "endMs": 66035
+ },
+ {
+  "text": "Interior,",
+  "dev": "इंटीरियर,",
+  "para": 4,
+  "startMs": 66035,
+  "endMs": 66775
+ },
+ {
+  "text": "saat",
+  "dev": "सात",
+  "para": 4,
+  "startMs": 66835,
+  "endMs": 67029
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 4,
+  "startMs": 67029,
+  "endMs": 67175
+ },
+ {
+  "text": "rupaye.",
+  "dev": "रुपये।",
+  "para": 4,
+  "startMs": 67175,
+  "endMs": 67545
+ },
+ {
+  "text": "Seat,",
+  "dev": "सीट,",
+  "para": 4,
+  "startMs": 67545,
+  "endMs": 67985
+ },
+ {
+  "text": "carpet,",
+  "dev": "कारपेट,",
+  "para": 4,
+  "startMs": 67985,
+  "endMs": 68555
+ },
+ {
+  "text": "dashboard",
+  "dev": "डैशबोर्ड",
+  "para": 4,
+  "startMs": 68555,
+  "endMs": 69435
+ },
+ {
+  "text": "sab",
+  "dev": "सब",
+  "para": 4,
+  "startMs": 69435,
+  "endMs": 69615
+ },
+ {
+  "text": "naye",
+  "dev": "नए",
+  "para": 4,
+  "startMs": 69615,
+  "endMs": 69935
+ },
+ {
+  "text": "jaisa.",
+  "dev": "जैसा।",
+  "para": 4,
+  "startMs": 69935,
+  "endMs": 70405
+ },
+ {
+  "text": "Upar",
+  "dev": "ऊपर",
+  "para": 4,
+  "startMs": 70405,
+  "endMs": 70715
+ },
+ {
+  "text": "ek",
+  "dev": "एक",
+  "para": 4,
+  "startMs": 70715,
+  "endMs": 70935
+ },
+ {
+  "text": "chhota",
+  "dev": "छोटा",
+  "para": 4,
+  "startMs": 70935,
+  "endMs": 71205
+ },
+ {
+  "text": "sa",
+  "dev": "सा",
+  "para": 4,
+  "startMs": 71205,
+  "endMs": 71505
+ },
+ {
+  "text": "sitaara",
+  "dev": "सितारा",
+  "para": 4,
+  "startMs": 71505,
+  "endMs": 72305
+ },
+ {
+  "text": "\"Sabse",
+  "dev": "\"सबसे",
+  "para": 4,
+  "startMs": 72305,
+  "endMs": 72625
+ },
+ {
+  "text": "popular\".",
+  "dev": "पॉपुलर\"।",
+  "para": 4,
+  "startMs": 72625,
+  "endMs": 73345
+ },
+ {
+  "text": "Aur",
+  "dev": "और",
+  "para": 4,
+  "startMs": 73415,
+  "endMs": 73515
+ },
+ {
+  "text": "saat",
+  "dev": "सात",
+  "para": 4,
+  "startMs": 73575,
+  "endMs": 73763
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 4,
+  "startMs": 73763,
+  "endMs": 73905
+ },
+ {
+  "text": "mein",
+  "dev": "में",
+  "para": 4,
+  "startMs": 73905,
+  "endMs": 74145
+ },
+ {
+  "text": "kaam",
+  "dev": "काम",
+  "para": 4,
+  "startMs": 74145,
+  "endMs": 74425
+ },
+ {
+  "text": "bhi",
+  "dev": "भी",
+  "para": 4,
+  "startMs": 74425,
+  "endMs": 74535
+ },
+ {
+  "text": "utna",
+  "dev": "उतना",
+  "para": 4,
+  "startMs": 74535,
+  "endMs": 74845
+ },
+ {
+  "text": "hi",
+  "dev": "ही",
+  "para": 4,
+  "startMs": 74845,
+  "endMs": 75005
+ },
+ {
+  "text": "dil",
+  "dev": "दिल",
+  "para": 4,
+  "startMs": 75065,
+  "endMs": 75263
+ },
+ {
+  "text": "se",
+  "dev": "से",
+  "para": 4,
+  "startMs": 75263,
+  "endMs": 75395
+ },
+ {
+  "text": "kiya.",
+  "dev": "किया।",
+  "para": 4,
+  "startMs": 75395,
+  "endMs": 76025
+ },
+ {
+  "text": "Ek",
+  "dev": "एक",
+  "para": 5,
+  "startMs": 76160,
+  "endMs": 76250
+ },
+ {
+  "text": "mahine",
+  "dev": "महीने",
+  "para": 5,
+  "startMs": 76250,
+  "endMs": 76610
+ },
+ {
+  "text": "mein",
+  "dev": "में",
+  "para": 5,
+  "startMs": 76610,
+  "endMs": 76830
+ },
+ {
+  "text": "aadhe",
+  "dev": "आधे",
+  "para": 5,
+  "startMs": 76830,
+  "endMs": 77090
+ },
+ {
+  "text": "grahak",
+  "dev": "ग्राहक",
+  "para": 5,
+  "startMs": 77090,
+  "endMs": 77460
+ },
+ {
+  "text": "saat",
+  "dev": "सात",
+  "para": 5,
+  "startMs": 79350,
+  "endMs": 79790
+ },
+ {
+  "text": "sau",
+  "dev": "सौ",
+  "para": 5,
+  "startMs": 79850,
+  "endMs": 79954
+ },
+ {
+  "text": "wala",
+  "dev": "वाला",
+  "para": 5,
+  "startMs": 79954,
+  "endMs": 80093
+ },
+ {
+  "text": "lene",
+  "dev": "लेने",
+  "para": 5,
+  "startMs": 80093,
+  "endMs": 80232
+ },
+ {
+  "text": "lage.",
+  "dev": "लगे।",
+  "para": 5,
+  "startMs": 80232,
+  "endMs": 80407
+ },
+ {
+  "text": "Kamai",
+  "dev": "कमाई",
+  "para": 5,
+  "startMs": 80407,
+  "endMs": 80581
+ },
+ {
+  "text": "saadhe",
+  "dev": "साढ़े",
+  "para": 5,
+  "startMs": 80581,
+  "endMs": 80789
+ },
+ {
+  "text": "baarah",
+  "dev": "बारह",
+  "para": 5,
+  "startMs": 80849,
+  "endMs": 80947
+ },
+ {
+  "text": "hazaar",
+  "dev": "हज़ार",
+  "para": 5,
+  "startMs": 80947,
+  "endMs": 81045
+ },
+ {
+  "text": "se",
+  "dev": "से",
+  "para": 5,
+  "startMs": 81045,
+  "endMs": 81077
+ },
+ {
+  "text": "saadhe",
+  "dev": "साढ़े",
+  "para": 5,
+  "startMs": 81077,
+  "endMs": 81176
+ },
+ {
+  "text": "athaarah",
+  "dev": "अठारह",
+  "para": 5,
+  "startMs": 81216,
+  "endMs": 81466
+ },
+ {
+  "text": "hazaar",
+  "dev": "हज़ार",
+  "para": 5,
+  "startMs": 81643,
+  "endMs": 81893
+ },
+ {
+  "text": "roz!",
+  "dev": "रोज़!",
+  "para": 5,
+  "startMs": 82070,
+  "endMs": 82510
+ },
+ {
+  "text": "Machine",
+  "dev": "मशीन",
+  "para": 5,
+  "startMs": 82815,
+  "endMs": 83135
+ },
+ {
+  "text": "ki",
+  "dev": "की",
+  "para": 5,
+  "startMs": 83135,
+  "endMs": 83305
+ },
+ {
+  "text": "kisht",
+  "dev": "किश्त",
+  "para": 5,
+  "startMs": 83305,
+  "endMs": 83735
+ },
+ {
+  "text": "ab",
+  "dev": "अब",
+  "para": 5,
+  "startMs": 84635,
+  "endMs": 84995
+ },
+ {
+  "text": "samay",
+  "dev": "समय",
+  "para": 5,
+  "startMs": 85265,
+  "endMs": 85515
+ },
+ {
+  "text": "pe…",
+  "dev": "पे…",
+  "para": 5,
+  "startMs": 85575,
+  "endMs": 85595
+ },
+ {
+  "text": "aur",
+  "dev": "और",
+  "para": 5,
+  "startMs": 85595,
+  "endMs": 85615
+ },
+ {
+  "text": "Bunty",
+  "dev": "बंटी",
+  "para": 5,
+  "startMs": 85615,
+  "endMs": 85648
+ },
+ {
+  "text": "ke",
+  "dev": "के",
+  "para": 5,
+  "startMs": 85648,
+  "endMs": 85661
+ },
+ {
+  "text": "chehre",
+  "dev": "चेहरे",
+  "para": 5,
+  "startMs": 85661,
+  "endMs": 85701
+ },
+ {
+  "text": "pe",
+  "dev": "पे",
+  "para": 5,
+  "startMs": 85701,
+  "endMs": 85714
+ },
+ {
+  "text": "muskaan",
+  "dev": "मुस्कान",
+  "para": 5,
+  "startMs": 85715,
+  "endMs": 86345
+ },
+ {
+  "text": "wapas.",
+  "dev": "वापस।",
+  "para": 5,
+  "startMs": 86345,
+  "endMs": 86855
+ },
+ {
+  "text": "Kabhi-kabhi",
+  "dev": "कभी-कभी",
+  "para": 6,
+  "startMs": 87080,
+  "endMs": 87220
+ },
+ {
+  "text": "grahak",
+  "dev": "ग्राहक",
+  "para": 6,
+  "startMs": 87430,
+  "endMs": 87850
+ },
+ {
+  "text": "ko",
+  "dev": "को",
+  "para": 6,
+  "startMs": 87850,
+  "endMs": 88030
+ },
+ {
+  "text": "sasta",
+  "dev": "सस्ता",
+  "para": 6,
+  "startMs": 88030,
+  "endMs": 88340
+ },
+ {
+  "text": "nahi…",
+  "dev": "नहीं…",
+  "para": 6,
+  "startMs": 88340,
+  "endMs": 88800
+ },
+ {
+  "text": "sahi",
+  "dev": "सही",
+  "para": 6,
+  "startMs": 88800,
+  "endMs": 89170
+ },
+ {
+  "text": "option",
+  "dev": "ऑप्शन",
+  "para": 6,
+  "startMs": 89170,
+  "endMs": 89620
+ },
+ {
+  "text": "chahiye",
+  "dev": "चाहिए",
+  "para": 6,
+  "startMs": 89680,
+  "endMs": 90118
+ },
+ {
+  "text": "hota",
+  "dev": "होता",
+  "para": 6,
+  "startMs": 90118,
+  "endMs": 90369
+ },
+ {
+  "text": "hai.",
+  "dev": "है।",
+  "para": 6,
+  "startMs": 90369,
+  "endMs": 90620
+ },
+ {
+  "text": "Aapki",
+  "dev": "आपकी",
+  "para": 6,
+  "startMs": 90660,
+  "endMs": 90900
+ },
+ {
+  "text": "dukaan",
+  "dev": "दुकान",
+  "para": 6,
+  "startMs": 90900,
+  "endMs": 91200
+ },
+ {
+  "text": "mein",
+  "dev": "में",
+  "para": 6,
+  "startMs": 91200,
+  "endMs": 91370
+ },
+ {
+  "text": "kaun",
+  "dev": "कौन",
+  "para": 6,
+  "startMs": 92560,
+  "endMs": 93040
+ },
+ {
+  "text": "se",
+  "dev": "से",
+  "para": 6,
+  "startMs": 93100,
+  "endMs": 93155
+ },
+ {
+  "text": "do",
+  "dev": "दो",
+  "para": 6,
+  "startMs": 93155,
+  "endMs": 93211
+ },
+ {
+  "text": "option",
+  "dev": "ऑप्शन",
+  "para": 6,
+  "startMs": 93211,
+  "endMs": 93379
+ },
+ {
+  "text": "hain?",
+  "dev": "हैं?",
+  "para": 6,
+  "startMs": 93379,
+  "endMs": 93519
+ },
+ {
+  "text": "Comment",
+  "dev": "कमेंट",
+  "para": 6,
+  "startMs": 93519,
+  "endMs": 93714
+ },
+ {
+  "text": "kijiye",
+  "dev": "कीजिए",
+  "para": 6,
+  "startMs": 93714,
+  "endMs": 93882
+ },
+ {
+  "text": "teesra",
+  "dev": "तीसरा",
+  "para": 6,
+  "startMs": 93882,
+  "endMs": 94049
+ },
+ {
+  "text": "hum",
+  "dev": "हम",
+  "para": 6,
+  "startMs": 94050,
+  "endMs": 94140
+ },
+ {
+  "text": "batayenge.",
+  "dev": "बताएँगे।",
+  "para": 6,
+  "startMs": 94140,
+  "endMs": 94740
+ },
+ {
+  "text": "Follow",
+  "dev": "फ़ॉलो",
+  "para": 6,
+  "startMs": 94740,
+  "endMs": 95140
+ },
+ {
+  "text": "kijiye",
+  "dev": "कीजिए",
+  "para": 6,
+  "startMs": 95140,
+  "endMs": 95640
+ },
+ {
+  "text": "Sujhaav",
+  "dev": "सुझाव",
+  "para": 6,
+  "startMs": 95640,
+  "endMs": 96140
+ },
+ {
+  "text": "Sakha.",
+  "dev": "सखा।",
+  "para": 6,
+  "startMs": 96140,
+  "endMs": 96540
+ }
+]

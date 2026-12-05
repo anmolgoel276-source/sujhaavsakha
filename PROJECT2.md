@@ -84,7 +84,7 @@
 1. Read LESSONS2.md.
 2. Script FIRST (captions + ElevenLabs text) → user reviews/finalises → ONLY THEN storyboard `storyboards2/epNNN_2.md` (detailed characters, props and backgrounds in every scene); voiceover text → `audio2/epNNN_2_vo.txt` (Devanagari + Roman, same word count per paragraph) and `audio2/epNNN_2_elevenlabs.txt` (Devanagari + emotion tags, no pause tags).
 3. User generates the voice in ElevenLabs (Eleven v3) → save as `audio2/epNNN_2_raw.mp3`.
-4. Fit to length: `python3 scripts2/tighten-pauses2.py audio2/epNNN_2_raw.mp3 /tmp/x.wav 0.40 0.75 -48` (keeps sighs) → `ffmpeg -i /tmp/x.wav -af atempo=1.2 audio2/epNNN_2.mp3` (pick the factor that lands ≈ 2:00).
+4. Fit to length: `python3 scripts2/tighten-pauses2.py audio2/epNNN_2_raw.mp3 /tmp/x.wav 0.40 0.75 -48` (keeps sighs) → `ffmpeg -i /tmp/x.wav -af atempo=1.2 audio2/epNNN_2.mp3` (pick the factor that lands within 90–100 s; skip the pause-trim if pauses are already short) and always add `loudnorm=I=-16:TP=-1.5:LRA=11` for phone loudness.
 5. Word timings: `python3 scripts2/chunk-transcribe2.py audio2/epNNN_2.mp3 whisper2/epNNN_chunks.json small hi` → `python3 scripts2/align2.py whisper2/epNNN_chunks.json audio2/epNNN_2_vo.txt episodes2/epNNN_2/words2.json`.
 6. Build scenes → `episodes2/epNNN_2/EpNNN_2.tsx` (animations triggered by spoken words), register in `src2/Root2.tsx` as `EpNNN-2`.
 7. Check stills, then render → `renders2/epNNN_2.mp4`.
