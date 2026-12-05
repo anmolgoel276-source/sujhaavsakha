@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import "@fontsource/baloo-2/800.css";
 import { Storybook2, INK2 } from "../../backgrounds2/scenes2";
-import { P2, FONT } from "./props";
+import { P2, FONT, DetailingMachine2 } from "./props";
 
 const W = 1080, H = 1920;
 const B: React.FC<{ x: number; y: number; w: number; h: number; f: string; rx?: number; o?: number; s?: number }> = ({ x, y, w, h, f, rx = 0, o = 1, s = 3 }) => (
@@ -221,6 +221,9 @@ export const EP002_BGS: Record<string, React.FC> = {
   "ep002-wash-night": () => <WashBG2 night />,
   "ep002-wash-front": () => <WashFront2 />,
   "ep002-machine-corner": () => <MachineCornerBG2 />,
+  // machine baked in (no live redraw → no shimmer); the loan tag is animated separately
+  "ep002-machine-dusty": () => <AbsoluteFill><MachineCornerBG2 /><div style={{ position: "absolute", left: 400, top: 800 }}><DetailingMachine2 covered dust={1} cobweb={1} loanTag={false} width={567} /></div></AbsoluteFill>,
+  "ep002-machine-running": () => <AbsoluteFill><MachineCornerBG2 /><div style={{ position: "absolute", left: 470, top: 820 }}><DetailingMachine2 covered={false} dust={0} cobweb={0} loanTag={false} running width={546} /></div></AbsoluteFill>,
   "ep002-dhaaba-night": () => <DhaabaBG2 />,
   "ep002-concept": () => <ConceptBG2 />,
   "ep002-camera-shop": () => <CameraShopBG2 />,

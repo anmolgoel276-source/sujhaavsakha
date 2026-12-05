@@ -16,8 +16,8 @@ const R: React.FC<{ x: number; y: number; w: number; h: number; f: string; rx?: 
 );
 
 // ---------------- Detailing machine (polisher on a trolley) ----------------
-export const DetailingMachine2: React.FC<{ covered?: boolean; dust?: number; running?: boolean; loanTag?: boolean; cobweb?: number; swing?: number }> = ({ covered = true, dust = 1, running = false, loanTag = true, cobweb = 1, swing = 0 }) => (
-  <Svg w={420} h={560}>
+export const DetailingMachine2: React.FC<{ covered?: boolean; dust?: number; running?: boolean; loanTag?: boolean; cobweb?: number; swing?: number; width?: number }> = ({ covered = true, dust = 1, running = false, loanTag = true, cobweb = 1, swing = 0, width = 420 }) => (
+  <svg width={width} height={width * (560 / 420)} viewBox="0 0 420 560" style={{ overflow: "visible" }}>
     {/* trolley */}
     <R x={60} y={420} w={300} h={26} f="#8E959C" rx={8} />
     {[90, 330].map((x) => <g key={x}><circle cx={x} cy={490} r={34} fill="#3E3A44" stroke={INK} strokeWidth={sw} /><circle cx={x} cy={490} r={12} fill="#C9CED4" /></g>)}
@@ -63,7 +63,7 @@ export const DetailingMachine2: React.FC<{ covered?: boolean; dust?: number; run
       </g>
     </g>}
     {running && [0, 1, 2].map((i) => <path key={i} d={`M ${250 + i * 30} 60 l 10 -26 l 10 26`} stroke="#FFD84D" strokeWidth={6} fill="none" strokeLinecap="round" />)}
-  </Svg>
+  </svg>
 );
 
 // ---------------- Rate board (A-frame whiteboard) ----------------
@@ -242,3 +242,18 @@ export const Camera2: React.FC<{ kind: "basic" | "mid" | "pro"; width?: number }
     </Svg>
   );
 };
+
+/** The loan tag on its own (same coordinate space as DetailingMachine2), so only this small piece animates. */
+export const LoanTag2: React.FC<{ swing?: number; width?: number }> = ({ swing = 0, width = 420 }) => (
+  <svg width={width} height={width * (560 / 420)} viewBox="0 0 420 560" style={{ overflow: "visible" }}>
+    <g transform={`rotate(${swing} 110 175)`}>
+      <line x1={110} y1={175} x2={60} y2={250} stroke={INK} strokeWidth={3} />
+      <g transform="rotate(-8 40 290)">
+        <rect x={-40} y={240} width={170} height={86} rx={10} fill="#FFFDF6" stroke={INK} strokeWidth={4} />
+        <circle cx={-20} cy={262} r={7} fill="#FFFFFF" stroke={INK} strokeWidth={2} />
+        <text x={50} y={278} textAnchor="middle" fontSize={30} fontWeight={800} fill="#D7263D" fontFamily={FONT}>₹2,50,000</text>
+        <text x={50} y={312} textAnchor="middle" fontSize={26} fontWeight={800} fill={INK} fontFamily={FONT}>LOAN</text>
+      </g>
+    </g>
+  </svg>
+);

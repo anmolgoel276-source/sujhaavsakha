@@ -10,7 +10,7 @@ import { pop, fade, ease, blinkAt, countUp, msToF } from "../../src2/anim2";
 import { Person2, Look2, Mood2 } from "../../characters2/Person2";
 import { castLook2 } from "../../characters2/cast2";
 import { Watermark2 } from "../../brand2/Outro2";
-import { P2, INK, FONT, DetailingMachine2, RateBoard2, RATES_TWO, RATES_THREE, Rate, Car2, CarGrid2, PhoneSMS2, Calendar2, Thaali2, Charpai2, Balance2, Camera2 } from "./props";
+import { P2, INK, FONT, LoanTag2, RateBoard2, RATES_TWO, RATES_THREE, Rate, Car2, CarGrid2, PhoneSMS2, Calendar2, Thaali2, Charpai2, Balance2, Camera2 } from "./props";
 
 const words = WORDS as (Word2 & { dev: string })[];
 const clean = (w: string) => w.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -100,8 +100,8 @@ const S01: React.FC<{ from: number }> = ({ from }) => {
   const tLakh = l(find(0, "dhaai")), tDhool = l(find(0, "dhool"));
   return (
     <Scene>
-      <BG id="ep002-machine-corner" />
-      <At x={400} y={800} style={{ transform: "scale(1.35)", transformOrigin: "0 0" }}><DetailingMachine2 covered dust={fade(f, tDhool - 10, 20)} cobweb={fade(f, tDhool, 25)} swing={Math.sin(f * 0.12) * (f > tLakh ? 10 : 3)} /></At>
+      <BG id="ep002-machine-dusty" />
+      <At x={400} y={800}><LoanTag2 width={567} swing={f < tLakh ? 0 : 14 * Math.sin((f - tLakh) * 0.3) * Math.exp(-(f - tLakh) / 22)} /></At>
       <Dust from={tDhool - 6} />
       <Who l={BUNTY({ prop: "none" })} x={40} h={820} mood={f >= tDhool ? "sad" : "worried"} seed={1} />
       <Title at={tLakh} y={290} size={78}><span style={{ color: "#D7263D" }}>₹2.5 lakh</span> ki machine…{f >= tDhool - 4 && <><br />…sirf <span style={{ color: "#8A7B6A" }}>dhool</span> 😞</>}</Title>
@@ -329,8 +329,7 @@ const S15: React.FC<{ from: number }> = ({ from }) => {
   const tK = l(find(5, "kisht")), tS = l(find(5, "samay")), tM = l(find(5, "muskaan"));
   return (
     <Scene>
-      <BG id="ep002-machine-corner" />
-      <At x={470} y={820} style={{ transform: "scale(1.3)", transformOrigin: "0 0" }}><DetailingMachine2 covered={false} dust={0} cobweb={0} loanTag={false} running /></At>
+      <BG id="ep002-machine-running" />
       <Who l={BUNTY({ prop: "none" })} x={30} h={820} mood={f >= tM ? "excited" : "happy"} seed={1} />
       <At x={90} y={290} style={{ transform: `rotate(-4deg) scale(${pop(f, tK)})`, transformOrigin: "50% 100%" }}><PhoneSMS2 text="EMI PAID ✔ ₹7,850" ok scale={0.7} /></At>
       <At x={600} y={330}><Calendar2 month="APRIL" state={f >= tS ? "paid" : "due"} width={300} /></At>
