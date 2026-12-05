@@ -35,13 +35,13 @@ const Center: React.FC<{ y: number; children: React.ReactNode; style?: React.CSS
 const Tint: React.FC<{ c: string; o?: number }> = ({ c, o = 1 }) => <AbsoluteFill style={{ background: c, opacity: o }} />;
 
 /** Character standing on the ground (feet) or behind furniture (waist). Breathing + blinking; optional slide-in / fade-out. */
-const Who: React.FC<{ l: Look2; x: number; feet?: number; waist?: number; h?: number; mood?: Mood2; flip?: boolean; seed?: number; enter?: number; dir?: 1 | -1; leave?: number; leaveDir?: 1 | -1 }> = ({ l, x, feet = 1575, waist, h = 800, mood = "happy", flip, seed = 0, enter, dir = 1, leave, leaveDir = 1 }) => {
+const Who: React.FC<{ l: Look2; x: number; feet?: number; waist?: number; h?: number; mood?: Mood2; flip?: boolean; seed?: number; enter?: number; dir?: 1 | -1; leave?: number; leaveDir?: 1 | -1; leaveDur?: number }> = ({ l, x, feet = 1575, waist, h = 800, mood = "happy", flip, seed = 0, enter, dir = 1, leave, leaveDir = 1, leaveDur = 14 }) => {
   const f = useCurrentFrame();
   const gap = h * (30 / 800);
   const bottom = waist !== undefined ? 1920 - (waist - h * (559 / 800)) - h : 1920 - feet - gap;
   let dx = 0, op = 1;
   if (enter !== undefined) { const k = ease(f, enter, enter + 14); dx = (1 - k) * 700 * dir; op = f >= enter ? 1 : 0; }
-  if (leave !== undefined && f >= leave) { const k = ease(f, leave, leave + 14); dx += k * 160 * leaveDir; op *= 1 - k; }
+  if (leave !== undefined && f >= leave) { const k = ease(f, leave, leave + leaveDur); dx += k * 160 * leaveDir; op *= 1 - k; }
   if (op <= 0) return null;
   const breathe = 1 + Math.sin(f * 0.1 + seed) * 0.006;
   return (
@@ -90,7 +90,7 @@ const KIDS = ["riya", "student-boy", "student-girl2", "student-boy2", "kid-boy",
 const Desk: React.FC<{ y: number; h?: number }> = ({ y, h = 80 }) => (
   <div style={{ position: "absolute", left: 60, right: 60, top: y, height: h, background: "#B07A4F", border: `4px solid ${INK}`, borderRadius: 10, boxShadow: "inset 0 10px 0 rgba(255,255,255,0.15)" }} />
 );
-const Class: React.FC<{ enter?: (i: number) => number | undefined; gone?: (i: number) => number | undefined; ticks?: boolean[]; tickAt?: number; mood?: Mood2 }> = ({ enter = () => undefined, gone = () => undefined, ticks, tickAt = 0, mood = "happy" }) => {
+const Class: React.FC<{ enter?: (i: number) => number | undefined; gone?: (i: number) => number | undefined; leaveDur?: number; ticks?: boolean[]; tickAt?: number; mood?: Mood2 }> = ({ enter = () => undefined, gone = () => undefined, leaveDur, ticks, tickAt = 0, mood = "happy" }) => {
   const f = useCurrentFrame();
   const kidPop = (i: number, el: React.ReactNode) => {
     const e = enter(i);
@@ -100,9 +100,9 @@ const Class: React.FC<{ enter?: (i: number) => number | undefined; gone?: (i: nu
   };
   return (
     <>
-      {KIDS.slice(0, 5).map((id, i) => kidPop(i, <Who l={look(id)} x={90 + i * 180} waist={1350} h={400} mood={mood} seed={i * 1.7} leave={gone(i)} />))}
+      {KIDS.slice(0, 5).map((id, i) => kidPop(i, <Who l={look(id)} x={90 + i * 180} waist={1350} h={400} mood={mood} seed={i * 1.7} leave={gone(i)} leaveDur={leaveDur} />))}
       <Desk y={1320} h={70} />
-      {KIDS.slice(5).map((id, i) => kidPop(i + 5, <Who l={look(id)} x={40 + i * 190} waist={1480} h={460} mood={mood} flip={i % 2 === 1} seed={i * 2.3 + 1} leave={gone(i + 5)} />))}
+      {KIDS.slice(5).map((id, i) => kidPop(i + 5, <Who l={look(id)} x={40 + i * 190} waist={1480} h={460} mood={mood} flip={i % 2 === 1} seed={i * 2.3 + 1} leave={gone(i + 5)} leaveDur={leaveDur} />))}
       <Desk y={1450} h={90} />
       {ticks && f >= tickAt && ticks.map((t, i) => <div key={i} style={{ position: "absolute", left: i < 5 ? 150 + i * 180 : 110 + (i - 5) * 190, top: i < 5 ? 1030 : 1110, fontSize: 52, transform: `scale(${pop(f, tickAt + i * 2)})` }}>{t ? "✅" : "❌"}</div>)}
     </>
@@ -136,7 +136,7 @@ const S02: React.FC<{ from: number }> = ({ from }) => {
       <BG id="ep003-tuition-day" />
       {f >= tTeen && <At x={640} y={300} style={{ transform: `scale(${pop(f, tTeen)})` }}><Pill bg={P3.highlight} size={44}>📅 3 mahine baad…</Pill></At>}
       <Who l={SANGEETA({ prop: "none" })} x={430} waist={1330} h={780} mood={f >= tAath ? "sad" : "neutral"} seed={1} />
-      <Class gone={(i) => (leaving.includes(i) ? tAath + leaving.indexOf(i) * 2 : undefined)} />
+      <Class gone={(i) => (leaving.includes(i) ? tAath + leaving.indexOf(i) * 5 : undefined)} leaveDur={26} />
       <Title at={tAath} y={680} size={72}>3 mahine → <span style={{ color: "#D7263D" }}>8 chale gaye</span> 😞</Title>
       <Sfx at={tTeen} name="pop2" /><Sfx at={tAath} name="whoosh2" vol={0.5} /><Sfx at={tAath + 8} name="meh2" vol={0.35} />
     </Scene>
@@ -144,17 +144,17 @@ const S02: React.FC<{ from: number }> = ({ from }) => {
 };
 const S03: React.FC<{ from: number }> = ({ from }) => {
   const f = useCurrentFrame(); const l = L(from);
-  const tM = l(find(0, "marks")), tPhir = l(find(0, "phir")), tChhod = l(find(0, "chhod", 1));
+  const tM = l(find(0, "marks")), tPhir = l(find(0, "phir"));
   const cards: [string, number, number, number, number][] = [["Aman", 52, 71, -10, 90], ["Tanu", 48, 66, -4, 330], ["Monu", 55, 74, 4, 570], ["Neha", 60, 78, 10, 800]];
   return (
     <Scene>
       <BG id="ep003-tuition-day" />
       <Tint c="rgba(243,239,226,0.65)" />
       {cards.map(([n, a, b, r, x], i) => { const t = tM + i * 3; return f >= t && <At key={n} x={x - 40} y={560} style={{ transform: `translateY(${(1 - ease(f, t, t + 10)) * 400}px)`, opacity: ease(f, t, t + 6) }}><ReportCard3 name={n} from={a} to={b} rot={r} /></At>; })}
-      <Who l={SANGEETA({ prop: "none" })} x={300} feet={1600} h={820} mood={f >= tChhod ? "sad" : "surprised"} seed={1} />
-      <Title at={tM} y={300} size={66}>Marks <span style={{ color: "#2E9E6E" }}>achhe</span> ↑{f >= tPhir && <>… phir bhi <span style={{ color: "#D7263D" }}>chhod gaye?!</span> 🤔</>}</Title>
+      <Who l={SANGEETA({ prop: "none" })} x={300} feet={1600} h={820} mood={f >= tPhir ? "sad" : "surprised"} seed={1} />
+      <Title at={tM} y={300} size={66}>Marks <span style={{ color: "#2E9E6E" }}>achhe</span> ↑{f >= tPhir && <>… phir bhi <span style={{ color: "#D7263D" }}>chale gaye?!</span> 🤔</>}</Title>
       {cards.map((_, i) => <Sfx key={i} at={tM + i * 3} name="pop2" vol={0.3} />)}
-      <Sfx at={tChhod} name="stamp2" vol={0.5} />
+      <Sfx at={tPhir} name="stamp2" vol={0.5} />
     </Scene>
   );
 };
@@ -368,7 +368,7 @@ const S17: React.FC<{ from: number }> = ({ from }) => {
 export const Ep003_2: React.FC = () => {
   const cuts = [
     0,
-    find(0, "aur"), find(0, "hairaani"),
+    find(0, "aur"), find(0, "marks"),
     paraStart(1), find(1, "phir"), find(1, "aur"),
     paraStart(2), find(2, "tab"),
     paraStart(3), find(3, "harvard"), find(3, "log"),
