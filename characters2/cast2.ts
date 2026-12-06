@@ -83,7 +83,19 @@ export const CAST2: CastEntry2[] = [
   { id: "locksmith", name: "Chaabi wala", role: "Locksmith · street stall", look: () => ({
     gender: "male", age: "old", skin: SKIN2.dusky, hair: HAIR2.grey, hairStyle: "short", mustache: true,
     shirt: "#C9B8A0", fullSleeves: true, over: "#6B4F3A", overType: "vest", pants: "#5B5148", prop: "key" }) },
+  // ---------- Episode 4 (highway dhaba · pratfall effect) ----------
+  { id: "gupta-dhaba", name: "Gupta ji (dhaba)", role: "Dhaba owner (~58) · kurta-pyjama, checked gamcha", look: () => ({
+    gender: "male", skin: SKIN2.medium, hair: HAIR2.grey, hairStyle: "short", greyStreak: true, mustache: true, stubble: true,
+    shirt: "#F6EBD2", fullSleeves: true, longTop: true, over: "#7A4E2D", overType: "vest", lower: "pants", pants: "#FFF8EA",
+    shoulderCloth: "#D7263D", prop: "ladle" }) },
+  { id: "sonu", name: "Sonu", role: "Gupta ji's son (~24) · t-shirt, jeans", look: () => ({
+    gender: "male", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "spiky", stubble: true,
+    shirt: "#2EC4B6", print: "stripes", printColor: "#E9FFFB", pants: "#3D5A80", prop: "phone" }) },
+  { id: "trucker", name: "Balwinder", role: "Truck driver · turban, checked shirt", look: () => ({
+    gender: "male", skin: SKIN2.dusky, hair: HAIR2.black, beard: true, headwear: "turban", headwearColor: "#1F6FB2",
+    shirt: "#E85D3A", print: "checks", printColor: "#FFD9A8", fullSleeves: true, pants: "#4A4A55", prop: "none" }) },
 ];
+
 
 export const castLook2 = (id: string, p: Palette2): Look2 => {
   const c = CAST2.find((x) => x.id === id);
