@@ -11,7 +11,7 @@ import { pop, fade, ease, blinkAt, msToF } from "../../src2/anim2";
 import { Person2, Look2, Mood2 } from "../../characters2/Person2";
 import { castLook2 } from "../../characters2/cast2";
 import { Watermark2 } from "../../brand2/Outro2";
-import { P5, INK, FONT, GOLD, RED, GREEN, PriceTag5, SareeStand5, SpreadSaree5, Bill5, HouseCard5, AnchorPrice5, Compare5 } from "./props";
+import { P5, INK, FONT, GOLD, RED, GREEN, PriceTag5, SareeStand5, SpreadSaree5, Bill5, AnchorPrice5, Compare5 } from "./props";
 import { ShopCounter5, EmporiumCounter5 } from "./StoryboardFrames5";
 
 const words = WORDS as (Word2 & { dev: string })[];
@@ -283,23 +283,6 @@ const S11: React.FC<{ from: number }> = ({ from }) => {
     </Scene>
   );
 };
-const S12: React.FC<{ from: number }> = ({ from }) => {
-  const f = useCurrentFrame(); const l = L(from);
-  const tE = l(find(3, "ek")), tZ = l(find(3, "zyada")), tL = l(find(3, "lakhon"));
-  const shake = f >= tL && f < tL + 12 ? Math.sin(f * 3) * 6 : 0;
-  return (
-    <Scene>
-      <BG id="ep005-suburb" />
-      <Tint c="rgba(255,255,255,0.35)" />
-      <PopIn at={2} x={0} y={280} style={{ width: 1080, display: "flex", justifyContent: "center" }}><Pill size={46}>🇺🇸 Ek hi ghar 🏠 · property dealers</Pill></PopIn>
-      <PopIn at={tE} x={40} y={420}><HouseCard5 width={480} listed="Kam daam" guess="normal 🙂" /></PopIn>
-      <PopIn at={tZ} x={560} y={420}><div style={{ transform: `translateX(${shake}px)` }}><HouseCard5 width={480} listed="Zyada daam" guess={f >= tL ? "lakhon zyada! 😮" : "…"} high /></div></PopIn>
-      <Who l={look("us-dealer")} x={330} feet={1700} h={760} mood={f >= tL ? "surprised" : "neutral"} seed={2} />
-      <PopIn at={tL + 8} x={0} y={1060} style={{ width: 1080, display: "flex", justifyContent: "center" }}><Pill bg={P5.highlight} size={44}>Experts bhi phas gaye!</Pill></PopIn>
-      <Sfx at={2} name="whoosh2" vol={0.3} /><Sfx at={tE} name="pop2" vol={0.35} /><Sfx at={tZ} name="pop2" vol={0.35} /><Sfx at={tL} name="ching2" vol={0.5} />
-    </Scene>
-  );
-};
 const S13: React.FC<{ from: number }> = ({ from }) => {
   const f = useCurrentFrame(); const l = L(from);
   const tD = l(find(3, "dekhta")), tT = l(find(3, "tulna"));
@@ -354,7 +337,6 @@ const S16: React.FC<{ from: number }> = ({ from }) => {
   return (
     <Scene>
       <BG id="ep005-shop" />
-      <PopIn at={2} x={0} y={1120} style={{ width: 640, display: "flex", justifyContent: "center" }}><Pill size={40}>📅 3 mahine baad…</Pill></PopIn>
       <Who l={SEEMA()} x={60} waist={1290} h={820} mood={f >= tY ? "excited" : "happy"} seed={1} />
       <Who l={look("pallavi-office")} x={680} feet={1700} h={740} mood="excited" flip seed={2} enter={0} />
       <PopLayer at={tY} origin="75% 20%"><Bubble style={{ left: 540, top: 290 }}>"Yeh wali <span style={{ color: GREEN }}>pack</span><br />kar dijiye!" 🛍️</Bubble></PopLayer>
@@ -392,7 +374,7 @@ const S18: React.FC<{ from: number }> = ({ from }) => {
       <Tint c="rgba(255,200,150,0.14)" />
       <Banarasi x={110} y={900} width={240} at={0} />
       <Who l={SEEMA()} x={330} feet={1660} h={800} mood="excited" seed={1} />
-      <Who l={look("seema-pati", { prop: "none" })} x={640} feet={1670} h={800} mood="excited" flip seed={2} />
+      <Who l={look("mrs-kapoor")} x={690} feet={1670} h={780} mood="excited" flip seed={2} />
       <At x={60} y={560} style={{ width: 960, opacity: pop(f, 2), transform: `scale(${0.9 + 0.1 * pop(f, 2)})` }}><Card style={{ textAlign: "center", fontSize: 52, fontWeight: 800 }}>Daam ghatane se pehle…{f >= tT && <> <span style={{ color: P5.accent }}>tulna sahi dikhaiye</span></>}</Card></At>
       <PopIn at={tA} x={60} y={290} origin="0% 50%"><Pill bg={P5.highlight} size={34}>💬 Aapki "₹25,000 wali saree" kaun si? 👇</Pill></PopIn>
       <PopIn at={tF} x={420} y={400}><Pill bg={P5.accent} color="#FFFFFF" size={36}>➕ Follow · Sujhaav Sakha</Pill></PopIn>
@@ -407,14 +389,14 @@ export const Ep005_2: React.FC = () => {
     0, find(0, "aur"),
     paraStart(1), find(1, "par"), find(1, "grahak"), find(1, "pati"),
     paraStart(2), find(2, "salesman"), find(2, "phir", 1),
-    paraStart(3), find(3, "nobel"), find(3, "america"), find(3, "grahak"),
+    paraStart(3), find(3, "nobel"), find(3, "grahak"),
     paraStart(4), find(4, "har"),
     paraStart(5), find(5, "aur"),
     paraStart(6),
     END,
   ].map((c, i) => (i === 0 ? 0 : Math.max(0, c - 4)));
   for (let i = 1; i < cuts.length; i++) if (cuts[i] < cuts[i - 1] + 10) cuts[i] = cuts[i - 1] + 10;
-  const scenes: React.FC<{ from: number }>[] = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18];
+  const scenes: React.FC<{ from: number }>[] = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S13, S14, S15, S16, S17, S18];
   return (
     <AbsoluteFill style={{ backgroundColor: P5.bg }}>
       {scenes.map((S, i) => (
@@ -427,7 +409,7 @@ export const Ep005_2: React.FC = () => {
       <Captions2
         words={words}
         palette={P5}
-        keywords={["25000", "dugni", "bikti", "6000", "mehngi", "aadhi", "tikau", "kamaal", "30000", "chamak", "9000", "sasti", "anchoring", "effect", "kahneman", "lakhon", "tulna", "banarasi", "60009000", "tareeka", "pack", "7500", "chupchaap", "sujhaav"]}
+        keywords={["25000", "dugni", "bikti", "6000", "mehngi", "aadhi", "tikau", "kamaal", "30000", "chamak", "9000", "sasti", "anchoring", "effect", "kahneman", "tulna", "banarasi", "60009000", "tareeka", "pack", "7500", "chupchaap", "sujhaav"]}
       />
     </AbsoluteFill>
   );

@@ -250,7 +250,7 @@ export const K18: React.FC = () => (
     <Tint c="rgba(255,200,150,0.14)" />
     <At x={110} y={900}><SareeStand5 width={240} glow /></At>
     <Stand l={SEEMA()} x={330} feet={1660} h={800} mood="excited" />
-    <Stand l={look("seema-pati", { prop: "none" })} x={640} feet={1670} h={800} mood="excited" flip />
+    <Stand l={look("mrs-kapoor")} x={640} feet={1670} h={780} mood="excited" flip />
     <At x={60} y={560} style={{ width: 960 }}><Card style={{ textAlign: "center", fontSize: 52, fontWeight: 800 }}>Daam ghatane se pehle… <span style={{ color: P5.accent }}>tulna sahi dikhaiye</span></Card></At>
     <At x={60} y={290}><Pill bg={P5.highlight} size={34}>💬 Aapki "₹25,000 wali saree" kaun si? 👇</Pill></At>
     <At x={420} y={400}><Pill bg={P5.accent} color="#FFFFFF" size={36}>➕ Follow · Sujhaav Sakha</Pill></At>

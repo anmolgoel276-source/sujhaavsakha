@@ -11,7 +11,7 @@ Blank lines = new part of the story. Word count per paragraph is the same in bot
 
 फिर चाँदनी चौक की एक बड़ी दुकान में सीमा ने कमाल देखा। सेल्समैन ने सबसे पहले तीस-हज़ार की दुल्हन वाली साड़ी खोल दी — ज़री, रेशम, चमक! फिर नौ-हज़ार वाली दिखाई... और ग्राहक बोली — "अरे, ये तो सस्ती है!" नौ-हज़ार... और सस्ती?
 
-इसे कहते हैं एंकरिंग इफ़ेक्ट — यानी जो दाम पहले दिखे, दिमाग़ बाक़ी सब उसी से नापता है। नोबेल जीतने वाले डेनियल काह्नमैन की रिसर्च ने ये दिखाया। अमेरिका में प्रॉपर्टी डीलर्स भी फँस गए — एक ही घर, पर जिन्हें पहले ज़्यादा दाम दिखाया, उन्होंने क़ीमत लाखों ज़्यादा लगाई! ग्राहक दाम नहीं देखता... पहले वाले दाम से तुलना करता है।
+इसे कहते हैं एंकरिंग इफ़ेक्ट — यानी जो दाम पहले दिखे, दिमाग़ बाक़ी सब उसी से नापता है। नोबेल जीतने वाले डेनियल काह्नमैन की रिसर्च ने ये दिखाया। ग्राहक दाम नहीं देखता... पहले वाले दाम से तुलना करता है।
 
 अगले दिन सीमा ने दरवाज़े पे सजा दी — पच्चीस-हज़ार की शाही बनारसी साड़ी। हर ग्राहक को सबसे पहले वही दिखाती — "ये हमारी सबसे ख़ास साड़ी है।" उसके बाद अपनी छह-नौ-हज़ार वाली साड़ियाँ। दाम एक-रुपया नहीं बदला... बस दिखाने का तरीक़ा बदला।
 
@@ -27,7 +27,7 @@ Lucknow, Aminabad. Seema ki chhoti si saree ki dukaan — kapda badhiya, daam im
 
 Phir Chandni Chowk ki ek badi dukaan mein Seema ne kamaal dekha. Salesman ne sabse pehle ₹30,000 ki dulhan wali saree khol di — zari, resham, chamak! Phir ₹9,000 wali dikhayi... aur grahak boli — "Arey, yeh toh sasti hai!" ₹9,000... aur sasti?
 
-Ise kehte hain Anchoring Effect — yaani jo daam pehle dikhe, dimaag baaki sab usi se naapta hai. Nobel jeetne wale Daniel Kahneman ki research ne yeh dikhaya. America mein property dealers bhi phas gaye — ek hi ghar, par jinhe pehle zyada daam dikhaya, unhone keemat lakhon zyada lagaayi! Grahak daam nahi dekhta... pehle wale daam se tulna karta hai.
+Ise kehte hain Anchoring Effect — yaani jo daam pehle dikhe, dimaag baaki sab usi se naapta hai. Nobel jeetne wale Daniel Kahneman ki research ne yeh dikhaya. Grahak daam nahi dekhta... pehle wale daam se tulna karta hai.
 
 Agle din Seema ne darwaze pe sajaa di — ₹25,000 ki shaahi Banarasi saree. Har grahak ko sabse pehle wahi dikhati — "Yeh humari sabse khaas saree hai." Uske baad apni ₹6,000–9,000 wali sarees. Daam ₹1 nahi badla... bas dikhane ka tareeka badla.
 
