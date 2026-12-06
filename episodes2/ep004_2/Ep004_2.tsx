@@ -203,10 +203,11 @@ const S07: React.FC<{ from: number }> = ({ from }) => {
     <Scene>
       <BG id="ep004-dhaba-night" />
       <Who l={GUPTA({ prop: "none" })} x={20} feet={1580} h={800} mood="neutral" seed={1} />
-      <Who l={SONU()} x={460} feet={1600} h={820} mood="worried" flip seed={2} />
+      <div style={{ position: "absolute", inset: 0, transform: `translateX(${f >= tS && f < tS + 14 ? Math.sin(f * 2.5) * 6 : 0}px)` }}><Who l={SONU()} x={460} feet={1600} h={820} mood={f >= tS ? "angry" : "worried"} flip seed={2} /></div>
+      {f >= tS && <At x={820} y={720} style={{ fontSize: 90, transform: `scale(${pop(f, tS) * (1 + Math.sin(f * 0.4) * 0.08)})` }}>💢</At>}
       <PopIn at={tR} x={60} y={280}><Phone4 scale={0.8}><Review4 name="Rahul" stars={1} text="Roti kachchi thi." hot /></Phone4></PopIn>
       {f >= tD && <div style={{ position: "absolute", inset: 0, transform: `translateX(${shake}px) scale(${pop(f, tD)})`, transformOrigin: "75% 25%" }}><Bubble style={{ left: 520, top: 380 }}>"<span style={{ color: RED }}>Delete</span> karwaate hain!" 😠</Bubble></div>}
-      <Sfx at={tR} name="ding2" vol={0.5} /><Sfx at={tD} name="stamp2" vol={0.5} />
+      <Sfx at={tR} name="ding2" vol={0.5} /><Sfx at={tS} name="meh2" vol={0.35} /><Sfx at={tD} name="stamp2" vol={0.5} />
     </Scene>
   );
 };
