@@ -114,6 +114,34 @@ export const CAST2: CastEntry2[] = [
   { id: "aunty-traveller", name: "Kamla ji", role: "Older traveller · orange saree, specs", look: () => ({
     gender: "female", age: "old", skin: SKIN2.dusky, hair: HAIR2.grey, hairStyle: "bun", glasses: true, bangles: "#2E9E6E",
     shirt: "#2E9E6E", lower: "saree", pants: "#FF8C1A", scarf: "#FF8C1A", border: "#2E9E6E", prop: "jhola" }) },
+  // ---- Episode 5 · Seema ki saree dukaan (all new) ----
+  { id: "seema-saree", name: "Seema", role: "Saree shop owner (~40), Aminabad · maroon silk saree, gold border, measuring tape", look: () => ({
+    gender: "female", age: "adult", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "bun", jhumka: true, bangles: "#F2B705",
+    shirt: "#F2B705", lower: "saree", pants: "#A1163A", scarf: "#A1163A", border: "#F2B705", prop: "tape" }) },
+  { id: "seema-pati", name: "Rajesh (Seema's husband)", role: "Practical husband · checked shirt, specs, newspaper", look: () => ({
+    gender: "male", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "short", mustache: true, glasses: true,
+    shirt: "#7EC8E3", print: "checks", printColor: "#3D5A80", fullSleeves: true, pants: "#6B6F7A", prop: "newspaper" }) },
+  { id: "cc-salesman", name: "Chandni Chowk salesman", role: "Big-shop salesman · white kurta, maroon Nehru jacket, tilak", look: () => ({
+    gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", tilak: true, stubble: true,
+    shirt: "#FFFFFF", fullSleeves: true, longTop: true, over: "#7B1E3A", overType: "vest", pants: "#FFF6E6", prop: "none" }) },
+  { id: "mrs-kapoor", name: "Mrs. Kapoor", role: "Shocked customer · teal kurti, pink dupatta, glasses, handbag", look: () => ({
+    gender: "female", skin: SKIN2.fair, hair: HAIR2.brown, hairStyle: "bob", glasses: true, bangles: "#FF6F91",
+    shirt: "#1FB5A6", longTop: true, print: "dots", printColor: "#FFFFFF", dupatta: "#FF6F91", pants: "#FFF1F6", prop: "bag" }) },
+  { id: "tanvi-bride", name: "Tanvi", role: "Bride-to-be · coral kurti, golden dupatta", look: () => ({
+    gender: "female", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "long", jhumka: true, bangles: "#E63946",
+    shirt: "#FF7F6E", longTop: true, print: "buti", printColor: "#FFE08A", dupatta: "#F2C14E", pants: "#FFF4E0", prop: "none" }) },
+  { id: "bansal-mummy", name: "Mrs. Bansal", role: "Bride's mother · purple saree, green border", look: () => ({
+    gender: "female", skin: SKIN2.dusky, hair: HAIR2.black, hairStyle: "bun", greyStreak: true, jhumka: true, bangles: "#2E9E6E",
+    shirt: "#2E9E6E", lower: "saree", pants: "#7B2CBF", scarf: "#7B2CBF", border: "#2E9E6E", prop: "jhola" }) },
+  { id: "pallavi-office", name: "Pallavi", role: "Young office-goer · lavender shirt, navy blazer, tote", look: () => ({
+    gender: "female", skin: SKIN2.deep, hair: HAIR2.black, hairStyle: "ponytail", jhumka: true,
+    shirt: "#C8B6FF", over: "#22336B", overType: "blazer", pants: "#22336B", prop: "bag" }) },
+  { id: "nirmala-ji", name: "Nirmala ji", role: "Older regular · teal cotton saree, specs", look: () => ({
+    gender: "female", age: "old", skin: SKIN2.medium, hair: HAIR2.white, hairStyle: "bun", glasses: true, bangles: "#FFD23F",
+    shirt: "#FFD23F", lower: "saree", pants: "#0FA3B1", scarf: "#0FA3B1", border: "#FF6F91", prop: "none" }) },
+  { id: "us-dealer", name: "Property dealer (America)", role: "Estate agent · grey suit, red tie, clipboard look", look: () => ({
+    gender: "male", skin: SKIN2.fair, hair: HAIR2.brown, hairStyle: "short", glasses: true,
+    shirt: "#FFFFFF", over: "#5A6478", overType: "blazer", tie: "#D7263D", pants: "#5A6478", prop: "book" }) },
 ];
 
 

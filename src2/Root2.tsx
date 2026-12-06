@@ -17,7 +17,9 @@ import { EP002_BGS } from "../episodes2/ep002_2/backgrounds";
 import { Ep002_2, EP002_DURATION } from "../episodes2/ep002_2/Ep002_2";
 import { EP003_BGS } from "../episodes2/ep003_2/backgrounds";
 import { EP004_BGS } from "../episodes2/ep004_2/backgrounds";
+import { EP005_BGS } from "../episodes2/ep005_2/backgrounds";
 import { EP004_FRAMES, FrameWithMark4, StoryboardSheet4 } from "../episodes2/ep004_2/StoryboardFrames4";
+import { EP005_FRAMES, FrameWithMark5, StoryboardSheet5 } from "../episodes2/ep005_2/StoryboardFrames5";
 import { Ep003_2, EP003_DURATION } from "../episodes2/ep003_2/Ep003_2";
 import { Ep004_2, EP004_DURATION } from "../episodes2/ep004_2/Ep004_2";
 import { EP003_FRAMES, FrameWithMark3, StoryboardSheet3 } from "../episodes2/ep003_2/StoryboardFrames3";
@@ -57,11 +59,14 @@ export const Root2: React.FC = () => (
     <Still id="Ep002-storyboard-2" component={() => <StoryboardSheet2 part={2} />} width={1500} height={1500} />
     {Object.entries(EP003_BGS).map(([id, C]) => <Still key={id} id={`Bg-${id}`} component={C} width={WIDTH2} height={HEIGHT2} />)}
     {Object.entries(EP004_BGS).map(([id, C]) => <Still key={id} id={`Bg-${id}`} component={C} width={WIDTH2} height={HEIGHT2} />)}
+    {Object.entries(EP005_BGS).map(([id, C]) => <Still key={id} id={`Bg-${id}`} component={C} width={WIDTH2} height={HEIGHT2} />)}
     {EP003_FRAMES.map(({ id, C }) => <Still key={id} id={`Ep003-sb-${id}`} component={() => <FrameWithMark3 C={C} />} width={WIDTH2} height={HEIGHT2} />)}
     <Still id="Ep003-storyboard-1" component={() => <StoryboardSheet3 part={1} />} width={1500} height={1500} />
     <Still id="Ep003-storyboard-2" component={() => <StoryboardSheet3 part={2} />} width={1500} height={1500} />
     {EP004_FRAMES.map(({ id, C }) => <Still key={id} id={`Ep004-sb-${id}`} component={() => <FrameWithMark4 C={C} />} width={WIDTH2} height={HEIGHT2} />)}
     {([1, 2, 3] as const).map((p) => <Still key={p} id={`Ep004-storyboard-${p}`} component={() => <StoryboardSheet4 part={p} />} width={1200} height={1440} />)}
+    {EP005_FRAMES.map(({ id, C }) => <Still key={id} id={`Ep005-sb-${id}`} component={() => <FrameWithMark5 C={C} />} width={WIDTH2} height={HEIGHT2} />)}
+    {([1, 2, 3] as const).map((p) => <Still key={p} id={`Ep005-storyboard-${p}`} component={() => <StoryboardSheet5 part={p} />} width={1200} height={1440} />)}
     <Still id="BackgroundSet2" component={BackgroundSet2} width={1600} height={1500} />
     <Still id="CastSheet2" component={CastSheet2} width={2400} height={1520} />
     <Still id="PaletteOptions2" component={PaletteOptions2} width={2400} height={1300} />
