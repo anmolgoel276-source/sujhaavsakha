@@ -1,0 +1,36 @@
+EPISODE 4 — VOICEOVER (Sakha) — Pratfall Effect (Gupta ji ka dhaba)
+Paste the ElevenLabs version from audio2/ep004_2_elevenlabs.txt (same words + emotion tags).
+The ROMAN version is what the on-screen captions will show.
+Blank lines = new part of the story. Word count per paragraph is the same in both versions.
+
+========== DEVANAGARI (paste this) ==========
+
+एक वन-स्टार रिव्यू ने गुप्ता जी का पच्चीस साल पुराना ढाबा बचा लिया। हाँ... वन-स्टार ने!
+
+हाईवे पे नया फ़ूड कोर्ट खुला — एसी, चमकती लाइट्स। गुप्ता जी के पास वही चारपाई, वही तंदूर। रेटिंग गिर के तीन पॉइंट चार। बिक्री आधी। बेटा सोनू बोला — "पापा, ज़मीन बेच देते हैं।" गुप्ता जी चुप... रात भर ठंडे तंदूर के पास बैठे रहे।
+
+फिर एक रिव्यू आया — वन स्टार। "रोटी कच्ची थी।" सोनू ग़ुस्से में — "डिलीट करवाते हैं!" गुप्ता जी ने ख़ुद लिखा — "आप सही हो बेटा। उस दिन तंदूर पे नया लड़का था। ग़लती हमारी है। अगली बार आइए... खाना हमारी तरफ़ से।" ग्राहक ने स्क्रीनशॉट डाल दिया — "ऐसा जवाब कभी नहीं देखा।" दो हफ़्ते में तीन सौ नए लोग आए।
+
+इसे कहते हैं प्रैटफ़ॉल इफ़ेक्ट — यानी ग़लती मान लो, तो भरोसा बढ़ जाता है। साइकोलॉजिस्ट एलियट ऐरनसन ने पाया — अच्छे इंसान की छोटी सी ग़लती, उसे और अपना बना देती है। अमेरिका की कार रेंटल कंपनी एविस सालों से घाटे में थी। उसने ऐड दिया — "हम नंबर दो हैं... इसलिए ज़्यादा मेहनत करते हैं।" कमज़ोरी ख़ुद मान ली... और एक साल में कंपनी मुनाफ़े में आ गई! परफ़ेक्ट दिखने वाले पे शक होता है... ग़लती मानने वाले पे भरोसा।
+
+अगले दिन से गुप्ता जी ने हर रिव्यू का ख़ुद जवाब दिया — अच्छा हो या बुरा। काउंटर पे बोर्ड लगाया — "हमसे ग़लती हो तो बताइए... अगला खाना हमारी तरफ़ से।" खाना वही, दाम वही... ख़र्चा सिर्फ़ थोड़ी सी हिम्मत।
+
+छह महीने में रेटिंग तीन पॉइंट चार से चार पॉइंट छह। बिक्री दुगनी। और सोनू? अब रिव्यूज़ का जवाब वही लिखता है।
+
+ग़लती छुपाने से ग्राहक जाता है... मानने से लौट आता है। आपने आख़िरी बार ग्राहक से कब कहा था — "ग़लती हमारी है"? कमेंट कीजिए। फ़ॉलो कीजिए सुझाव सखा।
+
+========== ROMAN (captions) ==========
+
+Ek one-star review ne Gupta ji ka pachchees saal purana dhaba bacha liya. Haan... one-star ne!
+
+Highway pe naya food court khula — AC, chamakti lights. Gupta ji ke paas wahi charpai, wahi tandoor. Rating gir ke teen point chaar. Bikri aadhi. Beta Sonu bola — "Papa, zameen bech dete hain." Gupta ji chup... raat bhar thande tandoor ke paas baithe rahe.
+
+Phir ek review aaya — one star. "Roti kachchi thi." Sonu gusse mein — "Delete karwaate hain!" Gupta ji ne khud likha — "Aap sahi ho beta. Us din tandoor pe naya ladka tha. Galti humari hai. Agli baar aaiye... khana humari taraf se." Grahak ne screenshot daal diya — "Aisa jawab kabhi nahi dekha." Do hafte mein teen sau naye log aaye.
+
+Ise kehte hain Pratfall Effect — yaani galti maan lo, toh bharosa badh jaata hai. Psychologist Elliot Aronson ne paaya — achhe insaan ki chhoti si galti, use aur apna bana deti hai. America ki car rental company Avis saalon se ghaate mein thi. Usne ad diya — "Hum number do hain... isliye zyada mehnat karte hain." Kamzori khud maan li... aur ek saal mein company munafe mein aa gayi! Perfect dikhne wale pe shaq hota hai... galti maanne wale pe bharosa.
+
+Agle din se Gupta ji ne har review ka khud jawab diya — achha ho ya bura. Counter pe board lagaya — "Humse galti ho toh bataiye... agla khana humari taraf se." Khana wahi, daam wahi... kharcha sirf thodi si himmat.
+
+Chhe mahine mein rating teen point chaar se chaar point chhah. Bikri dugni. Aur Sonu? Ab reviews ka jawab wahi likhta hai.
+
+Galti chhupane se grahak jaata hai... maanne se laut aata hai. Aapne aakhri baar grahak se kab kaha tha — "Galti humari hai"? Comment kijiye. Follow kijiye Sujhaav Sakha.
