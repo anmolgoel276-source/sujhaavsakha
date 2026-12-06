@@ -52,9 +52,9 @@ export const CounterFront4: React.FC = () => (
     <div style={{ position: "absolute", top: 58, left: 0, right: 0, bottom: 0, background: "#9C6B45", borderLeft: `4px solid ${INK}`, borderRight: `4px solid ${INK}`, backgroundImage: "repeating-linear-gradient(90deg, transparent 0 196px, #7E5434 196px 200px)" }} />
   </div>
 );
-const Crowd: React.FC<{ n?: number }> = ({ n = 5 }) => (
+const Crowd: React.FC<{ n?: number }> = ({ n = 6 }) => (
   <>
-    {[["trucker", 20, 1600, 640], ["office-man", 230, 1620, 600], ["smart-woman", 430, 1640, 580], ["college-girl", 620, 1620, 560], ["dadaji", 800, 1640, 590]].slice(0, n).map(([id, x, feet, h], i) => <Stand key={i} l={look(id as string, { prop: "none" })} x={x as number} feet={feet as number} h={h as number} mood="happy" flip={i % 2 === 1} />)}
+    {([["biker", 0, 1600, 640], ["meenal", 190, 1640, 600], ["family-papa", 370, 1610, 640], ["family-kid", 560, 1650, 420], ["family-mummy", 640, 1640, 600], ["aunty-traveller", 820, 1650, 580]] as const).slice(0, n).map(([id, x, feet, h], i) => <Stand key={i} l={look(id)} x={x} feet={feet} h={h} mood="happy" flip={i % 2 === 1} />)}
   </>
 );
 
@@ -79,8 +79,8 @@ export const H02: React.FC = () => (
 // P1 · Pehle
 export const H03: React.FC = () => (
   <AbsoluteFill><BG id="ep004-foodcourt" />
-    <Stand l={look("office-man", { prop: "bag" })} x={560} feet={1640} h={640} mood="happy" />
-    <Stand l={look("smart-woman")} x={760} feet={1650} h={600} mood="happy" flip />
+    <Stand l={look("biker")} x={520} feet={1640} h={640} mood="happy" />
+    <Stand l={look("meenal")} x={760} feet={1650} h={600} mood="excited" flip />
     <Title y={280} size={60}>Naya food court · <span style={{ color: "#3FA7F5" }}>AC</span> ✨</Title>
     <Cap words="AC, chamakti lights" hi={["chamakti"]} />
   </AbsoluteFill>
@@ -130,8 +130,9 @@ export const H08: React.FC = () => (
 export const H09: React.FC = () => (
   <AbsoluteFill><BG id="ep004-dhaba-day" />
     <Tint c="rgba(255,244,220,0.6)" />
-    <At x={260} y={290} style={{ transform: "rotate(-2deg)" }}><SocialPost4 width={560} /></At>
-    {["❤️", "🔁", "💬", "❤️", "🔁"].map((e, i) => <At key={i} x={[120, 880, 150, 900, 830][i]} y={[500, 420, 900, 820, 1150][i]} style={{ fontSize: 70 }}>{e}</At>)}
+    <At x={420} y={300} style={{ transform: "rotate(-2deg)" }}><SocialPost4 width={600} /></At>
+    <Stand l={look("rahul-foodie")} x={30} feet={1620} h={780} mood="excited" />
+    {["❤️", "🔁", "💬", "❤️", "🔁"].map((e, i) => <At key={i} x={[80, 300, 250, 960, 900][i]} y={[330, 420, 560, 1120, 1240][i]} style={{ fontSize: 70 }}>{e}</At>)}
     <Cap words="screenshot social media pe" hi={["social", "media"]} />
   </AbsoluteFill>
 );
@@ -193,7 +194,7 @@ export const H16: React.FC = () => (
   <AbsoluteFill><BG id="ep004-dhaba-day" />
     <Crowd />
     <At x={60} y={290}><Card style={{ textAlign: "center", padding: "14px 30px" }}><div style={{ fontSize: 34, fontWeight: 800, opacity: 0.7 }}>6 mahine</div><div style={{ fontSize: 84, fontWeight: 800 }}><s style={{ color: "#D7263D" }}>3.4</s> → <span style={{ color: "#2E9E6E" }}>4.6</span><span style={{ color: "#F5B700" }}>★</span></div></Card></At>
-    <At x={600} y={520}><Pill bg={P4.highlight} size={54}>Bikri × 2 📈</Pill></At>
+    <At x={620} y={310}><Pill bg={P4.highlight} size={54}>Bikri × 2 📈</Pill></At>
     <Cap words="three point four se four point six" hi={["four", "six"]} />
   </AbsoluteFill>
 );
@@ -243,7 +244,7 @@ export const EP004_FRAMES: { id: string; C: React.FC; title: string; time: strin
 export const FrameWithMark4: React.FC<{ C: React.FC }> = ({ C }) => <AbsoluteFill><C /><Watermark2 top={140} /></AbsoluteFill>;
 const S = 0.3;
 export const StoryboardSheet4: React.FC<{ part: 1 | 2 | 3 }> = ({ part }) => (
-  <AbsoluteFill style={{ background: "#F7F0E3", fontFamily: FONT, padding: "28px 24px" }}>
+  <AbsoluteFill style={{ background: "linear-gradient(160deg,#FFE29A,#FFB4A2 55%,#9BE7E0)", fontFamily: FONT, padding: "28px 24px" }}>
     <div style={{ fontSize: 34, fontWeight: 800, color: P4.text, textAlign: "center" }}>Episode 4 · Pratfall Effect (Gupta ji ka dhaba) — storyboard {part}/3</div>
     <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 26, marginTop: 18, padding: "0 60px" }}>
       {EP004_FRAMES.slice((part - 1) * 6, part * 6).map(({ id, C, title, time }) => (

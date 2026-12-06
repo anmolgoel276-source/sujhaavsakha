@@ -93,7 +93,27 @@ export const CAST2: CastEntry2[] = [
     shirt: "#2EC4B6", print: "stripes", printColor: "#E9FFFB", pants: "#3D5A80", prop: "phone" }) },
   { id: "trucker", name: "Balwinder", role: "Truck driver · turban, checked shirt", look: () => ({
     gender: "male", skin: SKIN2.dusky, hair: HAIR2.black, beard: true, headwear: "turban", headwearColor: "#1F6FB2",
-    shirt: "#E85D3A", print: "checks", printColor: "#FFD9A8", fullSleeves: true, pants: "#4A4A55", prop: "none" }) },
+    shirt: "#E85D3A", print: "checks", printColor: "#FFD9A8", fullSleeves: true, pants: "#4A4A55", prop: "none" }) },  { id: "rahul-foodie", name: "Rahul", role: "Young reviewer · hoodie, specs, beard", look: () => ({
+    gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", glasses: true, beard: true,
+    shirt: "#FFFFFF", over: "#FF5E5B", overType: "sweater", fullSleeves: true, pants: "#2B4C7E", prop: "phone" }) },
+  { id: "meenal", name: "Meenal", role: "Young woman · yellow kurti, jeans", look: () => ({
+    gender: "female", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "long", jhumka: true, bangles: "#FF5E5B",
+    shirt: "#FFD23F", longTop: true, print: "buti", printColor: "#FF5E5B", pants: "#3D6FB6", prop: "none" }) },
+  { id: "family-papa", name: "Mr. Sethi", role: "Family man · green pathani suit", look: () => ({
+    gender: "male", skin: SKIN2.fair, hair: HAIR2.black, hairStyle: "short", beard: true,
+    shirt: "#2E9E6E", fullSleeves: true, longTop: true, pants: "#2E9E6E", prop: "none" }) },
+  { id: "family-mummy", name: "Mrs. Sethi", role: "Family woman · pink saree", look: () => ({
+    gender: "female", skin: SKIN2.fair, hair: HAIR2.brown, hairStyle: "bun", jhumka: true, bangles: "#FFD23F",
+    shirt: "#FFD23F", lower: "saree", pants: "#FF4F8B", scarf: "#FF4F8B", border: "#FFD23F", prop: "none" }) },
+  { id: "family-kid", name: "Bittu", role: "Kid · red t-shirt, shorts", look: () => ({
+    gender: "male", age: "kid", skin: SKIN2.fair, hair: HAIR2.black, hairStyle: "short",
+    shirt: "#E63946", print: "stripes", printColor: "#FFFFFF", lower: "shorts", pants: "#264653", prop: "ball" }) },
+  { id: "biker", name: "Karan", role: "Biker · black jacket, cap back", look: () => ({
+    gender: "male", skin: SKIN2.dusky, hair: HAIR2.black, headwear: "cap", headwearColor: "#7B2CBF", capBack: true, stubble: true,
+    shirt: "#F1FAEE", over: "#22223B", overType: "blazer", fullSleeves: true, pants: "#457B9D", prop: "key" }) },
+  { id: "aunty-traveller", name: "Kamla ji", role: "Older traveller · orange saree, specs", look: () => ({
+    gender: "female", age: "old", skin: SKIN2.dusky, hair: HAIR2.grey, hairStyle: "bun", glasses: true, bangles: "#2E9E6E",
+    shirt: "#2E9E6E", lower: "saree", pants: "#FF8C1A", scarf: "#FF8C1A", border: "#2E9E6E", prop: "jhola" }) },
 ];
 
 

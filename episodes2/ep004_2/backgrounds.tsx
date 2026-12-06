@@ -17,64 +17,98 @@ const Truck: React.FC<{ x: number; y: number; s?: number; c?: string }> = ({ x, 
   </g>
 );
 
-/** Highway dhaba (day / night). Night = cold tandoor, one bulb, empty charpais. */
+/** Decorated Indian truck (side view). */
+const DecoTruck: React.FC<{ x: number; y: number; s?: number; body?: string; cab?: string }> = ({ x, y, s = 1, body = "#FF8C1A", cab = "#1FA2FF" }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <B x={0} y={0} w={320} h={200} f={body} rx={10} />
+    {Array.from({ length: 8 }).map((_, i) => <path key={i} d={`M ${i * 40} 0 l 20 24 l 20 -24`} fill={["#E63946", "#2EC4B6", "#FFD23F"][i % 3]} stroke={INK2} strokeWidth={2} />)}
+    <B x={14} y={40} w={292} h={60} f="#FFFFFF" rx={8} s={2} /><T x={160} y={84} size={34} fill="#E63946">HORN OK PLEASE</T>
+    {[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={40 + i * 60} cy={145} r={18} fill={["#E63946", "#2EC4B6", "#FFD23F", "#7B2CBF", "#3A86FF"][i]} stroke={INK2} strokeWidth={2} />)}
+    <B x={320} y={50} w={120} h={150} f={cab} rx={12} /><B x={340} y={68} w={78} h={56} f="#CFF2FF" rx={6} s={2} />
+    <path d="M 320 30 L 440 30 L 440 50 L 320 50 Z" fill="#FFD23F" stroke={INK2} strokeWidth={2} />
+    <circle cx={80} cy={210} r={32} fill="#2F2B33" /><circle cx={80} cy={210} r={12} fill="#BBB" /><circle cx={380} cy={210} r={32} fill="#2F2B33" /><circle cx={380} cy={210} r={12} fill="#BBB" />
+  </g>
+);
+/** Charpai with a wooden plank (patra) across it, with thalis + steel glasses. */
+const ServingCharpai: React.FC<{ x: number; y: number; w?: number; food?: boolean; night?: boolean }> = ({ x, y, w = 440, food = true, night }) => (
+  <g>
+    <B x={x} y={y} w={w} h={28} f="#C68642" rx={8} />
+    {Array.from({ length: Math.floor(w / 26) }).map((_, k) => <line key={k} x1={x + 12 + k * 26} y1={y + 4} x2={x + 30 + k * 26} y2={y + 24} stroke="#F3DFB0" strokeWidth={4} />)}
+    <B x={x + 10} y={y + 28} w={18} h={90} f="#8E5A2B" /><B x={x + w - 28} y={y + 28} w={18} h={90} f="#8E5A2B" />
+    <B x={x + 40} y={y - 26} w={w - 80} h={24} f="#A0522D" rx={4} />
+    {food && !night && [0, 1].map((i) => <g key={i}><ellipse cx={x + 120 + i * 200} cy={y - 30} rx={70} ry={16} fill="#DDE3E8" stroke={INK2} strokeWidth={3} />{[-36, -6, 24].map((d, k) => <circle key={k} cx={x + 120 + i * 200 + d} cy={y - 36} r={11} fill={["#F4A21E", "#7CC657", "#E63946"][k]} stroke={INK2} strokeWidth={2} />)}<path d={`M ${x + 180 + i * 200} ${y - 70} L ${x + 184 + i * 200} ${y - 28} L ${x + 204 + i * 200} ${y - 28} L ${x + 208 + i * 200} ${y - 70} Z`} fill="#C9D2DA" stroke={INK2} strokeWidth={2} /></g>)}
+  </g>
+);
+
+/** Highway dhaba (day / night). Night = cold tandoor, bulbs on, empty charpais. */
 export const Dhaba4: React.FC<{ night?: boolean }> = ({ night = false }) => (
-  <Storybook2 id={night ? "dhaba-night4" : "dhaba-day4"} bg={night ? "#1F2540" : "#FFE9C2"} light={night ? "#FFD9A0" : "#FFFFFF"}
+  <Storybook2 id={night ? "dhaba-night4" : "dhaba-day4"} bg={night ? "#17204A" : "#7FD6FF"} light={night ? "#FFD27A" : "#FFFFFF"}
     far={<>
       {night
-        ? <>{Array.from({ length: 30 }).map((_, i) => <circle key={i} cx={(i * 83) % 1080} cy={60 + ((i * 47) % 380)} r={2} fill="#FFFFFF" opacity={0.7} />)}<circle cx={880} cy={200} r={50} fill="#F4F1DE" /></>
-        : <><circle cx={860} cy={190} r={80} fill="#FFD23F" opacity={0.9} />{[[160, 210], [520, 150]].map(([x, y], i) => <g key={i}><ellipse cx={x} cy={y} rx={90} ry={34} fill="#FFFFFF" /><ellipse cx={x + 60} cy={y - 18} rx={60} ry={30} fill="#FFFFFF" /></g>)}</>}
-      {/* fields + highway with trucks */}
-      <rect y={560} width={W} height={160} fill={night ? "#26304A" : "#BFE3A0"} />
-      <rect y={700} width={W} height={90} fill={night ? "#2E2E3A" : "#8E8E99"} />
-      {Array.from({ length: 8 }).map((_, i) => <rect key={i} x={i * 150 + 20} y={740} width={80} height={8} fill="#F6E7B4" />)}
-      <Truck x={40} y={540} s={0.7} /><Truck x={640} y={560} s={0.6} c="#7CC79A" />
+        ? <>{Array.from({ length: 34 }).map((_, i) => <circle key={i} cx={(i * 83) % 1080} cy={40 + ((i * 47) % 420)} r={2.5} fill="#FFFFFF" opacity={0.8} />)}<circle cx={860} cy={170} r={54} fill="#FFF6D5" /></>
+        : <><rect width={W} height={560} fill="#8EDBFF" /><circle cx={880} cy={150} r={86} fill="#FFE14D" /><circle cx={880} cy={150} r={120} fill="#FFE14D" opacity={0.25} />{[[150, 190], [520, 120]].map(([x, y], i) => <g key={i}><ellipse cx={x} cy={y} rx={100} ry={36} fill="#FFFFFF" /><ellipse cx={x + 66} cy={y - 20} rx={64} ry={32} fill="#FFFFFF" /></g>)}</>}
+      {/* mustard fields, highway, decorated trucks */}
+      <rect y={500} width={W} height={120} fill={night ? "#2A3560" : "#FFD447"} />
+      {!night && Array.from({ length: 40 }).map((_, i) => <circle key={i} cx={(i * 29) % 1080} cy={515 + (i % 4) * 22} r={6} fill="#F2B705" />)}
+      <rect y={610} width={W} height={80} fill={night ? "#30304A" : "#6E7480"} />
+      {Array.from({ length: 8 }).map((_, i) => <rect key={i} x={i * 150 + 20} y={645} width={80} height={8} fill="#FFF3B0" />)}
+      <DecoTruck x={-40} y={470} s={0.62} /><DecoTruck x={600} y={480} s={0.58} body="#2EC4B6" cab="#E63946" />
     </>}
     near={<>
-      {/* tin roof on bamboo poles */}
-      <path d="M -20 300 L 1100 300 L 1080 380 L 0 380 Z" fill={night ? "#5E6470" : "#A9B3BE"} stroke={INK2} strokeWidth={4} />
-      {Array.from({ length: 14 }).map((_, i) => <line key={i} x1={i * 80} y1={302} x2={i * 80 - 6} y2={378} stroke={INK2} strokeWidth={2} opacity={0.5} />)}
-      {[30, 1030].map((x) => <B key={x} x={x} y={380} w={24} h={1030} f="#B07A4F" s={3} />)}
-      {/* signboard */}
-      <B x={180} y={400} w={720} h={150} f="#E85D3A" rx={16} s={5} />
-      <T x={540} y={480} size={72} fill="#FFF3C4">GUPTA DHABA</T>
-      <T x={540} y={530} size={32} fill="#FFE2A8">SHUDDH DESI KHANA · SINCE 2001</T>
+      {/* back wall (bright painted), side pillars */}
+      <rect x={0} y={690} width={W} height={640} fill={night ? "#7A5C1E" : "#FFC531"} />
+      <rect x={0} y={690} width={W} height={30} fill={night ? "#6A4A18" : "#F29E1F"} />
+      {/* blue tarpaulin + tin roof */}
+      <path d="M -20 330 L 1100 330 L 1100 420 Q 980 470 860 420 Q 740 470 620 420 Q 500 470 380 420 Q 260 470 140 420 Q 60 455 -20 420 Z" fill={night ? "#1D4E89" : "#1E88E5"} stroke={INK2} strokeWidth={4} />
+      {Array.from({ length: 10 }).map((_, i) => <line key={i} x1={i * 120} y1={336} x2={i * 120 + 10} y2={420} stroke="#FFFFFF" strokeWidth={3} opacity={0.35} />)}
+      {[20, 1030].map((x) => <B key={x} x={x} y={420} w={30} h={1000} f="#8E5A2B" />)}
+      {/* bunting */}
+      {Array.from({ length: 16 }).map((_, i) => <path key={i} d={`M ${i * 70} 440 l 35 50 l 35 -50`} fill={["#E63946", "#FFD23F", "#2EC4B6", "#7B2CBF", "#3A86FF", "#FF8C1A"][i % 6]} stroke={INK2} strokeWidth={2} />)}
+      {/* hand-painted signboard */}
+      <B x={150} y={520} w={780} h={160} f="#D62828" rx={14} s={5} />
+      <B x={162} y={532} w={756} h={136} f="none" rx={10} s={2} />
+      <T x={540} y={605} size={76} fill="#FFE14D">GUPTA DHABA</T>
+      <T x={540} y={652} size={30} fill="#FFFFFF">🌶 PURE VEG · SHUDDH DESI KHANA · SINCE 2001 🌶</T>
       {/* string lights */}
-      <path d="M 0 580 Q 540 650 1080 580" stroke="#3E3A44" strokeWidth={3} fill="none" />
-      {Array.from({ length: 13 }).map((_, i) => { const x = 30 + i * 85; const y = 580 + Math.sin((i / 12) * Math.PI) * 70; const c = ["#FFD84D", "#FF7A59", "#7CF0A8", "#9FD3F0"][i % 4]; return <g key={i}>{night && <circle cx={x} cy={y + 10} r={16} fill={c} opacity={0.25} />}<circle cx={x} cy={y + 10} r={8} fill={night ? c : "#FFFDF0"} stroke={INK2} strokeWidth={2} /></g>; })}
-      {/* back wall: menu board (items only, no prices) + radio shelf + matka */}
-      <B x={90} y={700} w={420} h={300} f="#3E4A44" rx={14} s={5} />
-      <T x={300} y={760} size={40} fill="#FFD23F">AAJ KA MENU</T>
-      {["Dal Makhani", "Tandoori Roti", "Paneer Butter", "Lassi"].map((t, i) => <T key={t} x={130} y={820 + i * 46} size={34} fill="#FFFFFF" anchor="start">• {t}</T>)}
-      <B x={620} y={850} w={230} h={14} f="#9C6B45" />
-      <B x={650} y={786} w={150} h={66} f="#8E3B2E" rx={10} /><circle cx={690} cy={820} r={20} fill="#2F2B33" /><B x={730} y={802} w={52} h={30} f="#F6E7B4" rx={4} s={2} />
-      <ellipse cx={940} cy={960} rx={60} ry={70} fill="#B65A32" stroke={INK2} strokeWidth={3} /><ellipse cx={940} cy={896} rx={30} ry={10} fill="#8A3F22" stroke={INK2} strokeWidth={2} />
-      {night && <><line x1={540} y1={380} x2={540} y2={660} stroke={INK2} strokeWidth={3} /><circle cx={540} cy={675} r={22} fill="#FFE9A8" stroke={INK2} strokeWidth={3} /><circle cx={540} cy={675} r={90} fill="#FFE9A8" opacity={0.18} /></>}
-      {/* tandoor (glowing by day, cold by night) */}
-      {!night && <ellipse cx={880} cy={1180} rx={160} ry={160} fill="#FF7A1A" opacity={0.18} />}
-      <path d="M 790 1320 L 810 1080 L 950 1080 L 970 1320 Z" fill={night ? "#7E5A48" : "#B65A32"} stroke={INK2} strokeWidth={4} />
-      <ellipse cx={880} cy={1080} rx={70} ry={18} fill={night ? "#3A2E28" : "#FF8A2A"} stroke={INK2} strokeWidth={3} />
-      {!night && [0, 1, 2].map((i) => <path key={i} d={`M ${850 + i * 30} 1050 q 20 -40 0 -80 q -20 -40 0 -80`} stroke="#C9CED4" strokeWidth={8} fill="none" opacity={0.35} strokeLinecap="round" />)}
-      {/* big steel dal handi + roti basket */}
-      <path d="M 60 1290 L 70 1180 L 250 1180 L 260 1290 Z" fill="#B9C2CC" stroke={INK2} strokeWidth={3} />
-      <ellipse cx={160} cy={1180} rx={92} ry={18} fill={night ? "#7A6A50" : "#E2B44E"} stroke={INK2} strokeWidth={3} />
-      <B x={40} y={1290} w={250} h={20} f="#9C6B45" />
-      {/* ground */}
-      <rect y={1410} width={W} height={510} fill={night ? "#4A3B33" : "#D9B98C"} /><rect y={1410} width={W} height={14} fill={night ? "#3A2E28" : "#C29E70"} />
-      {Array.from({ length: 30 }).map((_, i) => <circle key={i} cx={(i * 71) % 1080} cy={1450 + ((i * 53) % 450)} r={3} fill={night ? "#6B5A4E" : "#B8966A"} />)}
-      {/* charpais in front */}
-      {[[60, 1640], [600, 1700]].map(([x, y], i) => <g key={i}><B x={x} y={y} w={420} h={26} f="#B07A4F" rx={8} />{Array.from({ length: 15 }).map((_, k) => <line key={k} x1={x + 12 + k * 27} y1={y + 4} x2={x + 30 + k * 27} y2={y + 22} stroke="#E8D4A8" strokeWidth={4} />)}<B x={x + 10} y={y + 26} w={18} h={80} f="#9C6B45" /><B x={x + 392} y={y + 26} w={18} h={80} f="#9C6B45" /></g>)}
+      <path d="M 40 720 Q 540 790 1040 720" stroke="#3E3A44" strokeWidth={3} fill="none" />
+      {Array.from({ length: 13 }).map((_, i) => { const x = 60 + i * 80; const y = 720 + Math.sin((i / 12) * Math.PI) * 66; const c = ["#FFE14D", "#FF5E5B", "#7CF0A8", "#7FD6FF"][i % 4]; return <g key={i}>{night && <circle cx={x} cy={y + 10} r={20} fill={c} opacity={0.35} />}<circle cx={x} cy={y + 10} r={9} fill={night ? c : "#FFFDF0"} stroke={INK2} strokeWidth={2} /></g>; })}
+      {/* wall-painted menu (no prices) + TV with cricket */}
+      <B x={70} y={820} w={360} h={270} f="#1F7A4D" rx={12} s={5} />
+      <T x={250} y={875} size={40} fill="#FFE14D">AAJ KA MENU</T>
+      {["Dal Makhani", "Tandoori Roti", "Shahi Paneer", "Meethi Lassi"].map((t, i) => <T key={t} x={100} y={930 + i * 42} size={32} fill="#FFFFFF" anchor="start">• {t}</T>)}
+      <B x={480} y={830} w={170} h={110} f="#2F2B33" rx={8} /><rect x={492} y={842} width={146} height={86} fill={night ? "#3A6EA5" : "#46B04A"} /><circle cx={565} cy={885} r={8} fill="#FFFFFF" /><rect x={520} y={900} width={90} height={6} fill="#FFFFFF" opacity={0.7} />
+      {/* water cooler drum with steel glass */}
+      <B x={700} y={940} w={120} h={170} f="#C9D2DA" rx={16} /><B x={720} y={1060} w={20} h={18} f="#8A939C" s={2} /><path d="M 760 1090 L 764 1120 L 784 1120 L 788 1090 Z" fill="#E6ECF2" stroke={INK2} strokeWidth={2} />
+      {/* open kitchen platform: tandoor + bhatti with kadhai + degchis */}
+      <B x={560} y={1150} w={500} h={180} f="#C0392B" s={4} />
+      {Array.from({ length: 6 }).map((_, r) => Array.from({ length: 6 }).map((_, c) => <rect key={`${r}${c}`} x={565 + c * 84 + (r % 2) * 40} y={1155 + r * 30} width={80} height={26} fill="none" stroke="#8E2A20" strokeWidth={2} />))}
+      {!night && <ellipse cx={940} cy={1080} rx={150} ry={150} fill="#FF7A1A" opacity={0.2} />}
+      <path d="M 860 1150 L 880 960 L 1000 960 L 1020 1150 Z" fill={night ? "#7E5A48" : "#B65A32"} stroke={INK2} strokeWidth={4} />
+      <ellipse cx={940} cy={960} rx={62} ry={16} fill={night ? "#3A2E28" : "#FF8A2A"} stroke={INK2} strokeWidth={3} />
+      {!night && [0, 1, 2].map((i) => <path key={i} d={`M ${910 + i * 30} 930 q 20 -40 0 -80 q -20 -40 0 -80`} stroke="#E0E4E8" strokeWidth={8} fill="none" opacity={0.45} strokeLinecap="round" />)}
+      <path d="M 600 1150 L 610 1080 L 790 1080 L 800 1150 Z" fill="#5B4A3E" stroke={INK2} strokeWidth={3} />
+      {!night && [0, 1, 2, 3].map((i) => <path key={i} d={`M ${630 + i * 40} 1150 q 10 -24 20 0`} fill="#FF8A2A" stroke="#E63946" strokeWidth={2} />)}
+      <path d="M 610 1080 Q 700 1130 790 1080 Z" fill="#2F2B33" stroke={INK2} strokeWidth={3} /><ellipse cx={700} cy={1080} rx={92} ry={14} fill={night ? "#5A4630" : "#E0A030"} stroke={INK2} strokeWidth={3} />
+      {[[100, 1170], [250, 1190]].map(([x, y], i) => <g key={i}><path d={`M ${x} ${y + 110} L ${x + 8} ${y} L ${x + 132} ${y} L ${x + 140} ${y + 110} Z`} fill="#C9D2DA" stroke={INK2} strokeWidth={3} /><ellipse cx={x + 70} cy={y} rx={66} ry={14} fill={night ? "#7A6A50" : ["#E2B44E", "#E07A2F"][i]} stroke={INK2} strokeWidth={3} /></g>)}
+      <B x={80} y={1280} w={330} h={20} f="#8E5A2B" />
+      {/* floor */}
+      <rect y={1330} width={W} height={590} fill={night ? "#4A3B33" : "#E8B878"} /><rect y={1330} width={W} height={14} fill={night ? "#3A2E28" : "#C98F4E"} />
+      {Array.from({ length: 30 }).map((_, i) => <circle key={i} cx={(i * 71) % 1080} cy={1370 + ((i * 53) % 520)} r={3} fill={night ? "#6B5A4E" : "#C99A5E"} />)}
+      {/* red plastic chairs + serving charpais */}
+      {[[60, 1530], [940, 1540]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><B x={0} y={0} w={110} h={18} f="#E63946" rx={6} /><B x={8} y={-110} w={94} h={110} f="#E63946" rx={14} /><B x={4} y={18} w={12} h={90} f="#E63946" /><B x={94} y={18} w={12} h={90} f="#E63946" /></g>)}
+      <ServingCharpai x={40} y={1700} night={night} /><ServingCharpai x={580} y={1740} w={460} night={night} />
+      {night && <><line x1={460} y1={690} x2={460} y2={780} stroke={INK2} strokeWidth={3} /><circle cx={460} cy={795} r={20} fill="#FFE9A8" stroke={INK2} strokeWidth={3} /><circle cx={460} cy={795} r={110} fill="#FFE9A8" opacity={0.22} /></>}
     </>}
   />
 );
 
 /** Shiny highway food court across the road (fictional). */
 export const FoodCourt4: React.FC = () => (
-  <Storybook2 id="foodcourt4" bg="#2B2F4A" light="#B9E6FF"
+  <Storybook2 id="foodcourt4" bg="#3A2E7A" light="#FFE0F7"
     far={<>{Array.from({ length: 26 }).map((_, i) => <circle key={i} cx={(i * 83) % 1080} cy={60 + ((i * 47) % 300)} r={2} fill="#FFFFFF" opacity={0.7} />)}</>}
     near={<>
       {/* building */}
-      <B x={60} y={420} w={960} h={980} f="#3B4466" rx={10} s={5} />
+      <B x={60} y={420} w={960} h={980} f="#5B4FC9" rx={10} s={5} />
       <B x={100} y={470} w={880} h={170} f="#1B1F33" rx={20} s={4} />
       <T x={540} y={560} size={84} fill="#FF4FA3">HIGHWAY</T>
       <T x={540} y={620} size={56} fill="#4FF0FF">FOOD COURT</T>
@@ -92,29 +126,31 @@ export const FoodCourt4: React.FC = () => (
   />
 );
 
-/** Dhaba counter close-up (the board is added as a prop). */
+/** Dhaba counter close-up (the board is added as a prop; counter front is drawn over characters in the frames). */
 export const Counter4: React.FC = () => (
-  <Storybook2 id="counter4" bg="#FFE9C2" light="#FFFFFF"
+  <Storybook2 id="counter4" bg="#2EC4B6" light="#FFFFFF"
     far={<>
-      <rect width={W} height={1300} fill="#F7D9A8" />
-      {Array.from({ length: 12 }).map((_, i) => <line key={i} x1={0} y1={120 + i * 100} x2={W} y2={120 + i * 100} stroke="#E8C690" strokeWidth={3} />)}
-      {/* calendar + god photo with marigold */}
-      <B x={800} y={330} w={190} h={240} f="#FFFFFF" rx={4} /><B x={812} y={342} w={166} h={110} f="#FF8A5C" s={2} /><circle cx={895} cy={397} r={30} fill="#FFD23F" />
-      {Array.from({ length: 9 }).map((_, i) => <circle key={i} cx={812 + i * 21} cy={590 + Math.sin(i / 8 * Math.PI) * 26} r={11} fill="#FF9F1C" stroke={INK2} strokeWidth={2} />)}
+      <rect width={W} height={1300} fill="#3FD0C2" />
+      <rect y={0} width={W} height={260} fill="#FFC531" />
+      {Array.from({ length: 18 }).map((_, i) => <path key={i} d={`M ${i * 62} 260 l 31 44 l 31 -44`} fill={["#E63946", "#FFD23F", "#7B2CBF", "#FF8C1A", "#3A86FF"][i % 5]} stroke={INK2} strokeWidth={2} />)}
+      {/* god photo with marigold + light chain, calendar */}
+      <B x={790} y={360} w={200} h={250} f="#FFFFFF" rx={6} /><B x={804} y={374} w={172} h={150} f="#FF8C1A" s={2} /><circle cx={890} cy={448} r={40} fill="#FFE14D" />
+      {Array.from({ length: 9 }).map((_, i) => <circle key={i} cx={800 + i * 23} cy={630 + Math.sin(i / 8 * Math.PI) * 28} r={12} fill="#FF9F1C" stroke={INK2} strokeWidth={2} />)}
+      <B x={820} y={700} w={150} h={190} f="#FFFFFF" rx={4} /><B x={830} y={710} w={130} h={60} f="#E63946" s={2} />
+      {/* painted wall slogan */}
+      <T x={330} y={940} size={46} fill="#FFFFFF">Atithi Devo Bhava 🙏</T>
     </>}
     near={<>
-      {/* shelf with steel glasses + saunf jar */}
-      <B x={60} y={1020} w={420} h={16} f="#9C6B45" />
-      {Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M ${80 + i * 60} 1020 L ${86 + i * 60} 940 L ${124 + i * 60} 940 L ${130 + i * 60} 1020 Z`} fill="#C9D2DA" stroke={INK2} strokeWidth={3} />)}
-      {/* counter */}
-      <B x={-10} y={1260} w={1100} h={60} f="#B07A4F" s={4} />
-      <B x={-10} y={1320} w={1100} h={600} f="#9C6B45" s={4} />
-      {Array.from({ length: 6 }).map((_, i) => <line key={i} x1={i * 200 + 60} y1={1330} x2={i * 200 + 60} y2={1920} stroke="#7E5434" strokeWidth={4} />)}
-      {/* galla box, bill book, saunf bowl, bell */}
-      <B x={620} y={1170} w={260} h={90} f="#7A4E2D" rx={8} /><B x={700} y={1190} w={100} h={14} f="#2F2B33" rx={4} s={2} />
+      {/* shelf with steel glasses + lassi jug */}
+      <B x={60} y={1080} w={460} h={16} f="#8E5A2B" />
+      {Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M ${80 + i * 62} 1080 L ${86 + i * 62} 1000 L ${124 + i * 62} 1000 L ${130 + i * 62} 1080 Z`} fill="#D5DDE4" stroke={INK2} strokeWidth={3} />)}
+      {/* counter top items */}
+      <B x={-10} y={1260} w={1100} h={60} f="#C68642" s={4} />
+      <B x={620} y={1170} w={260} h={90} f="#8E2C48" rx={8} /><B x={700} y={1190} w={100} h={14} f="#2F2B33" rx={4} s={2} />
       <B x={420} y={1220} w={160} h={40} f="#FFFDF5" rx={4} /><line x1={430} y1={1236} x2={570} y2={1236} stroke="#9FB8D0" strokeWidth={3} />
-      <ellipse cx={940} cy={1250} rx={70} ry={20} fill="#C9D2DA" stroke={INK2} strokeWidth={3} />{Array.from({ length: 12 }).map((_, i) => <circle key={i} cx={895 + (i % 6) * 16} cy={1240 + Math.floor(i / 6) * 8} r={5} fill="#7CC79A" />)}
-      <path d="M 300 1260 Q 300 1215 340 1215 Q 380 1215 380 1260 Z" fill="#E2B44E" stroke={INK2} strokeWidth={3} /><circle cx={340} cy={1208} r={8} fill="#E2B44E" stroke={INK2} strokeWidth={2} />
+      <ellipse cx={950} cy={1250} rx={70} ry={20} fill="#D5DDE4" stroke={INK2} strokeWidth={3} />{Array.from({ length: 12 }).map((_, i) => <circle key={i} cx={905 + (i % 6) * 16} cy={1240 + Math.floor(i / 6) * 8} r={5} fill="#7CC657" />)}
+      <path d="M 300 1260 Q 300 1215 340 1215 Q 380 1215 380 1260 Z" fill="#F2B705" stroke={INK2} strokeWidth={3} /><circle cx={340} cy={1208} r={8} fill="#F2B705" stroke={INK2} strokeWidth={2} />
+      <rect y={1320} width={W} height={600} fill="#A0522D" />
     </>}
   />
 );
@@ -128,7 +164,8 @@ export const ConceptFood4: React.FC = () => (
       </defs>
       <rect width={W} height={H} fill="url(#c4g)" />
       <rect width={W} height={H} fill="url(#c4grid)" opacity={0.7} />
-      {[[140, 330, 100, P4.highlight], [960, 560, 130, P4.accent], [130, 1300, 120, P4.primary], [940, 1520, 90, P4.highlight]].map(([x, y, r, c], i) => <circle key={i} cx={x as number} cy={y as number} r={r as number} fill={c as string} opacity={0.18} />)}
+      {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M ${i * 95} 0 l 47 60 l 47 -60`} fill={["#FF5E5B", "#FFD23F", "#2EC4B6", "#7B2CBF"][i % 4]} opacity={0.85} />)}
+      {[[140, 330, 100, P4.highlight], [960, 560, 130, P4.accent], [130, 1300, 120, P4.primary], [940, 1520, 90, P4.highlight]].map(([x, y, r, c], i) => <circle key={i} cx={x as number} cy={y as number} r={r as number} fill={c as string} opacity={0.32} />)}
     </svg>
   </AbsoluteFill>
 );
