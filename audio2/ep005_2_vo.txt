@@ -1,37 +1,37 @@
 EPISODE 5 — VOICEOVER (Sakha) — Anchoring Effect (Seema ki saree dukaan)
-Paste the ElevenLabs version from audio2/ep005_2_elevenlabs.txt (same words + emotion tags).
+Paste audio2/ep005_2_elevenlabs.txt into ElevenLabs (numbers in Hindi words so they are read in Hindi). Number words below are joined with hyphens only so they pair 1:1 with the digit captions.
 The ROMAN version is what the on-screen captions will show.
 Blank lines = new part of the story. Word count per paragraph is the same in both versions.
 
 ========== DEVANAGARI (paste this) ==========
 
-एक पच्चीस हज़ार की साड़ी ने सीमा की दुकान की बिक्री दुगनी कर दी। और वो साड़ी... शायद ही कभी बिकती है!
+एक पच्चीस-हज़ार की साड़ी ने सीमा की दुकान की बिक्री दुगनी कर दी। और वो साड़ी... शायद ही कभी बिकती है!
 
-लखनऊ, अमीनाबाद। सीमा की छोटी सी साड़ी की दुकान — कपड़ा बढ़िया, दाम ईमानदार। पर रोज़ वही डायलॉग — "छह हज़ार?! इतनी महँगी?" ग्राहक आते, छू के देखते... और ख़ाली हाथ चले जाते। बिक्री आधी रह गई। पति ने सलाह दी — "सस्ता माल रख लो।" सीमा का दिल नहीं माना — क्योंकि वो ग्राहकों को सिर्फ़ अच्छा, टिकाऊ कपड़ा बेचना चाहती थी।
+लखनऊ, अमीनाबाद। सीमा की छोटी सी साड़ी की दुकान — कपड़ा बढ़िया, दाम ईमानदार। पर रोज़ वही डायलॉग — "छह-हज़ार?! इतनी महँगी?" ग्राहक आते, छू के देखते... और ख़ाली हाथ चले जाते। बिक्री आधी रह गई। पति ने सलाह दी — "सस्ता माल रख लो।" सीमा का दिल नहीं माना — क्योंकि वो ग्राहकों को सिर्फ़ अच्छा, टिकाऊ कपड़ा बेचना चाहती थी।
 
-फिर चाँदनी चौक की एक बड़ी दुकान में सीमा ने कमाल देखा। सेल्समैन ने सबसे पहले तीस हज़ार की दुल्हन वाली साड़ी खोल दी — ज़री, रेशम, चमक! फिर नौ हज़ार वाली दिखाई... और ग्राहक बोली — "अरे, ये तो सस्ती है!" नौ हज़ार... और सस्ती?
+फिर चाँदनी चौक की एक बड़ी दुकान में सीमा ने कमाल देखा। सेल्समैन ने सबसे पहले तीस-हज़ार की दुल्हन वाली साड़ी खोल दी — ज़री, रेशम, चमक! फिर नौ-हज़ार वाली दिखाई... और ग्राहक बोली — "अरे, ये तो सस्ती है!" नौ-हज़ार... और सस्ती?
 
 इसे कहते हैं एंकरिंग इफ़ेक्ट — यानी जो दाम पहले दिखे, दिमाग़ बाक़ी सब उसी से नापता है। नोबेल जीतने वाले डेनियल काह्नमैन की रिसर्च ने ये दिखाया। अमेरिका में प्रॉपर्टी डीलर्स भी फँस गए — एक ही घर, पर जिन्हें पहले ज़्यादा दाम दिखाया, उन्होंने क़ीमत लाखों ज़्यादा लगाई! ग्राहक दाम नहीं देखता... पहले वाले दाम से तुलना करता है।
 
-अगले दिन सीमा ने दरवाज़े पे सजा दी — पच्चीस हज़ार की शाही बनारसी साड़ी। हर ग्राहक को सबसे पहले वही दिखाती — "ये हमारी सबसे ख़ास साड़ी है।" उसके बाद अपनी छह-नौ हज़ार वाली साड़ियाँ। दाम एक रुपया नहीं बदला... बस दिखाने का तरीक़ा बदला।
+अगले दिन सीमा ने दरवाज़े पे सजा दी — पच्चीस-हज़ार की शाही बनारसी साड़ी। हर ग्राहक को सबसे पहले वही दिखाती — "ये हमारी सबसे ख़ास साड़ी है।" उसके बाद अपनी छह-नौ-हज़ार वाली साड़ियाँ। दाम एक-रुपया नहीं बदला... बस दिखाने का तरीक़ा बदला।
 
-तीन महीने बाद? "महँगी है" की जगह — "ये वाली पैक कर दीजिए!" हर बिल चार हज़ार से साढ़े सात हज़ार। बिक्री दुगनी। और वो बनारसी साड़ी? आज भी दरवाज़े पे... चुपचाप अपना काम कर रही है।
+तीन महीने बाद? "महँगी है" की जगह — "ये वाली पैक कर दीजिए!" हर बिल चार-हज़ार से साढ़े-सात-हज़ार। बिक्री दुगनी। और वो बनारसी साड़ी? आज भी दरवाज़े पे... चुपचाप अपना काम कर रही है।
 
-दाम घटाने से पहले... तुलना सही दिखाइए। आपकी दुकान की "पच्चीस हज़ार वाली साड़ी" कौन सी है? कमेंट कीजिए। फ़ॉलो कीजिए सुझाव सखा।
+दाम घटाने से पहले... तुलना सही दिखाइए। आपकी दुकान की "पच्चीस-हज़ार वाली साड़ी" कौन सी है? कमेंट कीजिए। फ़ॉलो कीजिए सुझाव सखा।
 
 ========== ROMAN (captions) ==========
 
-Ek pacchees hazaar ki saree ne Seema ki dukaan ki bikri dugni kar di. Aur woh saree... shayad hi kabhi bikti hai!
+Ek ₹25,000 ki saree ne Seema ki dukaan ki bikri dugni kar di. Aur woh saree... shayad hi kabhi bikti hai!
 
-Lucknow, Aminabad. Seema ki chhoti si saree ki dukaan — kapda badhiya, daam imaandaar. Par roz wahi dialogue — "Chhe hazaar?! Itni mehngi?" Grahak aate, chhoo ke dekhte... aur khaali haath chale jaate. Bikri aadhi reh gayi. Pati ne salaah di — "Sasta maal rakh lo." Seema ka dil nahi maana — kyunki woh grahakon ko sirf achha, tikau kapda bechna chahti thi.
+Lucknow, Aminabad. Seema ki chhoti si saree ki dukaan — kapda badhiya, daam imaandaar. Par roz wahi dialogue — "₹6,000?! Itni mehngi?" Grahak aate, chhoo ke dekhte... aur khaali haath chale jaate. Bikri aadhi reh gayi. Pati ne salaah di — "Sasta maal rakh lo." Seema ka dil nahi maana — kyunki woh grahakon ko sirf achha, tikau kapda bechna chahti thi.
 
-Phir Chandni Chowk ki ek badi dukaan mein Seema ne kamaal dekha. Salesman ne sabse pehle tees hazaar ki dulhan wali saree khol di — zari, resham, chamak! Phir nau hazaar wali dikhayi... aur grahak boli — "Arey, yeh toh sasti hai!" Nau hazaar... aur sasti?
+Phir Chandni Chowk ki ek badi dukaan mein Seema ne kamaal dekha. Salesman ne sabse pehle ₹30,000 ki dulhan wali saree khol di — zari, resham, chamak! Phir ₹9,000 wali dikhayi... aur grahak boli — "Arey, yeh toh sasti hai!" ₹9,000... aur sasti?
 
 Ise kehte hain Anchoring Effect — yaani jo daam pehle dikhe, dimaag baaki sab usi se naapta hai. Nobel jeetne wale Daniel Kahneman ki research ne yeh dikhaya. America mein property dealers bhi phas gaye — ek hi ghar, par jinhe pehle zyada daam dikhaya, unhone keemat lakhon zyada lagaayi! Grahak daam nahi dekhta... pehle wale daam se tulna karta hai.
 
-Agle din Seema ne darwaze pe sajaa di — pacchees hazaar ki shaahi Banarasi saree. Har grahak ko sabse pehle wahi dikhati — "Yeh humari sabse khaas saree hai." Uske baad apni chhe-nau hazaar wali sarees. Daam ek rupaya nahi badla... bas dikhane ka tareeka badla.
+Agle din Seema ne darwaze pe sajaa di — ₹25,000 ki shaahi Banarasi saree. Har grahak ko sabse pehle wahi dikhati — "Yeh humari sabse khaas saree hai." Uske baad apni ₹6,000–9,000 wali sarees. Daam ₹1 nahi badla... bas dikhane ka tareeka badla.
 
-Teen mahine baad? "Mehngi hai" ki jagah — "Yeh wali pack kar dijiye!" Har bill chaar hazaar se saadhe saat hazaar. Bikri dugni. Aur woh Banarasi saree? Aaj bhi darwaze pe... chupchaap apna kaam kar rahi hai.
+3 mahine baad? "Mehngi hai" ki jagah — "Yeh wali pack kar dijiye!" Har bill ₹4,000 se ₹7,500. Bikri dugni. Aur woh Banarasi saree? Aaj bhi darwaze pe... chupchaap apna kaam kar rahi hai.
 
-Daam ghatane se pehle... tulna sahi dikhaiye. Aapki dukaan ki "pacchees hazaar wali saree" kaun si hai? Comment kijiye. Follow kijiye Sujhaav Sakha.
+Daam ghatane se pehle... tulna sahi dikhaiye. Aapki dukaan ki "₹25,000 wali saree" kaun si hai? Comment kijiye. Follow kijiye Sujhaav Sakha.
 
