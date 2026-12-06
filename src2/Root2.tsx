@@ -22,6 +22,7 @@ import { EP004_FRAMES, FrameWithMark4, StoryboardSheet4 } from "../episodes2/ep0
 import { EP005_FRAMES, FrameWithMark5, StoryboardSheet5 } from "../episodes2/ep005_2/StoryboardFrames5";
 import { Ep003_2, EP003_DURATION } from "../episodes2/ep003_2/Ep003_2";
 import { Ep004_2, EP004_DURATION } from "../episodes2/ep004_2/Ep004_2";
+import { Ep005_2, EP005_DURATION } from "../episodes2/ep005_2/Ep005_2";
 import { EP003_FRAMES, FrameWithMark3, StoryboardSheet3 } from "../episodes2/ep003_2/StoryboardFrames3";
 import { EP002_FRAMES, FrameWithMark, StoryboardSheet2 } from "../episodes2/ep002_2/StoryboardFrames2";
 
@@ -39,6 +40,7 @@ export const Root2: React.FC = () => (
     <Composition id="Ep002-2" component={Ep002_2} durationInFrames={EP002_DURATION} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
     <Composition id="Ep003-2" component={Ep003_2} durationInFrames={EP003_DURATION} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
     <Composition id="Ep004-2" component={Ep004_2} durationInFrames={EP004_DURATION} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
+    <Composition id="Ep005-2" component={Ep005_2} durationInFrames={EP005_DURATION} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
     <Composition id="Ep001-2" component={Ep001_2} durationInFrames={EP001_DURATION} fps={FPS2} width={WIDTH2} height={HEIGHT2} />
     {Object.entries(EP001_BGS).map(([id, C]) => <Still key={id} id={`Bg-${id}`} component={C} width={WIDTH2} height={HEIGHT2} />)}
     <Still id="Logo-dp-A" component={() => <IconA size={1080} />} width={1080} height={1080} />
