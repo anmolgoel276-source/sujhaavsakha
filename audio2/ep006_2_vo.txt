@@ -1,0 +1,32 @@
+EPISODE 6 — VOICEOVER (Sakha) — Khaali Intezaar (Raju ki kursi)
+Paste audio2/ep006_2_elevenlabs.txt into ElevenLabs (numbers in Hindi words so they are read in Hindi). Number words below are joined with hyphens only so they pair 1:1 with the digit captions.
+The ROMAN version is what the on-screen captions will show.
+Blank lines = new part of the story. Word count per paragraph is the same in both versions.
+========== DEVANAGARI (paste this) ==========
+हर संडे राजू की दुकान से दस ग्राहक बिना बाल कटवाए लौट जाते थे। वजह? न दाम... न काम... एक ख़ाली बेंच!
+
+कानपुर, गोविंद नगर। राजू की छोटी सी नाई की दुकान — हाथ इतना साफ़ कि पूरा मोहल्ला यहीं आता। पर संडे को लंबी लाइन। लोग दीवार घूरते, घड़ी देखते — "राजू भाई, कितनी देर?" "बस थोड़ी देर..." दस मिनट बाद — "बाद में आता हूँ।" और वो कभी नहीं आता। राजू ने जल्दी काटा... तो कटिंग बिगड़ गई।
+
+फिर एक दिन राजू बैंक गया। चालीस मिनट लगे — पर हाथ में टोकन, स्क्रीन पे नंबर, सामने टीवी। बाहर निकला तो हैरान — "इतनी देर हो गई? पता ही नहीं चला!"
+
+हार्वर्ड के प्रोफ़ेसर डेविड मेस्टर ने यही समझाया था — हाथ ख़ाली हो, तो दस मिनट भी घंटे जैसे लगते हैं... और मन कहीं लगा हो, तो वही दस मिनट पल में निकल जाते हैं। ग्राहक इंतज़ार से नहीं भागता... ख़ाली इंतज़ार से भागता है।
+
+राजू ने कटिंग तेज़ नहीं की — इंतज़ार को भर दिया। अब जो भी आता, राजू सीधा बता देता — "आप तीसरे नंबर पे हो... बीस मिनट।" अब कोई नहीं पूछता "कितनी देर?" बेंच पे रोज़ का अख़बार और पुरानी फ़िल्मी मैगज़ीन — सिर्फ़ पाँच-रुपये का ख़र्चा। रेडियो पे किशोर कुमार... और हाथ में गरम चाय। और सबसे मज़ेदार — अगले ग्राहक को पहले ही दूसरी कुर्सी पे बिठा के, छोटू दो मिनट की तेल चंपी करता! आँखें बंद, सर हल्का... ग्राहक को लगता, उसका काम शुरू हो गया।
+
+इंतज़ार आज भी उतना ही है। पर अब ग्राहक उठते हुए कहते हैं — "अरे राजू, आज तो जल्दी हो गया!" कोई बीच में नहीं जाता... और कमाई चालीस-प्रतिशत बढ़ गई।
+
+राजू ने इंतज़ार छोटा नहीं किया... बस उसे ख़ाली नहीं रहने दिया। आपके ग्राहक इंतज़ार में क्या करते हैं? कमेंट कीजिए। फ़ॉलो कीजिए सुझाव सखा।
+========== ROMAN (captions) ==========
+Har Sunday Raju ki dukaan se 10 grahak bina baal katwaaye laut jaate the. Wajah? Na daam... na kaam... ek khaali bench!
+
+Kanpur, Govind Nagar. Raju ki chhoti si nai ki dukaan — haath itna saaf ki poora mohalla yahin aata. Par Sunday ko lambi line. Log deewar ghoorte, ghadi dekhte — "Raju bhai, kitni der?" "Bas thodi der..." 10 minute baad — "Baad mein aata hoon." Aur woh kabhi nahi aata. Raju ne jaldi kaata... toh cutting bigad gayi.
+
+Phir ek din Raju bank gaya. 40 minute lage — par haath mein token, screen pe number, saamne TV. Bahar nikla toh hairaan — "Itni der ho gayi? Pata hi nahi chala!"
+
+Harvard ke professor David Maister ne yahi samjhaaya tha — haath khaali ho, toh 10 minute bhi ghante jaise lagte hain... aur mann kahin laga ho, toh wahi 10 minute pal mein nikal jaate hain. Grahak intezaar se nahi bhaagta... khaali intezaar se bhaagta hai.
+
+Raju ne cutting tez nahi ki — intezaar ko bhar diya. Ab jo bhi aata, Raju seedha bata deta — "Aap teesre number pe ho... 20 minute." Ab koi nahi poochta "kitni der?" Bench pe roz ka akhbaar aur purani filmi magazine — sirf ₹5 ka kharcha. Radio pe Kishore Kumar... aur haath mein garam chai. Aur sabse mazedaar — agle grahak ko pehle hi doosri kursi pe bitha ke, Chhotu 2 minute ki tel champi karta! Aankhein band, sar halka... grahak ko lagta, uska kaam shuru ho gaya.
+
+Intezaar aaj bhi utna hi hai. Par ab grahak uthte hue kehte hain — "Arey Raju, aaj toh jaldi ho gaya!" Koi beech mein nahi jaata... aur kamaai 40% badh gayi.
+
+Raju ne intezaar chhota nahi kiya... bas usse khaali nahi rehne diya. Aapke grahak intezaar mein kya karte hain? Comment kijiye. Follow kijiye Sujhaav Sakha.
