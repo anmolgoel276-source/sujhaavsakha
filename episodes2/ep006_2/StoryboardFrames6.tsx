@@ -6,6 +6,7 @@ import "@fontsource/baloo-2/800.css";
 import { Person2, Look2, Mood2 } from "../../characters2/Person2";
 import { castLook2 } from "../../characters2/cast2";
 import { Watermark2 } from "../../brand2/Outro2";
+import { ChairBack6, Reflection6 } from "./Chair6";
 import { P6, INK, FONT, GOLD, RED, GREEN, TEAL, Clock6, Bench6, BarberChair6, Chai6, Radio6, Akhbaar6, FilmiMag6, Token6, GoneHeads6, Kamaai6, BarberPole6 } from "./props";
 
 const BG: React.FC<{ id: string }> = ({ id }) => <Img src={staticFile(`backgrounds2/rendered/${id}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />;
@@ -61,11 +62,12 @@ export const K01: React.FC = () => (
 );
 export const K02: React.FC = () => (
   <AbsoluteFill><BG id="ep006-saloon" />
+    <ChairBack6 mirror={2} />
     <Tint c="rgba(40,30,60,0.28)" />
-    <div style={{ position: "absolute", left: 40, top: 1080, width: 560, height: 560, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,240,160,0.75), rgba(255,240,160,0) 70%)" }} />
-    <Bench6 x={70} y={1320} w={500} />
-    <Stand l={RAJU()} x={600} feet={1650} h={800} mood="worried" />
-    <At x={280} y={1180} style={{ fontSize: 110 }}>❓</At>
+    <div style={{ position: "absolute", left: 0, top: 1080, width: 520, height: 560, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,240,160,0.75), rgba(255,240,160,0) 70%)" }} />
+    <Bench6 x={30} y={1320} w={440} />
+    <Stand l={RAJU()} x={440} feet={1650} h={800} mood="worried" />
+    <At x={210} y={1180} style={{ fontSize: 110 }}>❓</At>
     <At x={60} y={290}><Pill bg="#FFFFFF" size={46}>💰 Daam? ✅ theek</Pill></At>
     <At x={60} y={390}><Pill bg="#FFFFFF" size={46}>✂️ Kaam? ✅ badhiya</Pill></At>
     <Title y={510} size={70}>Wajah… <span style={{ color: RED }}>ek khaali bench!</span> 🪑</Title>
@@ -85,40 +87,46 @@ export const K03: React.FC = () => (
 );
 export const K04: React.FC = () => (
   <AbsoluteFill><BG id="ep006-saloon" />
+    <Reflection6 mirror={2} l={look("tiwari-ji")} mood="neutral" />
+    <ChairBack6 mirror={2} l={look("tiwari-ji")} />
     <At x={110} y={260}><Clock6 size={150} min={0} hour={11} /></At>
-    <Stand l={look("akhbaar-uncle", { prop: "none" })} x={-40} waist={1340} h={640} mood="neutral" />
-    <Stand l={look("bike-bhaiya")} x={150} waist={1340} h={660} mood="worried" />
-    <Stand l={look("college-boy", { prop: "none" })} x={330} waist={1340} h={640} mood="sad" />
-    <Bench6 x={20} y={1310} w={580} />
-    <Stand l={RAJU()} x={650} feet={1650} h={800} mood="worried" flip />
-    <Bubble style={{ left: 40, top: 520 }}>"Raju bhai,<br />kitni der?" ⏳</Bubble>
-    <Bubble style={{ left: 560, top: 560, fontSize: 42 }}>"Bas… thodi der" 😅</Bubble>
-    <At x={420} y={290}><Pill bg={P6.highlight} size={44}>Sunday = lambi line 😩</Pill></At>
+    <Stand l={look("akhbaar-uncle", { prop: "none" })} x={-50} waist={1340} h={620} mood="neutral" />
+    <Stand l={look("bike-bhaiya")} x={110} waist={1340} h={640} mood="worried" />
+    <Stand l={look("college-boy", { prop: "none" })} x={260} waist={1340} h={620} mood="sad" />
+    <Bench6 x={10} y={1310} w={500} />
+    <Stand l={RAJU()} x={470} feet={1660} h={800} mood="worried" />
+    <Bubble style={{ left: 30, top: 520 }}>"Raju bhai,<br />kitni der?" ⏳</Bubble>
+    <Bubble style={{ left: 560, top: 400, fontSize: 42 }}>"Bas… thodi der" 😅</Bubble>
+    <At x={300} y={285}><Pill bg={P6.highlight} size={44}>Sunday = lambi line 😩</Pill></At>
     <Cap words="Raju bhai, kitni der?" hi={["kitni", "der?"]} />
   </AbsoluteFill>
 );
 export const K05: React.FC = () => (
   <AbsoluteFill><BG id="ep006-saloon" />
+    <Reflection6 mirror={2} l={look("tiwari-ji")} mood="neutral" />
+    <ChairBack6 mirror={2} l={look("tiwari-ji")} />
     <At x={110} y={260}><Clock6 size={150} min={10} hour={11} /></At>
     <At x={270} y={300}><Pill bg={RED} color="#FFFFFF" size={40}>+10 min</Pill></At>
-    <Stand l={look("akhbaar-uncle", { prop: "none" })} x={-40} waist={1340} h={640} mood="sad" />
-    <Bench6 x={20} y={1310} w={580} />
-    <Stand l={look("bike-bhaiya")} x={480} feet={1690} h={800} mood="angry" />
-    <Stand l={RAJU()} x={780} feet={1650} h={760} mood="sad" flip />
-    <Bubble style={{ left: 300, top: 560 }}>"Baad mein<br />aata hoon!" 🚶</Bubble>
-    <At x={60} y={1000} style={{ fontSize: 70 }}>👋</At>
+    <Stand l={look("akhbaar-uncle", { prop: "none" })} x={-50} waist={1340} h={620} mood="sad" />
+    <Bench6 x={10} y={1310} w={320} />
+    <Stand l={look("bike-bhaiya")} x={250} feet={1700} h={800} mood="angry" flip />
+    <Stand l={RAJU()} x={540} feet={1660} h={760} mood="sad" />
+    <Bubble style={{ left: 120, top: 560 }}>"Baad mein<br />aata hoon!" 🚶</Bubble>
+    <At x={40} y={980} style={{ fontSize: 70 }}>👋</At>
     <Title y={420} size={48}>…aur woh <span style={{ color: RED }}>kabhi nahi aata</span> 💔</Title>
     <Cap words="Aur woh kabhi nahi aata." hi={["kabhi", "nahi"]} />
   </AbsoluteFill>
 );
 export const K06: React.FC = () => (
   <AbsoluteFill><BG id="ep006-saloon" />
-    <Stand l={look("college-boy", { prop: "none", hairStyle: "spiky" })} x={300} waist={1290} h={700} mood="angry" />
-    <BarberChair6 x={270} y={1260} w={440} />
-    <Stand l={RAJU()} x={620} feet={1650} h={800} mood="worried" flip />
-    <At x={460} y={760} style={{ fontSize: 80 }}>⚡</At><At x={640} y={700} style={{ fontSize: 70 }}>💨</At>
+    <Reflection6 mirror={1} l={look("college-boy")} mood="angry" />
+    <ChairBack6 mirror={1} l={look("college-boy")} />
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}><ellipse cx={600} cy={845} rx={30} ry={22} fill="#F2CDA8" stroke={INK} strokeWidth={3} /><ellipse cx={500} cy={870} rx={18} ry={14} fill="#F2CDA8" stroke={INK} strokeWidth={2.5} /></svg>
+    <Stand l={RAJU()} x={90} feet={1660} h={800} mood="worried" />
+    <At x={620} y={760} style={{ fontSize: 80 }}>⚡</At><At x={400} y={720} style={{ fontSize: 60 }}>✂️</At>
+    <At x={800} y={1080} style={{ fontSize: 70 }}>😬</At>
     <At x={60} y={290}><Pill bg="#FFFFFF" size={44}>Jaldi jaldi kaata… ✂️⚡</Pill></At>
-    <Title y={410} size={60}>Cutting <span style={{ color: RED }}>bigad gayi!</span> 😬</Title>
+    <Title y={400} size={60}>Cutting <span style={{ color: RED }}>bigad gayi!</span> 😬</Title>
     <Cap words="toh cutting bigad gayi." hi={["bigad"]} />
   </AbsoluteFill>
 );
@@ -186,10 +194,12 @@ export const K11: React.FC = () => (
 // P4 · Badlaav
 export const K12: React.FC = () => (
   <AbsoluteFill><BG id="ep006-saloon" />
-    <Stand l={RAJU()} x={40} feet={1650} h={800} mood="happy" />
-    <Stand l={look("sharma-papa")} x={600} feet={1670} h={780} mood="happy" flip />
-    <Stand l={look("golu")} x={820} feet={1680} h={520} mood="excited" flip />
-    <Bubble style={{ left: 260, top: 560 }}>"Aap <span style={{ color: P6.accent }}>teesre number</span> pe ho…<br />⏱️ 20 minute"</Bubble>
+    <Reflection6 mirror={1} l={look("tiwari-ji")} mood="happy" />
+    <ChairBack6 mirror={1} l={look("tiwari-ji")} />
+    <Stand l={RAJU()} x={60} feet={1660} h={800} mood="happy" />
+    <Stand l={look("sharma-papa")} x={700} feet={1680} h={780} mood="happy" flip />
+    <Stand l={look("golu")} x={880} feet={1690} h={520} mood="excited" flip />
+    <Bubble style={{ left: 30, top: 560, fontSize: 40, maxWidth: 400 }}>"Aap <span style={{ color: P6.accent }}>teesre number</span> pe ho… ⏱️ 20 minute"</Bubble>
     <Title y={280} size={56}>Intezaar ko <span style={{ color: GREEN }}>bhar diya</span> 🧩</Title>
     <At x={160} y={420}><Pill bg={P6.highlight} size={38}>Ab koi nahi poochta "kitni der?" 🙌</Pill></At>
     <Cap words="Aap teesre number pe ho... 20 minute." hi={["teesre", "20"]} />
@@ -223,16 +233,16 @@ export const K14: React.FC = () => (
 );
 export const K15: React.FC = () => (
   <AbsoluteFill><BG id="ep006-saloon" />
-    <Stand l={look("chhotu-saloon")} x={225} feet={1300} h={800} mood="excited" />
-    <Stand l={look("bike-bhaiya", { prop: "none" })} x={230} waist={1330} h={700} mood="happy" blink={1} />
-    <BarberChair6 x={200} y={1300} w={440} color="#7B2CBF" />
-    <At x={330} y={830} style={{ fontSize: 100 }}>🙌</At>
-    <At x={250} y={870} style={{ fontSize: 60 }}>〰️</At><At x={500} y={870} style={{ fontSize: 60 }}>〰️</At>
-    <At x={640} y={900} style={{ fontSize: 80 }}>💆‍♂️</At>
-    <At x={760} y={1060}><Chai6 size={60} steam={false} /></At>
-    <At x={530} y={1180}><Pill bg="#FFFFFF" size={34}>Aankhein band… sar halka 😌</Pill></At>
+    <Reflection6 mirror={1} l={look("tiwari-ji")} mood="happy" />
+    <ChairBack6 mirror={1} l={look("tiwari-ji")} />
+    <Reflection6 mirror={2} l={look("bike-bhaiya")} mood="happy" blink={1} extra={<div style={{ position: "absolute", left: 845, top: 520, fontSize: 90 }}>🙌</div>} />
+    <ChairBack6 mirror={2} l={look("bike-bhaiya")} chair="#7B2CBF" />
+    <Stand l={look("chhotu-saloon")} x={470} feet={1660} h={720} mood="excited" />
+    <At x={850} y={770} style={{ fontSize: 100 }}>🙌</At>
+    <At x={760} y={820} style={{ fontSize: 56 }}>〰️</At><At x={990} y={820} style={{ fontSize: 56 }}>〰️</At>
     <Title y={280} size={58}>Doosri kursi: <span style={{ color: P6.accent }}>2 min tel champi!</span> 💆</Title>
-    <At x={300} y={430}><Pill bg={GREEN} color="#FFFFFF" size={40}>"Mera kaam shuru ho gaya!" ✅</Pill></At>
+    <At x={60} y={420}><Pill bg={GREEN} color="#FFFFFF" size={38}>"Mera kaam shuru ho gaya!" ✅</Pill></At>
+    <At x={560} y={1090}><Pill bg="#FFFFFF" size={32}>Aankhein band… sar halka 😌</Pill></At>
     <Cap words="Chhotu 2 minute ki tel champi karta!" hi={["champi"]} />
   </AbsoluteFill>
 );

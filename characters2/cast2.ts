@@ -161,6 +161,9 @@ export const CAST2: CastEntry2[] = [
   { id: "sharma-papa", name: "Sharma ji", role: "Father with son · orange kurta, specs", look: () => ({
     gender: "male", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "short", glasses: true, mustache: true,
     shirt: "#FF8C1A", longTop: true, fullSleeves: true, pants: "#FFFDF7", prop: "none" }) },
+  { id: "tiwari-ji", name: "Tiwari ji", role: "Customer in Raju's chair · sky-blue shirt, moustache", look: () => ({
+    gender: "male", skin: SKIN2.wheat, hair: HAIR2.black, hairStyle: "short", mustache: true,
+    shirt: "#48CAE4", pants: "#5C677D", prop: "none" }) },
   { id: "golu", name: "Golu", role: "Sharma ji's son (~7) · green tee, yellow shorts, ball", look: () => ({
     gender: "male", age: "kid", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "short",
     shirt: "#2E9E6E", lower: "shorts", pants: "#F2B705", prop: "ball" }) },
