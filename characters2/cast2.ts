@@ -142,6 +142,28 @@ export const CAST2: CastEntry2[] = [
   { id: "us-dealer", name: "Property dealer (America)", role: "Estate agent · grey suit, red tie, clipboard look", look: () => ({
     gender: "male", skin: SKIN2.fair, hair: HAIR2.brown, hairStyle: "short", glasses: true,
     shirt: "#FFFFFF", over: "#5A6478", overType: "blazer", tie: "#D7263D", pants: "#5A6478", prop: "book" }) },
+  // ---------- Ep6 · Raju Hair Cutting Saloon (Kanpur) ----------
+  { id: "raju-nai", name: "Raju", role: "Barber (~38), Govind Nagar Kanpur · teal shirt, white towel on shoulder, moustache, scissors", look: () => ({
+    gender: "male", skin: SKIN2.dusky, hair: HAIR2.black, hairStyle: "short", mustache: true, watch: true,
+    shirt: "#1FB5A6", shoulderCloth: "#FFFFFF", pants: "#4A4E69", prop: "scissors" }) },
+  { id: "chhotu-saloon", name: "Chhotu", role: "Raju's teenage helper (drawn adult-proportioned, shorter) · yellow tee, blue shorts, spiky hair", look: () => ({
+    gender: "male", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "spiky",
+    shirt: "#FFC300", lower: "shorts", pants: "#3A86FF", prop: "none" }) },
+  { id: "akhbaar-uncle", name: "Verma uncle", role: "Retired regular · white kurta, brown vest, specs, newspaper", look: () => ({
+    gender: "male", age: "old", skin: SKIN2.wheat, hair: HAIR2.grey, hairStyle: "short", mustache: true, glasses: true,
+    shirt: "#FFFFFF", fullSleeves: true, longTop: true, over: "#A0522D", overType: "vest", pants: "#FFFDF7", prop: "newspaper" }) },
+  { id: "college-boy", name: "Bunty (college boy)", role: "College student · pink striped tee, jeans, phone", look: () => ({
+    gender: "male", skin: SKIN2.fair, hair: HAIR2.black, hairStyle: "spiky", watch: true,
+    shirt: "#FF4D6D", print: "stripes", printColor: "#FFFFFF", pants: "#3A6EA5", prop: "phone" }) },
+  { id: "bike-bhaiya", name: "Bike wale bhaiya", role: "Impatient customer · purple checked shirt, stubble, bike key", look: () => ({
+    gender: "male", skin: SKIN2.deep, hair: HAIR2.black, hairStyle: "short", stubble: true,
+    shirt: "#7B2CBF", print: "checks", printColor: "#C77DFF", fullSleeves: true, pants: "#2B2D42", prop: "key" }) },
+  { id: "sharma-papa", name: "Sharma ji", role: "Father with son · orange kurta, specs", look: () => ({
+    gender: "male", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "short", glasses: true, mustache: true,
+    shirt: "#FF8C1A", longTop: true, fullSleeves: true, pants: "#FFFDF7", prop: "none" }) },
+  { id: "golu", name: "Golu", role: "Sharma ji's son (~7) · green tee, yellow shorts, ball", look: () => ({
+    gender: "male", age: "kid", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "short",
+    shirt: "#2E9E6E", lower: "shorts", pants: "#F2B705", prop: "ball" }) },
 ];
 
 
