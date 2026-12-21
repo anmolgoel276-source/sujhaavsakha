@@ -167,6 +167,31 @@ export const CAST2: CastEntry2[] = [
   { id: "golu", name: "Golu", role: "Sharma ji's son (~7) · green tee, yellow shorts, ball", look: () => ({
     gender: "male", age: "kid", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "short",
     shirt: "#2E9E6E", lower: "shorts", pants: "#F2B705", prop: "ball" }) },
+  // ---------- Ep7 · Tanya's Tin (home bakery, Kolkata · Christmas) ----------
+  { id: "tanya-baker", name: "Tanya", role: "Home baker (~28), Kolkata · red top, cream apron with name patch, bun, jhumke", look: () => ({
+    gender: "female", skin: SKIN2.wheat, hair: HAIR2.brown, hairStyle: "bun", jhumka: true, bangles: "#E7B53C",
+    shirt: "#D62839", fullSleeves: true, over: "#FFF3E0", overType: "apron", patch: "TANYA", pants: "#3D405B", prop: "none" }) },
+  { id: "tanya-maa", name: "Maa", role: "Tanya's mother (~58) · green saree with red border, cardigan, specs, grey bun", look: () => ({
+    gender: "female", age: "old", skin: SKIN2.wheat, hair: HAIR2.grey, hairStyle: "bun", glasses: true, bangles: "#E7B53C",
+    shirt: "#F4D35E", over: "#8C5A3C", overType: "sweater", lower: "saree", pants: "#2A9D8F", scarf: "#2A9D8F", border: "#D62839", prop: "none" }) },
+  { id: "bakery-uncle", name: "D'Souza uncle", role: "Old Park Street baker · white hair, specs, white shirt, maroon vest, bow-tie look", look: () => ({
+    gender: "male", age: "old", skin: SKIN2.fair, hair: HAIR2.white, hairStyle: "short", glasses: true, mustache: true,
+    shirt: "#FFFFFF", fullSleeves: true, over: "#7A1F2B", overType: "vest", tie: "#1B4332", pants: "#3A3A48", prop: "none" }) },
+  { id: "ghosh-aunty", name: "Ghosh aunty", role: "Neighbour / regular · red-white saree, shawl, bindi look", look: () => ({
+    gender: "female", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "bun", bangles: "#D62839",
+    shirt: "#D62839", lower: "saree", pants: "#FFFFFF", scarf: "#D62839", border: "#D62839", prop: "jhola" }) },
+  { id: "dutta-dadu", name: "Dutta dadu", role: "Old man in the queue · cream kurta, brown shawl, monkey-cap look", look: () => ({
+    gender: "male", age: "old", skin: SKIN2.wheat, hair: HAIR2.white, hairStyle: "bald", glasses: true,
+    shirt: "#FFF8EA", fullSleeves: true, longTop: true, scarf: "#8C5A3C", lower: "dhoti", pants: "#FFFDF7", prop: "stick" }) },
+  { id: "mitali", name: "Mitali", role: "College girl · mustard sweater, jeans, phone", look: () => ({
+    gender: "female", skin: SKIN2.fair, hair: HAIR2.black, hairStyle: "long", jhumka: true,
+    shirt: "#FFB703", fullSleeves: true, over: "#FFB703", overType: "sweater", pants: "#3A6EA5", prop: "phone" }) },
+  { id: "arjun-xmas", name: "Arjun", role: "Young office man · green sweater, Santa-red scarf", look: () => ({
+    gender: "male", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "short", stubble: true,
+    shirt: "#2D6A4F", fullSleeves: true, over: "#2D6A4F", overType: "sweater", scarf: "#D62839", pants: "#2B2D42", prop: "none" }) },
+  { id: "rimjhim", name: "Rimjhim", role: "Neighbour kid (~8) · red frock, pigtails", look: () => ({
+    gender: "female", age: "kid", skin: SKIN2.medium, hair: HAIR2.black, hairStyle: "pigtails",
+    shirt: "#E63946", print: "dots", printColor: "#FFFFFF", lower: "skirt", pants: "#E63946", prop: "none" }) },
 ];
 
 
