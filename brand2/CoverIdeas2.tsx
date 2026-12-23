@@ -198,7 +198,7 @@ const PriceBoard2: React.FC = () => {
 };
 
 export const CoverEp002: React.FC = () => (
-  <HeroCover2 line1="Ek teesra option…" line2="+₹6,000 roz!" line2Size={160} hero={<PriceBoard2 />} cast="carwash" category="services" charX={720} flip={false} heroShift={-36} />
+  <HeroCover2 line1="Board pe ek line…" line2="₹6,000 roz zyada!" line2Size={128} hero={<PriceBoard2 />} cast="carwash" category="services" charX={720} flip={false} heroShift={-36} />
 );
 
 /** Ep2 hook options (original kept as A). */
