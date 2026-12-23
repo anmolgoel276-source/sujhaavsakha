@@ -1,4 +1,5 @@
 // Episode 1 cover ideas (round 2): 6 different layouts, all key content inside the middle 1080×1440 grid crop (y 240–1680).
+import { Clock6, Bench6, Akhbaar6, Radio6, Token6, Chai6, GoneHeads6, Kamaai6 } from "../episodes2/ep006_2/props";
 import { SareeStand5, PriceTag5, Bill5 } from "../episodes2/ep005_2/props";
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
@@ -395,6 +396,50 @@ export const CoverEp005HooksSheet: React.FC = () => (
         <div key={h.name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
           <div style={{ width: 324, height: 576, borderRadius: 20, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
             <div style={{ width: 1080, height: 1920, transform: "scale(0.3)", transformOrigin: "top left", position: "relative" }}><CoverEp005Opt i={i} /></div>
+          </div>
+          <div style={{ fontSize: 28, fontWeight: 800, color: B.ink, marginTop: 8 }}>{h.name}</div>
+        </div>
+      ))}
+    </div>
+  </AbsoluteFill>
+);
+
+// ---------- Episode 6: Raju's salon, waiting time ----------
+const EmptyBench6: React.FC = () => (
+  <div style={{ position: "relative", width: 440, height: 360 }}>
+    <div style={{ position: "absolute", left: 150, top: 0 }}><Clock6 size={140} min={40} hour={11} /></div>
+    <Bench6 x={20} y={150} w={400} />
+    <div style={{ position: "absolute", left: 120, top: 90, fontSize: 60 }}>💨</div>
+  </div>
+);
+const Waiting6: React.FC = () => (
+  <div style={{ position: "relative", width: 460, height: 380 }}>
+    <div style={{ position: "absolute", left: 10, top: 20 }}><Akhbaar6 width={220} rot={-8} /></div>
+    <div style={{ position: "absolute", left: 230, top: 0 }}><Radio6 size={190} /></div>
+    <div style={{ position: "absolute", left: 60, top: 220 }}><Token6 n={3} width={150} rot={-6} /></div>
+    <div style={{ position: "absolute", left: 270, top: 220 }}><Chai6 size={120} /></div>
+  </div>
+);
+const Gone6: React.FC = () => <div style={{ textAlign: "center", fontFamily: FONT, fontWeight: 800, color: B.ink }}><div style={{ fontSize: 40, marginBottom: 10 }}>Har Sunday 😔</div><GoneHeads6 n={10} gone={10} size={80} /></div>;
+type Hook6 = { name: string; line1: string; line2: string; size: number; hero: "bench" | "wait" | "gone" | "kamaai"; tag?: string };
+export const COVER_EP006_HOOKS: Hook6[] = [
+  { name: "A · Khaali bench", line1: "Ek khaali bench…", line2: "10 grahak gaye!", size: 150, hero: "bench", tag: "Kyun? 🤔" },
+  { name: "B · Intezaar wahi", line1: "Intezaar wahi…", line2: "kamaai +40%!", size: 160, hero: "wait" },
+  { name: "C · Jaldi ho gaya", line1: "\"Arey Raju…", line2: "aaj toh jaldi ho gaya!\"", size: 104, hero: "wait" },
+  { name: "D · Har Sunday", line1: "Har Sunday…", line2: "10 grahak laut jaate!", size: 116, hero: "gone", tag: "Phir? 🤔" },
+  { name: "E · ₹5 ka jugaad", line1: "₹5 ka jugaad…", line2: "line ruk gayi!", size: 150, hero: "wait" },
+  { name: "F · Tez nahi", line1: "Tez nahi kaata…", line2: "phir bhi sab ruke!", size: 128, hero: "kamaai" },
+];
+const hero6 = (h: Hook6["hero"]) => h === "bench" ? <EmptyBench6 /> : h === "wait" ? <Waiting6 /> : h === "gone" ? <Gone6 /> : <div style={{ transform: "scale(1.0)" }}><Kamaai6 width={440} /></div>;
+export const CoverEp006Opt: React.FC<{ i: number }> = ({ i }) => { const h = COVER_EP006_HOOKS[i]; return <HeroCover2 line1={h.line1} line2={h.line2} line2Size={h.size} hero={hero6(h.hero)} cast="raju-nai" category="lifestyle" charX={700} flip={false} heroShift={-30} tag={h.tag} />; };
+export const CoverEp006HooksSheet: React.FC = () => (
+  <AbsoluteFill style={{ background: "#F2EFE8", fontFamily: FONT, padding: "24px 20px" }}>
+    <div style={{ fontSize: 40, fontWeight: 800, color: B.ink, textAlign: "center" }}>Episode 6 · cover options</div>
+    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 16 }}>
+      {COVER_EP006_HOOKS.map((h, i) => (
+        <div key={h.name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ width: 324, height: 576, borderRadius: 20, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
+            <div style={{ width: 1080, height: 1920, transform: "scale(0.3)", transformOrigin: "top left", position: "relative" }}><CoverEp006Opt i={i} /></div>
           </div>
           <div style={{ fontSize: 28, fontWeight: 800, color: B.ink, marginTop: 8 }}>{h.name}</div>
         </div>

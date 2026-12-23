@@ -12,7 +12,7 @@ import { Outro2, OUTRO2_FRAMES } from "../brand2/Outro2";
 import { BrandUsage2, Cover2 } from "../brand2/BrandUsage2";
 import { CoverTemplate2, COVER_EP001 } from "../brand2/CoverTemplate2";
 import { CoverOptions2 } from "../brand2/CoverOptions2";
-import { COVER_IDEAS_EP001, CoverIdeasSheet2, CoverEp002, CoverEp002HooksSheet, CoverEp003, CoverEp003HooksSheet, CoverEp004Opt, CoverEp004HooksSheet, CoverEp005Opt, CoverEp005HooksSheet } from "../brand2/CoverIdeas2";
+import { COVER_IDEAS_EP001, CoverIdeasSheet2, CoverEp002, CoverEp002HooksSheet, CoverEp003, CoverEp003HooksSheet, CoverEp004Opt, CoverEp004HooksSheet, CoverEp005Opt, CoverEp005HooksSheet, CoverEp006Opt, CoverEp006HooksSheet } from "../brand2/CoverIdeas2";
 import { CastCheck2 } from "../episodes2/ep002_2/CastCheck2";
 import { EP002_BGS } from "../episodes2/ep002_2/backgrounds";
 import { Ep002_2, EP002_DURATION } from "../episodes2/ep002_2/Ep002_2";
@@ -61,6 +61,8 @@ export const Root2: React.FC = () => (
     <Still id="CoverOptions-ep001" component={CoverOptions2} width={1290} height={1580} />
     <Still id="Cover-ep002" component={CoverEp002} width={WIDTH2} height={HEIGHT2} />
     <Still id="Cover-ep003" component={CoverEp003} width={WIDTH2} height={HEIGHT2} />
+    <Still id="CoverHooks-ep006" component={CoverEp006HooksSheet} width={1080} height={1380} />
+    {[0, 1, 2, 3, 4, 5].map((i) => <Still key={`c6${i}`} id={`CoverOpt-ep006-${i + 1}`} component={() => <CoverEp006Opt i={i} />} width={WIDTH2} height={HEIGHT2} />)}
     <Still id="CoverHooks-ep005" component={CoverEp005HooksSheet} width={1080} height={1380} />
     {[0, 1, 2, 3, 4, 5].map((i) => <Still key={`c5${i}`} id={`CoverOpt-ep005-${i + 1}`} component={() => <CoverEp005Opt i={i} />} width={WIDTH2} height={HEIGHT2} />)}
     <Still id="CoverHooks-ep004" component={CoverEp004HooksSheet} width={1080} height={1380} />
