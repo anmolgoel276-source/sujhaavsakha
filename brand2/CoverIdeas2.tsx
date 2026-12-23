@@ -200,3 +200,30 @@ const PriceBoard2: React.FC = () => {
 export const CoverEp002: React.FC = () => (
   <HeroCover2 line1="Ek teesra option…" line2="+₹6,000 roz!" line2Size={160} hero={<PriceBoard2 />} cast="carwash" category="services" charX={720} flip={false} heroShift={-36} />
 );
+
+/** Ep2 hook options (original kept as A). */
+export const COVER_EP002_HOOKS: { name: string; line1: string; line2: string; size: number }[] = [
+  { name: "A · Original", line1: "Ek teesra option…", line2: "+₹6,000 roz!", size: 160 },
+  { name: "B · Ek line", line1: "Board pe ek line…", line2: "₹6,000 roz zyada!", size: 128 },
+  { name: "C · Dard se jeet", line1: "Dhool khaati machine…", line2: "ab ₹6,000 roz!", size: 150 },
+  { name: "D · Number jump", line1: "Roz ki kamaai", line2: "₹12,500 ➜ ₹18,500", size: 112 },
+];
+const PB = () => { const C = CoverEp002Hero; return <C />; };
+export const CoverEp002Hero: React.FC = () => <PriceBoard2 />;
+export const CoverEp002HooksSheet: React.FC = () => (
+  <AbsoluteFill style={{ background: "#F2EFE8", fontFamily: FONT, padding: "24px 20px" }}>
+    <div style={{ fontSize: 40, fontWeight: 800, color: B.ink, textAlign: "center" }}>Episode 2 · cover hook options</div>
+    <div style={{ display: "flex", justifyContent: "center", gap: 20, marginTop: 16 }}>
+      {COVER_EP002_HOOKS.map((h) => (
+        <div key={h.name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ width: 1080 * 0.3, height: 1920 * 0.3, borderRadius: 20, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
+            <div style={{ width: 1080, height: 1920, transform: "scale(0.3)", transformOrigin: "top left", position: "relative" }}>
+              <HeroCover2 line1={h.line1} line2={h.line2} line2Size={h.size} hero={<PB />} cast="carwash" category="services" charX={720} flip={false} heroShift={-36} />
+            </div>
+          </div>
+          <div style={{ fontSize: 28, fontWeight: 800, color: B.ink, marginTop: 8 }}>{h.name}</div>
+        </div>
+      ))}
+    </div>
+  </AbsoluteFill>
+);
