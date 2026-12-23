@@ -1,0 +1,156 @@
+// Episode 1 cover ideas (round 2): 6 different layouts, all key content inside the middle 1080×1440 grid crop (y 240–1680).
+import React from "react";
+import { AbsoluteFill, Img, staticFile } from "remotion";
+import "@fontsource/baloo-2/800.css";
+import { Lockup2, BRAND2 } from "./Logo2";
+import { Person2, Mood2 } from "../characters2/Person2";
+import { castLook2 } from "../characters2/cast2";
+import { paletteFor2 } from "../src2/palettes2";
+import { Kulhad2, Glass2 } from "../src2/props2";
+import { CoverTemplate2, COVER_EP001 } from "./CoverTemplate2";
+
+const B = BRAND2;
+const P = paletteFor2("food");
+const FONT = "'Baloo 2', sans-serif";
+const outline = (c: string, w = 5) => [[-w, -w], [w, -w], [-w, w], [w, w], [0, -w - 1], [0, w + 1], [-w - 1, 0], [w + 1, 0]].map(([x, y]) => `${x}px ${y}px 0 ${c}`).join(", ") + `, 0 ${w + 6}px 0 ${c}`;
+
+const BG: React.FC<{ id: string }> = ({ id }) => <Img src={staticFile(`backgrounds2/rendered/${id}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />;
+const Big: React.FC<{ size: number; color: string; children: React.ReactNode; stroke?: string; style?: React.CSSProperties }> = ({ size, color, children, stroke = B.ink, style }) => (
+  <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: size, color, lineHeight: 0.98, letterSpacing: -2, textShadow: outline(stroke, size > 150 ? 6 : 4), ...style }}>{children}</div>
+);
+const Ramesh: React.FC<{ x: number; bottom: number; h: number; mood: Mood2; flip?: boolean }> = ({ x, bottom, h, mood, flip }) => (
+  <div style={{ position: "absolute", left: x, bottom }}><Person2 look={castLook2("chaiwala", P)} palette={P} height={h} mood={mood} flip={flip} /></div>
+);
+const Logo: React.FC<{ top?: number; w?: number }> = ({ top = 250, w = 420 }) => <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center" }}><div style={{ background: "rgba(255,244,220,0.92)", borderRadius: 999, padding: "8px 26px", border: `4px solid ${B.ink}` }}><Lockup2 width={w} /></div></div>;
+const Tag: React.FC<{ bg: string; color?: string; size?: number; rot?: number; children: React.ReactNode }> = ({ bg, color = "#FFFFFF", size = 60, rot = 0, children }) => (
+  <div style={{ display: "inline-block", transform: `rotate(${rot}deg)`, background: bg, color, border: `5px solid ${B.ink}`, borderRadius: 24, padding: "8px 30px 0", fontFamily: FONT, fontWeight: 800, fontSize: size, boxShadow: "0 10px 0 rgba(61,51,85,0.25)" }}>{children}</div>
+);
+
+// 1 · Classic brand template (cream rays, character circle)
+export const CoverA: React.FC = () => <CoverTemplate2 {...COVER_EP001} />;
+
+// 2 · Real stall scene, worried Ramesh, pain + number
+export const CoverB: React.FC = () => (
+  <AbsoluteFill>
+    <BG id="ep001-chai-back-old" />
+    <Ramesh x={240} bottom={330} h={900} mood="worried" />
+    <BG id="ep001-chai-front" />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(255,244,220,0.95) 0%, rgba(255,244,220,0.85) 30%, rgba(255,244,220,0) 46%)" }} />
+    <Logo />
+    <div style={{ position: "absolute", top: 380, left: 0, right: 0, textAlign: "center" }}>
+      <Big size={110} color={B.ink} stroke="#FFF4DC">12 saal chai bechi…</Big>
+      <Big size={190} color={B.coral}>₹300 roz?</Big>
+    </div>
+    <div style={{ position: "absolute", top: 1180, left: 640 }}><Tag bg={B.clay} size={54} rot={-6}>😩 Kya galti?</Tag></div>
+  </AbsoluteFill>
+);
+
+// 3 · Before / after split: glass ₹10 vs kulhad ₹20
+export const CoverC: React.FC = () => (
+  <AbsoluteFill style={{ background: B.cream }}>
+    <div style={{ position: "absolute", left: 0, top: 0, width: 540, height: 1920, background: "linear-gradient(180deg,#D9D4CC,#BEB7AD)" }} />
+    <div style={{ position: "absolute", left: 540, top: 0, width: 540, height: 1920, background: `linear-gradient(180deg,${B.yellow},${B.coral})` }} />
+    <div style={{ position: "absolute", left: 532, top: 0, width: 16, height: 1920, background: B.ink }} />
+    <Logo />
+    <div style={{ position: "absolute", top: 380, left: 0, right: 0, textAlign: "center" }}>
+      <Big size={130} color="#FFFFFF">WAHI CHAI</Big>
+      <Big size={170} color={B.yellow}>5× MUNAFA</Big>
+    </div>
+    <div style={{ position: "absolute", top: 720, left: 0, width: 540, textAlign: "center" }}>
+      <Tag bg="#8E8A84" size={56}>PEHLE</Tag>
+      <div style={{ marginTop: 30, display: "flex", justifyContent: "center" }}><Glass2 size={230} /></div>
+      <Big size={110} color="#FFFFFF">₹10</Big>
+      <Big size={64} color="#FFFFFF">₹300/din</Big>
+    </div>
+    <div style={{ position: "absolute", top: 720, left: 540, width: 540, textAlign: "center" }}>
+      <Tag bg={B.teal} size={56}>AB</Tag>
+      <div style={{ marginTop: 30, display: "flex", justifyContent: "center" }}><Kulhad2 size={230} /></div>
+      <Big size={110} color="#FFFFFF">₹20</Big>
+      <Big size={64} color="#FFFFFF">₹1500/din</Big>
+    </div>
+    <Ramesh x={350} bottom={250} h={520} mood="excited" />
+  </AbsoluteFill>
+);
+
+// 4 · Big number jump
+export const CoverD: React.FC = () => (
+  <AbsoluteFill>
+    <BG id="ep001-chai-back-new" />
+    <Ramesh x={300} bottom={330} h={880} mood="excited" />
+    <BG id="ep001-chai-front" />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(255,244,220,0.97) 0%, rgba(255,244,220,0.97) 38%, rgba(255,244,220,0) 50%)" }} />
+    <Logo />
+    <div style={{ position: "absolute", top: 380, left: 0, right: 0, textAlign: "center" }}>
+      <Big size={96} color={B.ink} stroke="#FFF4DC">Roz ka munafa</Big>
+      <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: 20 }}>
+        <Big size={150} color="#9A948C" style={{ textDecoration: "line-through", textDecorationThickness: 14 }}>₹300</Big>
+        <Big size={120} color={B.ink} stroke="#FFF4DC">➜</Big>
+        <Big size={170} color={B.coral}>₹1500</Big>
+      </div>
+    </div>
+    <div style={{ position: "absolute", top: 1230, left: 60 }}><Tag bg={B.teal} size={54} rot={-5}>☕ Chai wahi!</Tag></div>
+  </AbsoluteFill>
+);
+
+// 5 · Cafe vs thela question
+export const CoverE: React.FC = () => (
+  <AbsoluteFill style={{ background: B.cream }}>
+    <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 960, overflow: "hidden" }}><div style={{ position: "absolute", top: -230 }}><BG id="ep001-cafe" /></div></div>
+    <div style={{ position: "absolute", left: 0, top: 960, width: 1080, height: 960, overflow: "hidden" }}><div style={{ position: "absolute", top: -480 }}><BG id="ep001-chai-back-old" /></div></div>
+    <div style={{ position: "absolute", left: 0, top: 950, width: 1080, height: 20, background: B.ink }} />
+    <Logo />
+    <div style={{ position: "absolute", top: 720, left: 60 }}><Tag bg="#2C2640" size={60} rot={-4}>Cafe ₹60 · lambi line 👥👥</Tag></div>
+    <div style={{ position: "absolute", top: 860, left: 0, right: 0, display: "flex", justifyContent: "center" }}><div style={{ width: 210, height: 210, borderRadius: "50%", background: B.coral, border: `8px solid ${B.ink}`, display: "flex", alignItems: "center", justifyContent: "center" }}><Big size={110} color="#FFFFFF">VS</Big></div></div>
+    <div style={{ position: "absolute", top: 1270, left: 40 }}><Tag bg={B.teal} size={56} rot={3}>Ramesh ₹10 · khaali 🪑</Tag></div>
+    <Ramesh x={640} bottom={250} h={560} mood="surprised" />
+    <div style={{ position: "absolute", top: 1430, left: 60, width: 560 }}><Big size={110} color={B.coral}>Aisa kyun?</Big></div>
+  </AbsoluteFill>
+);
+
+// 6 · Hero kulhad + secret
+export const CoverF: React.FC = () => (
+  <AbsoluteFill>
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+      <rect width={1080} height={1920} fill={B.teal} />
+      {Array.from({ length: 18 }).map((_, i) => { const a1 = (i * 20 * Math.PI) / 180, a2 = ((i * 20 + 10) * Math.PI) / 180; return <path key={i} d={`M 540 1000 L ${540 + Math.cos(a1) * 2200} ${1000 + Math.sin(a1) * 2200} L ${540 + Math.cos(a2) * 2200} ${1000 + Math.sin(a2) * 2200} Z`} fill={B.tealDeep} opacity={0.5} />; })}
+    </svg>
+    <Logo />
+    <div style={{ position: "absolute", top: 380, left: 0, right: 0, textAlign: "center" }}>
+      <Big size={120} color="#FFFFFF">Ek ₹3 ka kulhad…</Big>
+      <Big size={150} color={B.yellow}>kamaai 5 GUNA!</Big>
+    </div>
+    <div style={{ position: "absolute", top: 760, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ width: 560, height: 560, borderRadius: "50%", background: B.cream, border: `8px solid ${B.ink}`, display: "flex", alignItems: "center", justifyContent: "center" }}><Kulhad2 size={380} /></div>
+    </div>
+    <Ramesh x={620} bottom={260} h={560} mood="excited" flip />
+    <div style={{ position: "absolute", top: 1360, left: 70 }}><Tag bg={B.coral} size={60} rot={-5}>Kaise? 🤔</Tag></div>
+  </AbsoluteFill>
+);
+
+export const COVER_IDEAS_EP001: { name: string; C: React.FC }[] = [
+  { name: "1 · Classic (current style)", C: CoverA },
+  { name: "2 · Thele ka dard", C: CoverB },
+  { name: "3 · Pehle vs Ab", C: CoverC },
+  { name: "4 · ₹300 ➜ ₹1500", C: CoverD },
+  { name: "5 · Cafe vs Ramesh", C: CoverE },
+  { name: "6 · ₹3 ka kulhad", C: CoverF },
+];
+
+const S = 0.34;
+/** Review sheet: each cover with a dashed box showing the profile-grid crop (middle 1080×1440). */
+export const CoverIdeasSheet2: React.FC = () => (
+  <AbsoluteFill style={{ background: "#F2EFE8", fontFamily: FONT, padding: "24px 20px" }}>
+    <div style={{ fontSize: 40, fontWeight: 800, color: B.ink, textAlign: "center" }}>Episode 1 · cover options (dashed box = profile grid crop)</div>
+    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 24, marginTop: 16 }}>
+      {COVER_IDEAS_EP001.map(({ name, C }) => (
+        <div key={name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ position: "relative", width: 1080 * S, height: 1920 * S, borderRadius: 22, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
+            <div style={{ width: 1080, height: 1920, transform: `scale(${S})`, transformOrigin: "top left", position: "relative" }}><C /></div>
+            <div style={{ position: "absolute", left: 3, right: 3, top: 240 * S, height: 1440 * S, border: "4px dashed rgba(255,255,255,0.9)", outline: "2px dashed rgba(61,51,85,0.6)" }} />
+          </div>
+          <div style={{ fontSize: 30, fontWeight: 800, color: B.ink, marginTop: 8 }}>{name}</div>
+        </div>
+      ))}
+    </div>
+  </AbsoluteFill>
+);
