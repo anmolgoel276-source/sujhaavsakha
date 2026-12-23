@@ -154,3 +154,49 @@ export const CoverIdeasSheet2: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+// ---------- Series cover format (chosen from Ep1 option 6): teal sunburst, logo, 2-line hook, hero object in a cream circle, owner, "Kaise?" tag ----------
+export const HeroCover2: React.FC<{ line1: string; line2: string; hero: React.ReactNode; cast: string; mood?: Mood2; tag?: string; line2Size?: number; category?: "food" | "lifestyle" | "retail" | "services" | "education"; charX?: number; flip?: boolean; heroShift?: number }> = ({ line1, line2, hero, cast, mood = "excited", tag = "Kaise? 🤔", line2Size = 138, category = "food", charX = 620, flip = true, heroShift = 0 }) => {
+  const PP = paletteFor2(category);
+  return (
+    <AbsoluteFill>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        <rect width={1080} height={1920} fill={B.teal} />
+        {Array.from({ length: 18 }).map((_, i) => { const a1 = (i * 20 * Math.PI) / 180, a2 = ((i * 20 + 10) * Math.PI) / 180; return <path key={i} d={`M 540 1000 L ${540 + Math.cos(a1) * 2200} ${1000 + Math.sin(a1) * 2200} L ${540 + Math.cos(a2) * 2200} ${1000 + Math.sin(a2) * 2200} Z`} fill={B.tealDeep} opacity={0.5} />; })}
+      </svg>
+      <Logo />
+      <div style={{ position: "absolute", top: 380, left: 0, right: 0, textAlign: "center" }}>
+        <Big size={120} color="#FFFFFF">{line1}</Big>
+        <Big size={line2Size} color={B.yellow}>{line2}</Big>
+      </div>
+      <div style={{ position: "absolute", top: 760, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+        <div style={{ width: 560, height: 560, borderRadius: "50%", background: B.cream, border: `8px solid ${B.ink}`, display: "flex", alignItems: "center", justifyContent: "center" }}><div style={{ transform: `translateX(${heroShift}px)` }}>{hero}</div></div>
+      </div>
+      <div style={{ position: "absolute", left: charX, bottom: 260 }}><Person2 look={castLook2(cast, PP)} palette={PP} height={560} mood={mood} flip={flip} /></div>
+      <div style={{ position: "absolute", top: 1360, left: 70 }}><Tag bg={B.coral} size={60} rot={-5}>{tag}</Tag></div>
+    </AbsoluteFill>
+  );
+};
+
+/** Ep2 hero: Bunty's car-wash price board with the new middle option starred. */
+const PriceBoard2: React.FC = () => {
+  const row = (name: string, price: string, hot = false) => (
+    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, padding: "10px 18px 4px", borderRadius: 16, background: hot ? B.yellow : "transparent", border: hot ? `5px solid ${B.ink}` : "5px solid transparent", transform: hot ? "scale(1.08)" : "none", fontFamily: FONT, fontWeight: 800, color: B.ink }}>
+      <span style={{ fontSize: 38, lineHeight: 1 }}>{name}{hot && <div style={{ fontSize: 26, color: B.clayDeep, marginTop: 4, whiteSpace: "nowrap" }}>⭐ Sabse popular</div>}</span><span style={{ fontSize: 50, color: hot ? B.ink : B.clay }}>{price}</span>
+    </div>
+  );
+  return (
+    <div style={{ width: 400, position: "relative" }}>
+      <div style={{ background: "#2E86DE", color: "#FFFFFF", fontFamily: FONT, fontWeight: 800, fontSize: 40, textAlign: "center", borderRadius: "18px 18px 0 0", border: `5px solid ${B.ink}`, padding: "8px 0 2px" }}>🚿 CAR WASH</div>
+      <div style={{ background: "#FFFFFF", border: `5px solid ${B.ink}`, borderTop: "none", borderRadius: "0 0 18px 18px", padding: "14px 10px", display: "flex", flexDirection: "column", gap: 12 }}>
+        {row("Wash", "₹300")}
+        {row("Wash + Interior", "₹700", true)}
+        {row("Full Detailing", "₹1500")}
+      </div>
+    </div>
+  );
+};
+
+export const CoverEp002: React.FC = () => (
+  <HeroCover2 line1="Ek teesra option…" line2="+₹6,000 roz!" line2Size={160} hero={<PriceBoard2 />} cast="carwash" category="services" charX={720} flip={false} heroShift={-36} />
+);
