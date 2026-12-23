@@ -1,4 +1,5 @@
 // Episode 1 cover ideas (round 2): 6 different layouts, all key content inside the middle 1080×1440 grid crop (y 240–1680).
+import { SareeStand5, PriceTag5, Bill5 } from "../episodes2/ep005_2/props";
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import "@fontsource/baloo-2/800.css";
@@ -351,6 +352,49 @@ export const CoverEp004HooksSheet: React.FC = () => (
         <div key={h.name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
           <div style={{ width: 324, height: 576, borderRadius: 20, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
             <div style={{ width: 1080, height: 1920, transform: "scale(0.3)", transformOrigin: "top left", position: "relative" }}><CoverEp004Opt i={i} /></div>
+          </div>
+          <div style={{ fontSize: 28, fontWeight: 800, color: B.ink, marginTop: 8 }}>{h.name}</div>
+        </div>
+      ))}
+    </div>
+  </AbsoluteFill>
+);
+
+// ---------- Episode 5: Seema's saree shop, Anchoring ----------
+const SareeAnchor5: React.FC = () => (
+  <div style={{ position: "relative", width: 380, height: 440, display: "flex", justifyContent: "center" }}>
+    <SareeStand5 width={250} glow />
+    <div style={{ position: "absolute", right: -10, top: 40 }}><PriceTag5 price="₹25,000" size={46} rot={10} bg={B.yellow} /></div>
+  </div>
+);
+const Sasti5: React.FC = () => (
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
+    <PriceTag5 price="₹25,000" size={52} rot={-6} />
+    <div style={{ fontSize: 60, color: B.coral, lineHeight: 0.6 }}>⬇</div>
+    <div style={{ position: "relative" }}><PriceTag5 price="₹6,000" size={70} rot={4} bg={B.yellow} />
+      <div style={{ position: "absolute", right: -60, top: -40, background: "#2E9E6E", color: "#FFF", fontFamily: FONT, fontWeight: 800, fontSize: 30, borderRadius: 999, padding: "4px 16px 0", border: `4px solid ${B.ink}`, transform: "rotate(12deg)", whiteSpace: "nowrap" }}>"Sasti hai!"</div></div>
+  </div>
+);
+const BillJump5: React.FC = () => <Bill5 width={380} from="₹4,000" to="₹7,500" />;
+type Hook5 = { name: string; line1: string; line2: string; size: number; hero: "saree" | "sasti" | "bill"; tag?: string };
+export const COVER_EP005_HOOKS: Hook5[] = [
+  { name: "A · Bikti nahi", line1: "Jo saree bikti nahi…", line2: "bikri dugni kar di!", size: 120, hero: "saree" },
+  { name: "B · ₹25,000", line1: "₹25,000 ki saree…", line2: "bikri dugni kar di!", size: 120, hero: "saree" },
+  { name: "C · Mehngi se sasti", line1: "\"Mehngi hai\" se…", line2: "\"Pack kar dijiye!\"", size: 116, hero: "sasti" },
+  { name: "D · Daam wahi", line1: "Daam wahi rakha…", line2: "bikri dugni!", size: 160, hero: "sasti" },
+  { name: "E · Bill jump", line1: "Har bill", line2: "₹4,000 ➜ ₹7,500", size: 120, hero: "bill" },
+  { name: "F · Darwaze pe raaz", line1: "Darwaze pe saree…", line2: "aur bikri dugni!", size: 136, hero: "saree" },
+];
+const hero5 = (h: Hook5["hero"]) => h === "saree" ? <SareeAnchor5 /> : h === "sasti" ? <Sasti5 /> : <div style={{ transform: "scale(1.25)" }}><Bill5 width={380} from="₹4,000" to="₹7,500" /></div>;
+export const CoverEp005Opt: React.FC<{ i: number }> = ({ i }) => { const h = COVER_EP005_HOOKS[i]; return <HeroCover2 line1={h.line1} line2={h.line2} line2Size={h.size} hero={hero5(h.hero)} cast="seema-saree" category="lifestyle" charX={700} flip={false} heroShift={-40} tag={h.tag} />; };
+export const CoverEp005HooksSheet: React.FC = () => (
+  <AbsoluteFill style={{ background: "#F2EFE8", fontFamily: FONT, padding: "24px 20px" }}>
+    <div style={{ fontSize: 40, fontWeight: 800, color: B.ink, textAlign: "center" }}>Episode 5 · cover options</div>
+    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 16 }}>
+      {COVER_EP005_HOOKS.map((h, i) => (
+        <div key={h.name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ width: 324, height: 576, borderRadius: 20, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
+            <div style={{ width: 1080, height: 1920, transform: "scale(0.3)", transformOrigin: "top left", position: "relative" }}><CoverEp005Opt i={i} /></div>
           </div>
           <div style={{ fontSize: 28, fontWeight: 800, color: B.ink, marginTop: 8 }}>{h.name}</div>
         </div>
