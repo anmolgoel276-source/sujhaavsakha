@@ -117,7 +117,7 @@ export const CoverF: React.FC = () => (
     <Logo />
     <div style={{ position: "absolute", top: 380, left: 0, right: 0, textAlign: "center" }}>
       <Big size={120} color="#FFFFFF">Ek ₹3 ka kulhad…</Big>
-      <Big size={150} color={B.yellow}>kamaai 5 GUNA!</Big>
+      <Big size={138} color={B.yellow}>kamaai 5 GUNA!</Big>
     </div>
     <div style={{ position: "absolute", top: 760, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
       <div style={{ width: 560, height: 560, borderRadius: "50%", background: B.cream, border: `8px solid ${B.ink}`, display: "flex", alignItems: "center", justifyContent: "center" }}><Kulhad2 size={380} /></div>
