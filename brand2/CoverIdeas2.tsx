@@ -293,3 +293,68 @@ export const CoverEp003HooksSheet: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+// ---------- Episode 4: Gupta ji's dhaba, 1-star review ----------
+const Stars4: React.FC<{ n: number; size?: number }> = ({ n, size = 44 }) => (
+  <span style={{ fontSize: size, letterSpacing: 2 }}>{Array.from({ length: 5 }).map((_, i) => <span key={i} style={{ color: i < n ? "#F5B400" : "#D8D2C4" }}>★</span>)}</span>
+);
+/** Phone with the 1-star review and Gupta ji's reply. */
+const ReviewPhone4: React.FC = () => (
+  <div style={{ width: 320, height: 480, background: "#2C2640", borderRadius: 40, border: `6px solid ${B.ink}`, padding: 12, boxSizing: "border-box" }}>
+    <div style={{ width: "100%", height: "100%", background: "#FFFFFF", borderRadius: 28, overflow: "hidden", fontFamily: FONT, fontWeight: 800, color: B.ink, padding: 14, boxSizing: "border-box" }}>
+      <div style={{ fontSize: 24, color: "#888" }}>Reviews</div>
+      <div style={{ marginTop: 8, borderRadius: 14, border: "3px solid #EEE", padding: 10 }}>
+        <Stars4 n={1} size={36} />
+        <div style={{ fontSize: 26, lineHeight: 1.15 }}>"Roti kachchi thi." 😠</div>
+      </div>
+      <div style={{ marginTop: 12, borderRadius: 14, background: "#E7F5E1", border: `3px solid #2E8C83`, padding: 10, fontSize: 22, lineHeight: 1.2 }}>
+        <div style={{ color: "#2E8C83", fontSize: 20 }}>↳ Owner ka jawab</div>
+        "Aap sahi ho beta. Galti humari hai. Agli baar khana humari taraf se." 🙏
+      </div>
+    </div>
+  </div>
+);
+/** Rating jump 3.4 → 4.6 card. */
+const Rating4: React.FC = () => (
+  <div style={{ fontFamily: FONT, fontWeight: 800, color: B.ink, textAlign: "center" }}>
+    <div style={{ fontSize: 34 }}>Google Rating</div>
+    <div style={{ display: "flex", alignItems: "center", gap: 18, justifyContent: "center" }}>
+      <div><div style={{ fontSize: 80, color: "#999", textDecoration: "line-through", textDecorationColor: "#D7263D", textDecorationThickness: 8 }}>3.4</div><Stars4 n={3} size={30} /></div>
+      <div style={{ fontSize: 70, color: B.coral }}>➜</div>
+      <div><div style={{ fontSize: 110, color: "#2E8C83" }}>4.6</div><Stars4 n={5} size={30} /></div>
+    </div>
+  </div>
+);
+/** Big single-star review sticker. */
+const OneStar4: React.FC = () => (
+  <div style={{ fontFamily: FONT, fontWeight: 800, color: B.ink, textAlign: "center", transform: "rotate(-5deg)" }}>
+    <div style={{ fontSize: 230, color: "#F5B400", lineHeight: 0.9, textShadow: `0 0 0 ${B.ink}, 6px 6px 0 ${B.ink}` }}>★</div>
+    <div style={{ background: "#FFFFFF", border: `5px solid ${B.ink}`, borderRadius: 18, padding: "8px 18px 2px", fontSize: 38, marginTop: 6 }}>"Roti kachchi thi." 😠</div>
+  </div>
+);
+type Hook4 = { name: string; line1: string; line2: string; size: number; hero: "phone" | "rating" | "star"; tag?: string; mood?: Mood2 };
+export const COVER_EP004_HOOKS: Hook4[] = [
+  { name: "A · 1-star ne bachaya", line1: "1-star review ne…", line2: "dhaba bacha liya!", size: 132, hero: "star" },
+  { name: "B · Jawab", line1: "Ek jawab ne…", line2: "80 naye grahak!", size: 140, hero: "phone" },
+  { name: "C · Rating jump", line1: "Bura review aaya…", line2: "rating 3.4 ➜ 4.6!", size: 124, hero: "rating" },
+  { name: "D · Galti maani", line1: "Galti maani…", line2: "bikri dugni!", size: 160, hero: "phone" },
+  { name: "E · Delete nahi", line1: "Delete nahi kiya…", line2: "bikri dugni ho gayi!", size: 116, hero: "star" },
+  { name: "F · Zameen", line1: "Zameen bechni thi…", line2: "1 review ne bachaya!", size: 116, hero: "rating", tag: "Kaise? 🤔" },
+];
+const hero4 = (h: Hook4["hero"]) => h === "phone" ? <ReviewPhone4 /> : h === "rating" ? <Rating4 /> : <OneStar4 />;
+export const CoverEp004Opt: React.FC<{ i: number }> = ({ i }) => { const h = COVER_EP004_HOOKS[i]; return <HeroCover2 line1={h.line1} line2={h.line2} line2Size={h.size} hero={hero4(h.hero)} cast="gupta-dhaba" category="food" charX={700} flip={false} heroShift={h.hero === "phone" ? -50 : -30} tag={h.tag} mood={h.mood ?? "excited"} />; };
+export const CoverEp004HooksSheet: React.FC = () => (
+  <AbsoluteFill style={{ background: "#F2EFE8", fontFamily: FONT, padding: "24px 20px" }}>
+    <div style={{ fontSize: 40, fontWeight: 800, color: B.ink, textAlign: "center" }}>Episode 4 · cover options</div>
+    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 16 }}>
+      {COVER_EP004_HOOKS.map((h, i) => (
+        <div key={h.name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ width: 324, height: 576, borderRadius: 20, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
+            <div style={{ width: 1080, height: 1920, transform: "scale(0.3)", transformOrigin: "top left", position: "relative" }}><CoverEp004Opt i={i} /></div>
+          </div>
+          <div style={{ fontSize: 28, fontWeight: 800, color: B.ink, marginTop: 8 }}>{h.name}</div>
+        </div>
+      ))}
+    </div>
+  </AbsoluteFill>
+);
