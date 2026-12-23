@@ -244,7 +244,7 @@ const CopyPhone3: React.FC = () => (
   </div>
 );
 export const CoverEp003: React.FC = () => (
-  <HeroCover2 line1="Roz ek photo…" line2="10 mein se 9 ruke!" line2Size={124} hero={<CopyPhone3 />} cast="sangeeta" category="education" charX={680} heroShift={-50} />
+  <HeroCover2 line1="Mehnat nahi…" line2="saboot chahiye!" line2Size={140} hero={<CopyPhone3 />} cast="sangeeta" category="education" charX={680} heroShift={-50} />
 );
 
 /** Ep3 alt heroes */
