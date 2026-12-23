@@ -205,7 +205,7 @@ export const CoverEp002: React.FC = () => (
 export const COVER_EP002_HOOKS: { name: string; line1: string; line2: string; size: number }[] = [
   { name: "A · Original", line1: "Ek teesra option…", line2: "+₹6,000 roz!", size: 160 },
   { name: "B · Ek line", line1: "Board pe ek line…", line2: "₹6,000 roz zyada!", size: 128 },
-  { name: "C · Dard se jeet", line1: "Dhool khaati machine…", line2: "ab ₹6,000 roz!", size: 150 },
+  { name: "C · Dard se jeet", line1: "Machine pe dhool thi…", line2: "ab ₹6,000 roz!", size: 150 },
   { name: "D · Number jump", line1: "Roz ki kamaai", line2: "₹12,500 ➜ ₹18,500", size: 112 },
 ];
 const PB = () => { const C = CoverEp002Hero; return <C />; };
