@@ -246,3 +246,50 @@ const CopyPhone3: React.FC = () => (
 export const CoverEp003: React.FC = () => (
   <HeroCover2 line1="Roz ek photo…" line2="10 mein se 9 ruke!" line2Size={124} hero={<CopyPhone3 />} cast="sangeeta" category="education" charX={680} heroShift={-50} />
 );
+
+/** Ep3 alt heroes */
+const ProgressCard3: React.FC = () => (
+  <div style={{ width: 360, background: "#FFFFFF", border: `6px solid ${B.ink}`, borderRadius: 22, overflow: "hidden", fontFamily: FONT, fontWeight: 800, color: B.ink, transform: "rotate(-4deg)" }}>
+    <div style={{ background: B.coral, color: "#FFFFFF", fontSize: 34, textAlign: "center", padding: "10px 0 4px" }}>📋 Progress Card</div>
+    <div style={{ padding: "12px 20px", fontSize: 28, lineHeight: 1.55 }}>
+      <div>Riya · Class 5</div>
+      {[["Maths", "17/20", "⬆"], ["LCM", "✓", "⭐"], ["Homework", "6/6", "✅"]].map(([a, b, c]) => (
+        <div key={a} style={{ display: "flex", justifyContent: "space-between", borderTop: "3px dashed #E5DCC8" }}><span>{a}</span><span style={{ color: "#2E8C83" }}>{b} {c}</span></div>
+      ))}
+    </div>
+  </div>
+);
+const RedPenCopy3: React.FC = () => (
+  <div style={{ position: "relative", width: 360, height: 300 }}>
+    <div style={{ position: "absolute", inset: 0, background: "#FFFFFF", border: `6px solid ${B.ink}`, borderRadius: 14, backgroundImage: "repeating-linear-gradient(0deg, transparent 0 34px, #BFD7F0 34px 37px)", transform: "rotate(-5deg)" }} />
+    <div style={{ position: "absolute", left: 30, top: 40, fontFamily: FONT, fontWeight: 800, fontSize: 30, color: "#2F4A7A", lineHeight: "37px", transform: "rotate(-5deg)" }}>12 × 4 = 48 <span style={{ color: "#D7263D" }}>✓</span><br />LCM = 24 <span style={{ color: "#D7263D" }}>✓</span><br />3/4 + 1/4 = 1 <span style={{ color: "#D7263D" }}>✓</span></div>
+    <div style={{ position: "absolute", right: 10, bottom: 20, fontFamily: FONT, fontWeight: 800, fontSize: 64, color: "#D7263D", transform: "rotate(-12deg)" }}>12 AM 🌙</div>
+  </div>
+);
+
+type HookOpt = { name: string; line1: string; line2: string; size: number; hero: "phone" | "card" | "copy"; tag?: string; mood?: Mood2 };
+export const COVER_EP003_HOOKS: HookOpt[] = [
+  { name: "A · Original", line1: "Roz ek photo…", line2: "10 mein se 9 ruke!", size: 124, hero: "phone" },
+  { name: "B · Dard", line1: "Marks achhe…", line2: "phir bhi bachche gaye!", size: 104, hero: "copy", tag: "Kyun? 🤔", mood: "sad" },
+  { name: "C · Raaz", line1: "Padhai utni hi…", line2: "phir bhi sab ruke!", size: 128, hero: "card" },
+  { name: "D · Saboot", line1: "Mehnat nahi…", line2: "saboot chahiye!", size: 140, hero: "phone" },
+  { name: "E · Wapsi", line1: "Jo papa gaye the…", line2: "wahi wapas aaye!", size: 132, hero: "card" },
+  { name: "F · Raat 12 baje", line1: "Raat 12 baje tak…", line2: "mehnat dikhi nahi!", size: 124, hero: "copy", tag: "Phir? 🤔", mood: "sad" },
+];
+const hero3 = (h: HookOpt["hero"]) => h === "phone" ? <CopyPhone3 /> : h === "card" ? <ProgressCard3 /> : <RedPenCopy3 />;
+export const CoverEp003Opt: React.FC<{ i: number }> = ({ i }) => { const h = COVER_EP003_HOOKS[i]; return <HeroCover2 line1={h.line1} line2={h.line2} line2Size={h.size} hero={hero3(h.hero)} cast="sangeeta" category="education" charX={680} heroShift={h.hero === "phone" ? -50 : -40} tag={h.tag} mood={h.mood ?? "excited"} />; };
+export const CoverEp003HooksSheet: React.FC = () => (
+  <AbsoluteFill style={{ background: "#F2EFE8", fontFamily: FONT, padding: "24px 20px" }}>
+    <div style={{ fontSize: 40, fontWeight: 800, color: B.ink, textAlign: "center" }}>Episode 3 · cover options</div>
+    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 16 }}>
+      {COVER_EP003_HOOKS.map((h, i) => (
+        <div key={h.name} style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ width: 324, height: 576, borderRadius: 20, overflow: "hidden", boxShadow: "0 6px 18px rgba(0,0,0,0.15)" }}>
+            <div style={{ width: 1080, height: 1920, transform: "scale(0.3)", transformOrigin: "top left", position: "relative" }}><CoverEp003Opt i={i} /></div>
+          </div>
+          <div style={{ fontSize: 28, fontWeight: 800, color: B.ink, marginTop: 8 }}>{h.name}</div>
+        </div>
+      ))}
+    </div>
+  </AbsoluteFill>
+);
