@@ -227,3 +227,22 @@ export const CoverEp002HooksSheet: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+/** Ep3 hero: phone with a photo of a checked copy and the nightly message to parents. */
+const CopyPhone3: React.FC = () => (
+  <div style={{ width: 300, height: 470, background: "#2C2640", borderRadius: 40, border: `6px solid ${B.ink}`, padding: 12, boxSizing: "border-box" }}>
+    <div style={{ width: "100%", height: "100%", background: "#E7F5E1", borderRadius: 28, overflow: "hidden", fontFamily: FONT, fontWeight: 800, color: B.ink }}>
+      <div style={{ background: "#2E8C83", color: "#FFFFFF", fontSize: 24, padding: "10px 14px 4px" }}>👩‍🏫 Sangeeta Ma'am</div>
+      <div style={{ margin: "12px 12px 8px", background: "#FFFFFF", borderRadius: 14, border: `3px solid ${B.ink}`, padding: 10, height: 190, boxSizing: "border-box", backgroundImage: "repeating-linear-gradient(0deg, transparent 0 26px, #BFD7F0 26px 28px)" }}>
+        {["12 × 4 = 48", "LCM (6, 8) = 24", "3/4 + 1/4 = 1"].map((t, i) => (
+          <div key={i} style={{ display: "flex", justifyContent: "space-between", fontSize: 22, color: "#2F4A7A", lineHeight: "36px" }}><span>{t}</span><span style={{ color: "#D7263D", fontSize: 28 }}>✓</span></div>
+        ))}
+        <div style={{ textAlign: "right", color: "#D7263D", fontSize: 30, marginTop: 2 }}>17/20 ⭐</div>
+      </div>
+      <div style={{ margin: "0 12px", background: "#DCF8C6", borderRadius: 14, border: `3px solid ${B.ink}`, padding: "8px 10px 4px", fontSize: 22, lineHeight: 1.15 }}>Aaj 20 sawaal, Riya ke 17 sahi. Kal LCM. ✅</div>
+    </div>
+  </div>
+);
+export const CoverEp003: React.FC = () => (
+  <HeroCover2 line1="Roz ek photo…" line2="10 mein se 9 ruke!" line2Size={124} hero={<CopyPhone3 />} cast="sangeeta" category="education" charX={680} heroShift={-50} />
+);
